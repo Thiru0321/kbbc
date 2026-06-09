@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-notification_icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="notification_icon" clip-path="url(#clip-notification_icon)">
+    <g id="notification" transform="translate(11.995 9.139)">
+      <g id="Group_23691" data-name="Group 23691" transform="translate(74.296 61)">
+        <g id="Group_23690" data-name="Group 23690" transform="translate(0)">
+          <path id="Path_8017" data-name="Path 8017" d="M390.027,363.13a137.763,137.763,0,0,1-23.213-76.664v-77.73A119.166,119.166,0,0,0,261.592,90.382L261.6,61H233.006V90.51A120.164,120.164,0,0,0,128.542,209.872v76.594A137.764,137.764,0,0,1,105.3,363.13l-27.331,41H207.219a42.882,42.882,0,0,0,80.865,0H417.335Zm-258.669,12.4a166.239,166.239,0,0,0,25.77-89.066V209.872a91.29,91.29,0,0,1,90.224-91.684h.32a90.545,90.545,0,0,1,90.549,90.553v77.73a166.211,166.211,0,0,0,25.77,89.066Z" transform="translate(-77.968 -61)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_23693" data-name="Group 23693" transform="translate(427.307 149.132)">
+        <g id="Group_23692" data-name="Group 23692" transform="translate(0 0)">
+          <path id="Path_8018" data-name="Path 8018" d="M468.534,153.472,448.317,173.69a109.613,109.613,0,0,1,1.206,153.788l20.533,19.9a138.206,138.206,0,0,0-1.517-193.912Z" transform="translate(-448.317 -153.468)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_23695" data-name="Group 23695" transform="translate(386.864 189.589)">
+        <g id="Group_23694" data-name="Group 23694" transform="translate(0 0)">
+          <path id="Path_8019" data-name="Path 8019" d="M426.107,195.9,405.89,216.122a52.421,52.421,0,0,1,.408,73.721l20.441,19.994a81.014,81.014,0,0,0-.632-113.937Z" transform="translate(-405.89 -195.9)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_23697" data-name="Group 23697" transform="translate(0 149.137)">
+        <g id="Group_23696" data-name="Group 23696">
+          <path id="Path_8020" data-name="Path 8020" d="M60.7,173.686,40.479,153.469a138.206,138.206,0,0,0-1.517,193.912l20.533-19.9A109.612,109.612,0,0,1,60.7,173.691Z" transform="translate(0 -153.469)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_23699" data-name="Group 23699" transform="translate(57.19 189.571)">
+        <g id="Group_23698" data-name="Group 23698" transform="translate(0 0)">
+          <path id="Path_8021" data-name="Path 8021" d="M103.946,216.117,83.729,195.895A81.019,81.019,0,0,0,83.1,309.832l20.441-19.994a52.421,52.421,0,0,1,.408-73.721Z" transform="translate(-60 -195.895)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

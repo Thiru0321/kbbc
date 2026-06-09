@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <clipPath id="clip-ListArrow">
+      <rect width="300" height="300"/>
+    </clipPath>
+  </defs>
+  <g id="ListArrow" clip-path="url(#clip-ListArrow)">
+    <g id="Group_22979" data-name="Group 22979" transform="translate(231.563 349.612) rotate(180)">
+      <g id="right-chevron" transform="translate(146.181 342.224) rotate(180)">
+        <g id="Group_24" data-name="Group 24" transform="translate(0 0)">
+          <path id="Path_36" data-name="Path 36" d="M1.658,280.058c1.671,3.444,4.178,5.167,6.685,5.167a6.9,6.9,0,0,0,5.014-2.583L125.893,152.828c2.089-2.368,3.343-6.243,3.343-10.333s-1.254-7.965-3.343-10.333L13.357,2.563C9.6-1.743,4.444-.451,1.658,5.146-1.128,10.959-.292,18.924,3.329,23.23l103.622,119.48L3.329,262.189C-.292,266.279-1.128,274.46,1.658,280.058Z" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

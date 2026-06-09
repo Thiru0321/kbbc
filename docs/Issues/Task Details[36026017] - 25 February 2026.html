@@ -1,0 +1,2605 @@
+
+		<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+		<html>
+		<head>
+			<title>WTLC iOS V1.0.0 B10 - ISSUES</title>
+
+			<style>
+			body, table {
+				font-family: 'Lucida Grande', Verdana, Arial, sans-serif;
+				font-size: 11px;
+				font-style: normal;
+				font-variant: normal;
+				font-weight: normal;
+			}
+
+			h3 {
+				border-bottom:1px solid #222;
+				color:#222;
+			}
+
+			table td.item {
+				width:150px;
+				font-weight:bold;
+				background-color:#f6f6f6 !important;
+			}
+
+			body {
+	font-family:Arial;
+	font-size:11px !important;	
+}
+
+h1 {
+	margin-top:10px;
+}
+
+body table {
+	font-family:Arial;
+	font-size:11px;	
+	background-color:#fff;	
+	margin-bottom:20px;
+	clear:both;
+}
+
+body table th {
+	text-align:left;
+	background-color:#ccc;
+	padding:5px;
+}
+
+body table td {
+	background-color:#fff;
+	font-size:11px;
+	padding:5px;
+}
+
+table, table td, table th {
+  border: solid #888;
+}
+table {
+  border-width: 1px 1px 0 0;
+}
+table td, table th {
+  border-width: 0 0 1px 1px;
+}
+			/*
+
+	Any user content such as Messages/Comments/Notebooks need to use these consistant styles
+
+*/
+
+span.bqhandle {
+	background-color:#BEBEBE;
+	clear: both;
+	text-align:center;
+	color: #fff;
+	cursor: pointer;
+	display: block;
+	font-family: Arial, sans-serif;
+	font-size: 14px;
+	font-weight:bold;
+	height: 10px;
+	line-height: 3px;
+	border-radius:2px;
+	margin-bottom: 0;
+	margin-left: 0;
+	margin-right: 0;
+	margin-top: 0;
+	outline-color: #222;
+	outline-style: none;
+	outline-width: 0;
+	padding-bottom: 0;
+	padding-left: 0;
+	padding-right: 0;
+	padding-top: 0;
+	position: relative;
+	width: 20px;
+}
+
+span.bqhandle:hover {
+	background-color:#888;
+}
+
+blockquote.bqCollapsed {
+	display:none;
+}
+
+blockquote.bqExpanded {
+	display:block;
+}
+
+/* Formatting */
+body .sectionContent div.formatted, body .sectionContent div.redactor-editor, body .sectionContent div.fr-view {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #333;  
+  word-break: break-word; 
+}
+
+body .sectionContent div.fr-wrapper span.fr-placeholder {
+  padding-left:0 !important;
+  padding-top:0 !important;
+}
+
+.generic-theme.fr-box.fr-basic .fr-wrapper .fr-placeholder {
+  top: 10px;
+  left: 10px;
+  padding:0!important;
+}
+
+.notebook-theme.fr-box.fr-basic .fr-wrapper .fr-placeholder {
+  top: 10px;
+  left: 10px;
+  padding:0 !important;
+}
+
+@-moz-document url-prefix() {
+  body .sectionContent div.formatted, body .sectionContent div.redactor-editor{        
+    
+  }
+}
+
+body .sectionContent form div.redactor-editor p, body .sectionContent form div.fr-view p {
+  font-family: Helvetica, Arial, sans-serif !important;
+  font-size: 14px !important;
+  line-height: 1.6 !important;
+  color: #333 !important;   
+  margin: 0 0 15px 0;
+}
+
+body .sectionContent div.formatted a, body .sectionContent div.redactor-editor a, body .sectionContent div.fr-view a {
+  color: #4183C4;
+  text-decoration: none;
+}
+
+body .sectionContent div.formatted a:hover, body .sectionContent div.redactor-editor a:hover, body .sectionContent div.fr-view a:hover {
+  text-decoration:underline;
+}
+
+body .sectionContent div.formatted a.absent, body .sectionContent div.redactor-editor a.absent, body .sectionContent div.fr-view a.absent {
+  color: #cc0000;
+}
+
+body .sectionContent div.formatted a.anchor, body .sectionContent div.redactor-editor a.anchor, body .sectionContent div.fr-view a.anchor {
+  display: block;
+  padding-left: 30px;
+  margin-left: -30px;
+  cursor: pointer;
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+}
+
+body .sectionContent div.formatted h1, body .sectionContent div.formatted h2, body .sectionContent div.formatted h3, body .sectionContent div.formatted h4, body .sectionContent div.formatted h5, body .sectionContent div.formatted h6,
+body .sectionContent div.fr-view h1, body .sectionContent div.fr-view h2, body .sectionContent div.fr-view h3, body .sectionContent div.fr-view h4, body .sectionContent div.fr-view h5, body .sectionContent div.fr-view h6,
+body .sectionContent ul.fr-dropdown-list h1, body .sectionContent ul.fr-dropdown-list h2, body .sectionContent ul.fr-dropdown-list h3, body .sectionContent ul.fr-dropdown-list h4, body .sectionContent ul.fr-dropdown-list h5, body .sectionContent ul.fr-dropdown-list h6
+ {
+  margin: 20px 0 10px !important;
+  font-weight:bold!important;
+  padding: 0 !important;
+  -webkit-font-smoothing: antialiased;
+  cursor: text;
+  position: relative;
+  font-family: Helvetica, Arial, sans-serif !important;
+  background:none !important;
+  border:none !important;
+}
+
+/* Froala editor specific */
+body .sectionContent ul.fr-dropdown-list h1 {
+  font-size: 28px!important;
+}
+
+body .sectionContent ul.fr-dropdown-list h2 {
+  font-size: 24px!important;    
+} 
+
+body .sectionContent ul.fr-dropdown-list h3 {
+  font-size: 18px!important;
+}
+
+body .sectionContent ul.fr-dropdown-list h4 {
+  font-size: 16px!important;
+} 
+
+body .sectionContent div.formatted h2:first-child, body .sectionContent div.formatted h1:first-child, body .sectionContent div.formatted h1:first-child + h2, body .sectionContent div.formatted h3:first-child, body .sectionContent div.formatted h4:first-child, body .sectionContent div.formatted h5:first-child, body .sectionContent div.formatted h6:first-child {
+  margin-top: 10px !important;
+  padding-top: 0 !important;
+}
+
+body .sectionContent div.formatted h1:hover a.anchor, body .sectionContent div.formatted h2:hover a.anchor, body .sectionContent div.formatted h3:hover a.anchor, body .sectionContent div.formatted h4:hover a.anchor, body .sectionContent div.formatted h5:hover a.anchor, body .sectionContent div.formatted h6:hover a.anchor {
+  text-decoration: none;
+}
+
+body .sectionContent div.formatted h1 tt, body .sectionContent div.formatted h1 code {
+  font-size: inherit;
+}
+
+body .sectionContent div.formatted h2 tt, body .sectionContent div.formatted h2 code {
+  font-size: inherit;
+}
+
+body .sectionContent div.formatted h3 tt, body .sectionContent div.formatted h3 code {
+  font-size: inherit;
+}
+
+body .sectionContent div.formatted h4 tt, body .sectionContent div.formatted h4 code {
+  font-size: inherit;
+}
+
+body .sectionContent div.formatted h5 tt, body .sectionContent div.formatted h5 code {
+  font-size: inherit;
+}
+
+body .sectionContent div.formatted h6 tt, body .sectionContent div.formatted h6 code {
+  font-size: inherit;
+}
+
+body .sectionContent div.formatted h1 {
+  font-size: 28px !important;
+  color: black;
+}
+
+body .sectionContent div.formatted h2 {
+  font-size: 24px !important;
+  border-bottom: 1px solid #CCC;
+  color: black !important;
+}
+
+body .sectionContent div.formatted h3 {
+  font-size: 18px !important;
+}
+
+body .sectionContent div.formatted h4 {
+  font-size: 16px !important;
+}
+
+body .sectionContent div.formatted h5 {
+  font-size: 14px !important;
+}
+
+body .sectionContent div.formatted h6 {
+  color: #777 !important;
+  font-size: 14px !important;
+}
+
+body .sectionContent div.formatted p div {
+  margin: 0 0 10px 0;  
+}
+
+body .sectionContent div.formatted p {
+  margin:10px 0px;
+  word-break: break-word;
+}
+
+
+
+body .sectionContent div.formatted hr {
+  border: 0 none;
+  background-color: #CCC;
+  height: 2px;
+  padding: 0;
+}
+
+body .sectionContent div.formatted  > h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+body .sectionContent div.formatted  > h1:first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+body .sectionContent div.formatted  > h1:first-child + h2 {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+body .sectionContent div.formatted  > h3:first-child, body .sectionContent div.formatted  > h4:first-child, body .sectionContent div.formatted  > h5:first-child, body .sectionContent div.formatted  > h6:first-child {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+body .sectionContent div.formatted a:first-child h1, body .sectionContent div.formatted a:first-child h2, body .sectionContent div.formatted a:first-child h3, body .sectionContent div.formatted a:first-child h4, body .sectionContent div.formatted a:first-child h5, body .sectionContent div.formatted a:first-child h6 {
+  margin-top: 0;
+  padding-top: 0;
+}
+
+body .sectionContent div.formatted h1 p, body .sectionContent div.formatted h2 p, body .sectionContent div.formatted h3 p, body .sectionContent div.formatted h4 p, body .sectionContent div.formatted h5 p, body .sectionContent div.formatted h6 p {
+  margin-top: 0;
+}
+
+body .sectionContent div.formatted li p.first {
+  display: inline-block !important;
+}
+
+body .sectionContent div.formatted ul, body .sectionContent div.formatted ol, body .sectionContent .redactor-editor ul, body .sectionContent .redactor-editor ol, body .sectionContent .fr-view ul, body .sectionContent .fr-view ol {
+  padding-left: 30px !important;
+  margin-top:10px !important;
+  margin-bottom:10px !important;
+}
+
+body .sectionContent div.formatted ol ol li {
+  list-style-type: lower-alpha;
+}
+body .sectionContent div.formatted ol ol ol li {
+  list-style-type: lower-roman;
+}
+
+body .sectionContent div.formatted ul :first-child, body .sectionContent div.formatted ol :first-child, body .sectionContent .redactor-editor ul :first-child, body .sectionContent .redactor-editor ol :first-child, body .sectionContent .fr-view ul :first-child, body .sectionContent .fr-view ol :first-child {
+  margin-top: 0 !important;
+}
+
+body .sectionContent div.formatted ul :last-child, body .sectionContent div.formatted ol :last-child, body .sectionContent .redactor-editor ul :last-child, body .sectionContent .redactor-editor ol :last-child, body .sectionContent .fr-view ul :last-child, body .sectionContent .fr-view ol :last-child {
+  margin-bottom: 10px !important;
+}
+
+body .sectionContent div.formatted ul :last-child li, body .sectionContent div.formatted ol :last-child li {
+  margin-top:5px !important;
+  margin-bottom:5px !important;
+  line-height: 1.1 !important;
+}
+
+body .sectionContent div.formatted dl {
+  padding: 0 !important;
+}
+
+body .sectionContent div.formatted dl dt {
+  font-size: 14px;
+  font-weight: bold;
+  font-style: italic;
+  padding: 0;
+  margin: 15px 0 5px;
+}
+
+body .sectionContent div.formatted dl dt:first-child {
+  padding: 0;
+}
+
+body .sectionContent div.formatted dl dt > :first-child {
+  margin-top: 0;
+}
+
+body .sectionContent div.formatted dl dt > :last-child {
+  margin-bottom: 0;
+}
+
+body .sectionContent div.formatted dl dd {
+  margin: 0 0 15px;
+  padding: 0 15px;
+}
+
+body .sectionContent div.formatted dl dd > :first-child {
+  margin-top: 0;
+}
+
+body .sectionContent div.formatted dl dd > :last-child {
+  margin-bottom: 0;
+}
+
+body .sectionContent div.formatted blockquote, body .sectionContent .redactor-editor blockquote, body .sectionContent .fr-view blockquote {
+  border-left: 4px solid #DDD;
+  padding: 5px 10px !important;
+  color: #777;
+}
+
+body .sectionContent div.formatted blockquote p, body .sectionContent .redactor-editor blockquote p, body .sectionContent .fr-view blockquote p {
+  font-size:14px !important;
+  color: #777;
+}
+
+body .sectionContent div.formatted blockquote > :first-child, body .sectionContent .redactor-editor blockquote > :first-child, body .sectionContent .fr-view blockquote > :first-child {
+  margin-top: 0;
+}
+
+body .sectionContent div.formatted blockquote > :last-child, body .sectionContent .redactor-editor blockquote > :last-child, body .sectionContent .fr-view blockquote > :last-child {
+  margin-bottom: 0;
+}
+
+body .sectionContent div.formatted table, body .sectionContent div.formatted .fr-view table {
+  padding: 0;
+  word-break: normal; 
+}
+
+body .sectionContent div.formatted table tr, body .sectionContent div.formatted .fr-view table tr {
+  border-top: 1px solid #CCC;
+  background-color: white;
+  margin: 0;
+  padding: 0;
+}
+
+body .sectionContent div.formatted table tr:nth-child(2n), body .sectionContent div.formatted .fr-view table tr:nth-child(2n) {
+  background-color: #f8f8f8;
+}
+
+body .sectionContent div.formatted table tr th, body .sectionContent div.formatted .fr-view table tr th {
+  font-weight: bold;
+  border: 1px solid #CCC;
+  text-align: left;
+  margin: 0;
+  padding: 6px 13px;
+}
+
+body .sectionContent div.formatted table tr td, body .sectionContent div.formatted .fr-view table tr td {
+  border: 1px solid #CCC;
+  text-align: left;
+  margin: 0;
+  padding: 6px 13px;
+}
+
+body .sectionContent div.formatted table tr th :first-child, body .sectionContent div.formatted table tr td :first-child, body .sectionContent div.formatted .fr-view table tr td :first-child {
+  margin-top: 0;
+}
+
+body .sectionContent div.formatted table tr th :last-child, body .sectionContent div.formatted table tr td :last-child, body .sectionContent div.formatted .fr-view table tr td :last-child {
+  margin-bottom: 0;
+}
+
+body .sectionContent div.formatted p img, body .sectionContent div.formatted div img {
+  max-width: 100%;
+}
+
+body .sectionContent div.t_ContentContainer div.formatted img {
+  max-width: 100%;
+  width: auto;
+  height: auto;
+}
+
+body .sectionContent div.formatted span.frame {
+  display: block;
+  overflow: hidden;
+}
+
+body .sectionContent div.formatted span.frame > span {
+  border: 1px solid #DDD;
+  display: block;
+  float: left;
+  overflow: hidden;
+  margin: 13px 0 0;
+  padding: 7px;
+  width: auto;
+}
+
+body .sectionContent div.formatted span.frame span img {
+  display: block;
+  float: left;
+}
+
+body .sectionContent div.formatted span.frame span span {
+  clear: both;
+  color: #333;
+  display: block;
+  padding: 5px 0 0;
+}
+
+body .sectionContent div.formatted span.align-center {
+  display: block;
+  overflow: hidden;
+  clear: both;
+}
+
+body .sectionContent div.formatted span.align-center > span {
+  display: block;
+  overflow: hidden;
+  margin: 13px auto 0;
+  text-align: center;
+}
+
+body .sectionContent div.formatted span.align-center span img {
+  margin: 0 auto;
+  text-align: center;
+}
+
+body .sectionContent div.formatted span.align-right {
+  display: block;
+  overflow: hidden;
+  clear: both;
+}
+
+body .sectionContent div.formatted span.align-right > span {
+  display: block;
+  overflow: hidden;
+  margin: 13px 0 0;
+  text-align: right;
+}
+
+body .sectionContent div.formatted span.align-right span img {
+  margin: 0;
+  text-align: right;
+}
+
+body .sectionContent div.formatted span.float-left {
+  display: block;
+  margin-right: 13px;
+  overflow: hidden;
+  float: left;
+}
+
+span.float-left span {
+  margin: 13px 0 0;
+}
+
+body .sectionContent div.formatted span.float-right {
+  display: block;
+  margin-left: 13px;
+  overflow: hidden;
+  float: right;
+}
+
+body .sectionContent div.formatted span.float-right > span {
+  display: block;
+  overflow: hidden;
+  margin: 13px auto 0;
+  text-align: right;
+}
+
+body .sectionContent div.formatted code, body .sectionContent div.formatted tt, body .sectionContent div.redactor-editor pre, body .sectionContent .fr-view pre {
+  margin: 0 2px;
+  padding: 0 5px;
+  white-space: pre-wrap;
+  border: 1px solid #eaeaea;
+  background-color: #f8f8f8;
+  border-radius: 3px;
+}
+
+body .sectionContent div.formatted pre code, body .sectionContent div.formatted .fr-view pre code {
+  margin: 0;
+  padding: 0;
+  white-space: pre-wrap;
+  border: none;
+  background: transparent;
+}
+
+body .sectionContent div.formatted pre, body .sectionContent div.formatted .fr-view pre {
+  background-color: #f8f8f8;
+  border: 1px solid #CCC;
+  font-size: 13px;
+  line-height: 19px;
+  overflow: auto;
+  padding: 6px 10px;
+  border-radius: 3px;
+  white-space: pre-wrap;
+}
+
+body .sectionContent div.formatted .highlight pre {
+  background-color: #f8f8f8;
+  border: 1px solid #CCC;
+  font-size: 13px;
+  line-height: 19px;
+  overflow: auto;
+  padding: 6px 10px;
+  border-radius: 3px;
+}
+
+body .sectionContent div.redactor-editor code, body .sectionContent div.fr-view code {
+  border: 1px solid #eaeaea !important;
+  background-color: #f8f8f8 !important;
+  border-radius: 3px !important;
+}
+
+body .sectionContent div.formatted pre code, body .sectionContent div.formatted pre tt {
+  background-color: transparent;
+  border: none;
+}
+
+nobr {
+  white-space: normal !important;
+}
+
+body .sectionContent div.formatted table.borderless, body .sectionContent div.formatted table.borderless td, body .sectionContent div.formatted table.borderless th {
+  border:none !important;
+  padding:0px !important;
+  margin:0px !important;
+  background-color:transparent !important;
+}
+
+/* Diff Classes */
+span.diff-html-changed {
+  font-family: "Andale Mono" monospace;
+  font-size:80%;
+}
+
+span.diff-html-removed {
+  font-size:100%;
+  text-decoration:line-through;
+  color:#999;
+}
+
+span.diff-html-added {
+  font-size:100%;
+  background-color: #ccffcc; /* light green */
+}
+
+span.diff-html-added img {
+  border:10px solid #ccffcc;
+}
+
+*[dir="rtl"] {
+  direction: rtl !important;
+  unicode-bidi: embed !important;  
+  text-align:right!important;
+}
+
+.atwho-inserted {
+    display: inline-block;
+    border:1px solid #DBDBDB;
+    background-color:#E1E1E1;
+    color:#444;
+    border-radius: 5px;
+    font-size:12px;
+    padding:1px 2px;
+}
+			</style>
+		</head>
+
+		<body>
+			<p>Generated for Prasathbabu Chandrasekaran at 12:15PM 25/02/2026</p>
+
+			
+				<h2>[36026017] WTLC iOS V1.0.0 B10 - ISSUES</h2>
+				
+
+				
+
+				<h3>Details</h3>
+				<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+					<tr>
+						<td class="item">Status</td>
+						<td>Task is active</td>
+					</tr>
+					
+					<tr>
+						<td class="item">Start date</td>
+						<td>
+							
+								Not specified
+							
+						</td>
+					</tr>
+					<tr>
+						<td class="item">Due date</td>
+						<td>
+							
+								Not specified
+							
+						</td>
+					</tr>
+					
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+					<tr>
+						<td class="item">Estimated time</td>
+						<td>Not specified</td>
+					</tr>
+					
+					
+					<tr>
+						<td class="item">Privacy</td>
+						<td>Task is not private</td>
+					</tr>
+					<tr>
+						<td class="item">Progress</td>
+						<td>0%</td>
+					</tr>
+					<tr>
+						<td class="item">Assigned to</td>
+						<td>Anyone</td>
+					</tr>
+					<tr>
+						<td class="item">Assigned by</td>
+						<td>RamKumar M</td>
+					</tr>
+					
+						<tr>
+							<td class="item">Date assigned</td>
+							<td>19/02/2026 8:55AM</td>
+						</tr>
+					
+					<tr>
+						<td class="item">Task list</td>
+						<td>Patron App</td>
+					</tr>
+					<tr>
+						<td class="item">Project</td>
+						<td>WTLC</td>
+					</tr>
+					<tr>
+						<td class="item">Company</td>
+						<td>REDEEMX PTY LTD</td>
+					</tr>
+					
+						<tr>
+							<td class="item">Last modified</td>
+							<td>25/02/2026 12:09PM</td>
+						</tr>
+					
+					
+				</table>
+
+				
+
+				
+
+				
+
+			<div id="activity">
+				
+					
+
+		<div class="projectActivity">
+		<table class="overview" cellpadding="0" cellspacing="0" width=100%>
+		
+
+			
+
+			
+			
+				
+					
+						
+					
+				
+			
+			
+
+			
+			
+			
+
+			
+				
+			
+
+			
+				
+			
+
+			<tr class=" task">
+
+			<td style="background-color:#f6f6f6" class="date" title="19 Feb" width=100>
+
+				
+					
+						<span style="padding:2px;">19 Feb 2026</span>
+					
+				
+
+			</td>
+
+			<td class="action" style="text-align:left">
+				
+						
+								
+
+								
+								
+								
+
+								Created and assigned at 8:55AM by RamKumar M. to 
+							
+					
+			</td>
+
+			<td class="item" style="text-align:right">
+
+			
+				<span style="font-size:11px;font-weight:normal;">Patron App</span>
+			
+
+			</td>
+
+			<td width=16 ></td>
+			</tr>
+		
+		</table>
+		</div>
+
+		
+				
+			</div>
+		
+
+				
+
+				
+
+				
+					
+
+	
+
+	
+
+	
+
+	
+
+	
+
+	
+					
+						
+		<h3>Sub Tasks</h3>
+		
+			<ul>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [35934225] If click &quot;Add to Apple Wallet&quot; button - It display App Logo image as &quot;BLURRY&quot;</h2>
+					
+						<p><p>Refer below screenshot:</p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1SZFr-zBotUvK57w4Zr2eUwzZdKsj4l0R/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1SZFr-zBotUvK57w4Zr2eUwzZdKsj4l0R/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>0%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Rajiv Kumar J., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>30/01/2026 6:17PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>25/02/2026 12:09PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >Repeated Issue</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026256] In &quot;Member &amp; Guest Registration&quot; pages, Need to change &quot;Filled icons&quot; as &quot;Lined icons&quot;</h2>
+					
+						<p><p>Steps:</p>
+<p>» Install &amp; Open the app</p>
+<p>» Stay in PROFILE page, it display &quot;Member Registration&quot; page</p>
+<p>» For all the Input fields, the icon images looks in FILLED icon type. &quot;Membership number, DOB, Post code&quot; icons are not match as per Mockup design <strong>(ISSUE)</strong></p>
+<p><strong>Note:</strong></p>
+<p><strong>The icon changes should applicable in &quot;Use my name&quot; text hyperlink fields also. (Ex: First Name, Last Name fields)</strong></p>
+<p><strong>As per mockup, the &quot;Post code&quot; field icon image not match with App - Post code image.</strong></p>
+<p><strong>Refer below screenshots:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1NYAM5agMI87Sl6vVukRZHlLICHV2ODxT/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1NYAM5agMI87Sl6vVukRZHlLICHV2ODxT/view?usp=drive_link</a><br />
+<a rel="nofollow" href="https://drive.google.com/file/d/11-kcjOd0OgJ9cJgWCWAEO9Pg7FO-Cwoq/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11-kcjOd0OgJ9cJgWCWAEO9Pg7FO-Cwoq/view?usp=drive_link</a><br />
+<a rel="nofollow" href="https://drive.google.com/file/d/1zf5tNgnE7ZnyOp6VcbDleP8eW3jkROhg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1zf5tNgnE7ZnyOp6VcbDleP8eW3jkROhg/view?usp=drive_link</a><br />
+<a rel="nofollow" href="https://drive.google.com/file/d/150peb4EdSq2EHL-G13ZcqY81UX_YxlwI/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/150peb4EdSq2EHL-G13ZcqY81UX_YxlwI/view?usp=drive_link</a> (MOCKUP Reference)</p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>0%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Saravanakumar A.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 10:11AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>25/02/2026 12:08PM</td>
+							</tr>
+						
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026031] Non Register - If click &quot;Sharelink icon&quot; in any External URL pages, it display a BLUE empty screen &amp; Footer selected as &quot;Profile&quot; wrongly. (Expected: It redirect to Member Registration page)</h2>
+					
+						<p><p>Steps:</p>
+<p>» Install the app &amp; Open the app</p>
+<p>» Click &quot;More menu→About Us&quot; page, it display 3 List item pages with preview image.</p>
+<p>» If click any External URL pages, it open the pages with &quot;Sharelink icon&quot; at right corner.</p>
+<p>» It display &quot;A Blue Background Empty screen&quot; &amp; Footer selected as &quot;Profile&quot; wrongly. <strong>(ISSUE)</strong></p>
+<p><strong>External URL pages List:</strong></p>
+<ol>
+<li>
+<p>Content → More → About Us → Meet the Team</p>
+</li>
+<li>
+<p>Content → More → About Us → Positions Vacant</p>
+</li>
+</ol>
+<p><strong>Expected:</strong></p>
+<p><strong>If click &quot;Sharelink&quot; icon in any external URL pages, it redirect to &quot;Member Registration&quot; page</strong></p>
+<p><strong>Refer below video recording:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1P56VpxYwccHVxq0zVUzArIyNXsVIuM1R/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1P56VpxYwccHVxq0zVUzArIyNXsVIuM1R/view?usp=drive_link</a> (Video recording)</p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1UixpBoQkKB-KNqGZ5rHhqaBgxZPk2xrt/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1UixpBoQkKB-KNqGZ5rHhqaBgxZPk2xrt/view?usp=drive_link</a> (Screenshot of Blue screen)</p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>80%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 9:10AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>20/02/2026 3:41PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026204] Non Register-If set &quot;DEVICEAPPFEATURES&quot; &amp; Click &quot;Update&quot;, in patron app, it display a message box with Ok button. Click Ok button redirect to Home page, again click &quot;Profile&quot; page it display a Loading screen for long time</h2>
+					
+						<p><p>Steps:</p>
+<p>» Install &amp; Open the app, Click Footer &quot;Profile&quot;</p>
+<p>» Now set &quot;Individual Device Update Flag&quot; DAF via RXWEB:<br />
+DEVICEAPPFEATURES == ON</p>
+<p>» Click &quot;Update&quot; button</p>
+<p>» In Patron app, it display a Message box &quot;App data updated successfully&quot; with OK button.</p>
+<p>» Click &quot;Ok&quot; button, it redirect to Home page.</p>
+<p>» Now again click &quot;Profile&quot; footer icon, it display a Loading icon at center more than 15 minitues. Once kill and relaunch the app then only app works. <strong>(ISSUE)</strong></p>
+<p><strong>Note:</strong></p>
+<p><strong>This above issue occurs in all the &quot;Update Channel&quot; cases (Ex: If stay in Home page, T&amp;C page, Member/Guest Registration pages etc..)</strong></p>
+<p><strong>Refer below video recording:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1lB6SdXixgl02am2VhCSw5rQKbfXmzDuG/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1lB6SdXixgl02am2VhCSw5rQKbfXmzDuG/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 9:41AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>20/02/2026 3:42PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026322] Non Register - If click &quot;My Profile&quot; page deeplink, then it display the app with a Loading screen for Long time</h2>
+					
+						<p><p>Steps:</p>
+<p>» App not installed / App installed not yet opened / App in Background / App in Kill status</p>
+<p>» If click below deeplink, then App open and display Home page with LOADING symbol at center more than 15 mins. <strong>(ISSUE)</strong></p>
+<p><strong>DEEPLINK:</strong></p>
+<p><strong>My Profile -</strong> <a rel="nofollow" href="https://cua.rxcx.au/pkEh" target="_blank"><strong>https://cua.rxcx.au/pkEh</strong></a></p>
+<p><strong>Expected Result:</strong></p>
+<p>Should open the app &amp; Display &quot;My Profile&quot; page (Member) (or) Member Registration page (Non register)</p>
+<p><strong>Note:</strong></p>
+<p><strong>Once kill the app &amp; Reopen then only app works.</strong></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 11:20AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>20/02/2026 3:41PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026358] App installed not yet open case - Click any deeplinks, it display respective page with &quot;Multiple times&quot; wrongly.</h2>
+					
+						<p><p>Steps:</p>
+<p>» Non Register - App installed not yet open case</p>
+<p>» Click below listed Deeplinks, it redirect to APP and display respective pages two times wrongly. <strong>(ISSUE)</strong></p>
+<p><strong>DEEPLINKS:</strong></p>
+<p>List view pages:</p>
+<p>Content - About Us - <a rel="nofollow" href="https://cua.rxcx.au/TAlx" target="_blank">https://cua.rxcx.au/TAlx</a></p>
+<p>Content - More - Gift Shop - <a rel="nofollow" href="https://cua.rxcx.au/ciPr" target="_blank">https://cua.rxcx.au/ciPr</a></p>
+<p>Content - Functions - WEDDINGS (HTML) - <a rel="nofollow" href="https://cua.rxcx.au/yX5b" target="_blank">https://cua.rxcx.au/yX5b</a></p>
+<p>Content - About us - Meet the Team (EXTERNAL URL) - <a rel="nofollow" href="https://cua.rxcx.au/vXMu" target="_blank">https://cua.rxcx.au/vXMu</a></p>
+<p>My Rewards - <a rel="nofollow" href="https://cua.rxcx.au/UHIz" target="_blank">https://cua.rxcx.au/UHIz</a></p>
+<p><strong>PMGWID:</strong></p>
+<p><strong>802 Command Call PMGWID: 162187</strong><br />
+<strong>502 Command Call PMGWID: 162188 to 162195 &amp; 162198</strong><br />
+<strong>803 Command Call PMGWID: 162199</strong><br />
+<strong>502 Command Call PMGWID: 162200 &amp; 162201</strong></p>
+<p><strong>Refer below video recording:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1l_EastxXRYy2M-KUwTJh6fipS4-fdF0N/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1l_EastxXRYy2M-KUwTJh6fipS4-fdF0N/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 11:34AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>23/02/2026 1:05PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026490] Register as Member - After choose Interests, App landed to Profile page, but PMGW Command call for 160 not triggers &amp; Home page widgets not displayed (Ex: My Rewards, Giftshop, Games)</h2>
+					
+						<p><p>Steps:</p>
+<p>» Install Test Flight app</p>
+<p>» Open the app &amp; Register as Member</p>
+<p>» Then it display a Loading screen &amp; Landed to &quot;PROFILE&quot; page.</p>
+<p>» But more than 10 mins app not received, 160 Command call &amp; Online attendance Game popup also not displayed. <strong>(ISSUE-1)</strong></p>
+<p>» If go to &quot;Home&quot; page, it display &quot;Horizontal Banner image&quot; &amp; Text &quot;Good TImes | Good Mates&quot; text only. Expected: It should display &quot;MY REWARDS&quot; widget and &quot;Giftshop&quot; widget. <strong>(ISSUE-2)</strong></p>
+<p>» If go to &quot;MY REWARDS&quot; it display a TICKET reward, then come back to HOME page, it display &quot;MY REWARDS&quot; widget.</p>
+<p>» If go to &quot;More→Giftshop&quot; it display a Giftshop List view item, Come back to Home page, it display &quot;Giftshop&quot; widget.</p>
+<p><br />
+<strong>What’s On Comp details:</strong></p>
+<p>Comp name : RX Test comp with eTickets</p>
+<p>Comp id : 30</p>
+<p><strong>Giftshop Comp details:</strong></p>
+<p>Comp Name: RX Umberlla</p>
+<p>Comp id : 64</p>
+<p><strong>PMGWID:</strong></p>
+<p><strong>871 Command Call: 163607<br />
+502 Command Call: 163608 to 163615<br />
+727 Command Call: 163617<br />
+502 Command Call: 163634 to 163644</strong></p>
+<p><strong>NOTE:</strong></p>
+<p><strong>After Kill the app &amp; Reopen then only 160 Command call triggers &amp; Display &quot;Game UI&quot;. Now all the Widgets display respective contents.</strong></p>
+<p><br />
+<strong>PMGWID after Kill and Relaunch:</strong></p>
+<p>802 Command Call: 163746<br />
+160 Command Call: 163747<br />
+502 Command Call: 163748 to 163750</p>
+<p>Refer below video recording:</p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1ASbnjCLue5-MMm4dCPQj285RwymSWhV5/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1ASbnjCLue5-MMm4dCPQj285RwymSWhV5/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 1:05PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>23/02/2026 4:50PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026493] Member - In &quot;Giftshop&quot; List view page, if accidently double click the item, it display &quot;Multiple times&quot; &amp; Preview image of Giftshop item display with bottom cutted image</h2>
+					
+						<p><p>Steps:</p>
+<p>» Register as Member</p>
+<p>» Click &quot;More→Giftshop&quot;</p>
+<p>» It display &quot;Giftshop&quot; list view page with a Item &quot;RX Umberlla&quot;, The Preview image Umberlla was display with bottom cutted image. <strong>(ISSUE-1)</strong></p>
+<p>» If accidentally Double click the &quot;RX Umberlla&quot; item, It display respective Giftshop HTML page &quot;Multiple Time&quot; <strong>(ISSUE-2)</strong></p>
+<p>» If double click &quot;Home→Gift shop widget&quot; item, it display respective page &quot;Multiple Times&quot; <strong>(ISSUE-3)</strong></p>
+<p><strong>PMGWID:</strong></p>
+<p>502 Command Call: 163888<br />
+200 Command Call-1: 163889<br />
+200 Command Call-2: 163890</p>
+<p><strong>Refer below video recording:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1Nf_XonkpIGbGuz582QcLS-uSGjeI6Uw0/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1Nf_XonkpIGbGuz582QcLS-uSGjeI6Uw0/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 1:20PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>23/02/2026 11:11AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026528] Member - In Home page, &quot;My Rewards&quot; widget items scrolled unnecessary during scroll upwards from Text &quot;Good Times Good Mates&quot;</h2>
+					
+						<p><p>Steps:</p>
+<p>» Register as Member</p>
+<p>» Stay in Home page</p>
+<p>» It display Widgets in Carded view with &quot;My Rewards&quot;, &quot;Games&quot;, &quot;Gift Shop&quot;</p>
+<p>» Visit all the widget &amp; stay near text &quot;Good Times | Good Mates&quot;.</p>
+<p>» Now scroll downwards from &quot;Good Times| Good Mates&quot; text, it display &quot;My Rewards&quot; widget was &quot;Auto Scorll/swiped from Left to Right&quot; every time. <strong>(ISSUE)</strong></p>
+<p><strong>Refer below video recording:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1OZh9DczbE6LU1DoFMCtMhGmhLvoObxGd/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1OZh9DczbE6LU1DoFMCtMhGmhLvoObxGd/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 1:59PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>23/02/2026 10:51AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026940] Member - In Home page all the widgets background shadow not match with Mockup design (Ex: My Rewards, Games, Giftshop)</h2>
+					
+						<p><p>Steps:</p>
+<p>» Register as Member</p>
+<p>» Stay in HOME page</p>
+<p>» All the Widgets outline background not display with Shadow. In Mockup it display with Shadow background. <strong>(ISSUE)</strong></p>
+<p>Note:</p>
+<p>This issue occurs in &quot;My Rewards&quot;, &quot;Games&quot;, &quot;Giftshop&quot; widgets</p>
+<p><strong>Refer below screenshots:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1FQ3e13hcYphYqedlO5fnFolFuCUEfNMS/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1FQ3e13hcYphYqedlO5fnFolFuCUEfNMS/view?usp=drive_link</a> (Home widgets)</p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1aZEeVF8qQ3Tf7PbBRq55QDYAc_RwH5jb/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1aZEeVF8qQ3Tf7PbBRq55QDYAc_RwH5jb/view?usp=drive_link</a> (Mockup reference)</p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>90%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 3:12PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>20/02/2026 4:17PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026957] In Notification list view page - Need to change &quot;Clear All&quot; button design, it looks like Regular text format not as per button format.</h2>
+					
+						<p><p>Steps:</p>
+<p>» Register as Member</p>
+<p>» Click &quot;Profile→Notifications&quot;</p>
+<p>» It display Notifications in List view page, The &quot;Clear All&quot; display as Regular text. Need to change it as a Button. <strong>(ISSUE-1)</strong></p>
+<p><strong>Refer below screenshots:</strong></p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1j9gCQAtRLi1S0JIKiumdhDjZfAhXapHP/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1j9gCQAtRLi1S0JIKiumdhDjZfAhXapHP/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>0%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 3:42PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>19/02/2026 5:15PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >SUGGESTION</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36026965] Member - If click &quot;More-&gt;Feedback&quot; page, it display a Loading screen for Long time</h2>
+					
+						<p><p>Steps:</p>
+<p>» Register as Member</p>
+<p>» Go to &quot;More→Feedback&quot;, it display a Loading symbol at center of More menu page. This loading display Long time. <strong>(ISSUE)</strong></p>
+<p><strong>»</strong> If kill the app &amp; reopen then only app works.</p>
+<p>PMGWID:</p>
+<p>200 Command Call PMGWID: <strong>165064</strong></p>
+<p>Refer below video recording:</p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/18Em2hZq6RN4_dL5Pc4-OvBpRRMlKEFGG/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/18Em2hZq6RN4_dL5Pc4-OvBpRRMlKEFGG/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>80%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 3:56PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>20/02/2026 4:17PM</td>
+							</tr>
+						
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+			<ul>
+			
+				
+
+				<li>
+					<h2 style="font-size:14px;"> [36027012] Member - Stay in Home page with Giftshop widget, if EXPIRE the Giftshop comp, it display Shimmer effort for Long time. After pull to refresh it disappear from Home page</h2>
+					
+						<p><p>Steps:</p>
+<p>» Register as member</p>
+<p>» Stay in Home page Giftshop widget &quot;RX Umberalla&quot;</p>
+<p>» From RXWEB, Expire the Giftshop comp &amp; In Individual Device Update Flag, it set &quot;GIFTSHOP&quot; in ON state &amp; Click &quot;Update&quot; button.<br />
+Comp Name:  RX Umberlla<br />
+Comp id :       64</p>
+<p>» Once clear the Update channel, in patron app, The Home page Giftshop widget display with a Shimmer effort for Long time. <strong>(ISSUE)</strong></p>
+<p>» If Pull to refresh in Home page, then only the Shimmer effort was disappear and Giftshop comp also disappear.</p>
+<p>Refer below video recording:</p>
+<p><a rel="nofollow" href="https://drive.google.com/file/d/1orveolT0X6fOQ51wVj_m36qOaa9EH8P8/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1orveolT0X6fOQ51wVj_m36qOaa9EH8P8/view?usp=drive_link</a></p>
+</p>
+					
+					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+						<tr>
+							<td class="item">Status</td>
+							<td>Task is active</td>
+						</tr>
+						
+						<tr>
+							<td class="item">Start date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						<tr>
+							<td class="item">Due date</td>
+							<td>
+								
+									Not specified
+								
+							</td>
+						</tr>
+						
+
+		
+		
+
+		
+		
+
+		
+		
+		
+
+
+		
+		
+
+		
+		
+			
+				
+					
+					
+					
+				
+			
+		
+
+		
+		
+		
+
+		
+
+		
+		
+
+		
+		
+
+		
+		
+						<tr>
+							<td class="item">Estimated time</td>
+							<td>Not specified</td>
+						</tr>
+						
+						
+						<tr>
+							<td class="item">Privacy</td>
+							<td>Task is not private</td>
+						</tr>
+						<tr>
+							<td class="item">Progress</td>
+							<td>80%</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned to</td>
+							<td>Prasathbabu C., Thirumalai S.</td>
+						</tr>
+						<tr>
+							<td class="item">Assigned by</td>
+							<td>RamKumar M</td>
+						</tr>
+						
+							<tr>
+								<td class="item">Date assigned</td>
+								<td>19/02/2026 4:26PM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Last modified</td>
+								<td>23/02/2026 10:17AM</td>
+							</tr>
+						
+						
+							<tr>
+								<td class="item">Tags</td>
+								<td>
+				<span class="tagHolder" >
+				
+					<span >ISSUE</span>
+				
+				</span>
+			</td>
+							</tr>
+						
+					</table>
+				</li>
+			
+			</ul>
+		
+	
+					
+				
+			
+		</body>
+		</html>
+	

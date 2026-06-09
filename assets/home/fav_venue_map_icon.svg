@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-fav_venue_map_icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="fav_venue_map_icon" clip-path="url(#clip-fav_venue_map_icon)">
+    <path id="fav_venue_map_icon-2" data-name="fav_venue_map_icon" d="M150.08,0A156.51,156.51,0,0,0-6.25,156.33c0,108.352,156.49,293.409,156.49,293.409S306.41,259.344,306.41,156.33A156.51,156.51,0,0,0,150.08,0Zm47.159,202.11a66.51,66.51,0,1,1,19.62-47.169A66.71,66.71,0,0,1,197.239,202.11Zm0,0" transform="translate(105.92 31.13)" fill="#fff" stroke="#fff" stroke-width="1"/>
+  </g>
+</svg>

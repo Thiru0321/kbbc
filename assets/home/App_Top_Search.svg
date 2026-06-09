@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-App_Top_Search">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="App_Top_Search" clip-path="url(#clip-App_Top_Search)">
+    <path id="Icon_awesome-search" data-name="Icon awesome-search" d="M451.694,395.97l-89.176-89.176a21.45,21.45,0,0,0-15.206-6.261H332.733a185.959,185.959,0,1,0-32.2,32.2v14.579a21.45,21.45,0,0,0,6.261,15.206l89.176,89.176a21.378,21.378,0,0,0,30.322,0L451.6,426.381A21.567,21.567,0,0,0,451.694,395.97Zm-265.65-95.437A114.489,114.489,0,1,1,300.533,186.044,114.423,114.423,0,0,1,186.044,300.533Z" transform="translate(27.039 27)" fill="#fff" stroke="#fff" stroke-width="1"/>
+  </g>
+</svg>

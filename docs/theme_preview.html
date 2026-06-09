@@ -1,0 +1,1964 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Club App Theme Preview</title>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Raleway', sans-serif;
+            background: #1a1a2e;
+            min-height: 100vh;
+            display: flex;
+        }
+
+        /* ============ SIDEBAR - Color Controls ============ */
+        .sidebar {
+            width: 320px;
+            background: #16213e;
+            padding: 20px;
+            height: 100vh;
+            overflow-y: auto;
+            position: fixed;
+            left: 0;
+            top: 0;
+            border-right: 1px solid #0f3460;
+        }
+
+        .sidebar h1 {
+            color: #e94560;
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .sidebar h2 {
+            color: #fff;
+            font-size: 14px;
+            margin: 20px 0 10px 0;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #0f3460;
+        }
+
+        .sidebar p {
+            color: #888;
+            font-size: 11px;
+            margin-bottom: 15px;
+        }
+
+        .color-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+            margin-bottom: 15px;
+        }
+
+        .color-input {
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+        }
+
+        .color-input label {
+            color: #aaa;
+            font-size: 10px;
+            text-transform: uppercase;
+        }
+
+        .color-input input[type="color"] {
+            width: 100%;
+            height: 32px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            background: transparent;
+        }
+
+        .color-input input[type="color"]::-webkit-color-swatch-wrapper {
+            padding: 2px;
+        }
+
+        .color-input input[type="color"]::-webkit-color-swatch {
+            border-radius: 3px;
+            border: 1px solid #333;
+        }
+
+        .color-hex {
+            color: #666;
+            font-size: 9px;
+            font-family: monospace;
+        }
+
+        .preset-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 20px;
+        }
+
+        .preset-btn {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 11px;
+            font-weight: 600;
+            transition: all 0.2s;
+        }
+
+        .preset-btn:hover {
+            transform: scale(1.05);
+        }
+
+        .preset-gold {
+            background: linear-gradient(135deg, #D4A853, #E8C97A);
+            color: #1a1a1a;
+        }
+
+        .preset-blue {
+            background: linear-gradient(135deg, #0082BA, #29A3D6);
+            color: white;
+        }
+
+        .preset-purple {
+            background: linear-gradient(135deg, #6B5B95, #9B8DC2);
+            color: white;
+        }
+
+        .preset-green {
+            background: linear-gradient(135deg, #2E8B57, #3CB371);
+            color: white;
+        }
+
+        .preset-red {
+            background: linear-gradient(135deg, #C41E3A, #E74C3C);
+            color: white;
+        }
+
+        .export-btn {
+            width: 100%;
+            padding: 12px;
+            background: #e94560;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 12px;
+            margin-top: 10px;
+            transition: background 0.2s;
+        }
+
+        .export-btn:hover {
+            background: #ff6b6b;
+        }
+
+        /* ============ MAIN PREVIEW AREA ============ */
+        .preview-area {
+            margin-left: 320px;
+            flex: 1;
+            padding: 30px;
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: flex-start;
+        }
+
+        /* ============ PHONE FRAME ============ */
+        .phone-frame {
+            width: 375px;
+            height: 812px;
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+            position: relative;
+            background: var(--background);
+        }
+
+        .phone-notch {
+            position: absolute;
+            top: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 30px;
+            background: #000;
+            border-radius: 0 0 20px 20px;
+            z-index: 100;
+        }
+
+        .phone-content {
+            height: 100%;
+            overflow-y: auto;
+            padding-bottom: 100px;
+        }
+
+        /* ============ APP HEADER ============ */
+        .app-header {
+            background: var(--background);
+            padding: 50px 16px 20px 16px;
+            border-radius: 0 0 20px 20px;
+            position: relative;
+        }
+
+        .app-header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(0,0,0,0.1) 0%, transparent 100%);
+            border-radius: 0 0 20px 20px;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            color: var(--text-on-primary);
+            font-size: 14px;
+        }
+
+        .logo-text {
+            color: var(--text-primary);
+            font-weight: 700;
+            font-size: 16px;
+        }
+
+        .notification-icon {
+            width: 40px;
+            height: 40px;
+            background: var(--surface);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        /* ============ BANNER CAROUSEL ============ */
+        .banner-section {
+            padding: 16px;
+        }
+
+        .banner-card {
+            height: 160px;
+            background: linear-gradient(135deg, var(--primary-gradient-start), var(--primary-gradient-end));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-primary);
+            font-weight: 600;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .banner-card::after {
+            content: '';
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            opacity: 0.3;
+            border-radius: 50%;
+        }
+
+        .banner-dots {
+            display: flex;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 12px;
+        }
+
+        .banner-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--divider);
+        }
+
+        .banner-dot.active {
+            background: var(--primary);
+            width: 20px;
+            border-radius: 4px;
+        }
+
+        /* ============ SECTION TITLE ============ */
+        .section-header {
+            padding: 20px 16px 10px 16px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .section-title {
+            color: var(--text-primary);
+            font-size: 16px;
+            font-weight: 600;
+        }
+
+        .section-link {
+            color: var(--primary);
+            font-size: 12px;
+            font-weight: 500;
+        }
+
+        /* ============ REWARD CARDS ============ */
+        .cards-scroll {
+            display: flex;
+            gap: 12px;
+            padding: 0 16px;
+            overflow-x: auto;
+        }
+
+        .reward-card {
+            min-width: 140px;
+            background: var(--card-background);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px var(--card-shadow);
+            border: 1px solid var(--card-border);
+        }
+
+        .reward-card-image {
+            height: 100px;
+            background: linear-gradient(135deg, var(--surface-variant), var(--surface));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .reward-card-image .logo {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            opacity: 0.3;
+            border-radius: 8px;
+        }
+
+        .card-badge {
+            position: absolute;
+            top: 8px;
+            left: 8px;
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 9px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .badge-new { background: var(--badge-new); }
+        .badge-expiring { background: var(--badge-expiring); }
+        .badge-available { background: var(--badge-available); }
+
+        .reward-card-content {
+            padding: 10px;
+        }
+
+        .reward-card-title {
+            color: var(--text-primary);
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .reward-card-subtitle {
+            color: var(--text-secondary);
+            font-size: 10px;
+        }
+
+        /* ============ GAME CARDS ============ */
+        .game-card {
+            min-width: 200px;
+            height: 80px;
+            background: var(--card-background);
+            border-radius: 12px;
+            display: flex;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+
+        .game-card-content {
+            flex: 1;
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .game-card-title {
+            color: var(--text-primary);
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .game-card-subtitle {
+            color: var(--text-secondary);
+            font-size: 9px;
+            margin-top: 2px;
+        }
+
+        .game-card-image {
+            width: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .game-icon {
+            font-size: 24px;
+        }
+
+        /* ============ SERVICE PANEL ============ */
+        .service-panel {
+            margin: 16px;
+            background: linear-gradient(135deg, var(--service-gradient-start), var(--service-gradient-end));
+            border-radius: 16px;
+            padding: 16px;
+        }
+
+        .service-panel-title {
+            color: var(--text-primary);
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 12px;
+        }
+
+        .service-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .service-icon {
+            width: 44px;
+            height: 44px;
+            background: var(--surface);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+        .service-label {
+            color: var(--text-primary);
+            font-size: 9px;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        /* ============ ACCORDION SECTION ============ */
+        .accordion-section {
+            padding: 16px;
+        }
+
+        .accordion-item {
+            background: var(--surface);
+            border: 2px solid var(--primary);
+            border-radius: 12px;
+            margin-bottom: 10px;
+            overflow: hidden;
+        }
+
+        .accordion-item.expanded {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .accordion-header {
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+        }
+
+        .accordion-icon {
+            width: 28px;
+            height: 28px;
+            background: var(--primary);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-on-primary);
+            font-size: 14px;
+        }
+
+        .accordion-icon.outline {
+            background: transparent;
+            border: 2px solid var(--primary);
+            color: var(--primary);
+        }
+
+        .accordion-title {
+            flex: 1;
+            color: var(--text-primary);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .accordion-arrow {
+            color: var(--primary);
+            font-size: 16px;
+        }
+
+        .accordion-content {
+            padding: 0 16px 16px 16px;
+        }
+
+        .accordion-divider {
+            border-top: 1px dashed var(--primary);
+            opacity: 0.5;
+            margin: 0 0 12px 0;
+        }
+
+        .points-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 4px;
+        }
+
+        .points-icon {
+            width: 24px;
+            height: 24px;
+            background: var(--primary);
+            opacity: 0.15;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 12px;
+        }
+
+        .points-label {
+            color: var(--text-primary);
+            font-size: 12px;
+        }
+
+        .points-value {
+            font-weight: bold;
+            font-size: 14px;
+            color: var(--text-primary);
+        }
+
+        .points-hint {
+            color: var(--text-secondary);
+            font-size: 10px;
+            margin-left: 34px;
+            margin-bottom: 12px;
+        }
+
+        .wallet-item {
+            display: flex;
+            align-items: center;
+            padding: 8px 12px;
+            background: var(--primary);
+            opacity: 0.9;
+            border-radius: 8px;
+            margin-bottom: 6px;
+        }
+
+        .wallet-item-light {
+            background: rgba(212, 168, 83, 0.15);
+            border: 1px solid rgba(212, 168, 83, 0.4);
+        }
+
+        .wallet-item-icon {
+            width: 24px;
+            height: 24px;
+            background: var(--primary);
+            opacity: 0.2;
+            border-radius: 50%;
+            border: 1px solid var(--primary);
+            margin-right: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+        }
+
+        .wallet-item-label {
+            flex: 1;
+            color: var(--text-primary);
+            font-size: 11px;
+            font-weight: 500;
+        }
+
+        .wallet-item-value {
+            color: var(--text-primary);
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        /* ============ BOTTOM NAV ============ */
+        .bottom-nav {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 90px;
+            background: var(--nav-bar);
+            display: flex;
+            justify-content: space-around;
+            align-items: flex-end;
+            padding-bottom: 25px;
+        }
+
+        .nav-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .nav-icon {
+            font-size: 20px;
+            color: var(--nav-bar-icon);
+        }
+
+        .nav-icon.active {
+            color: var(--nav-bar-icon-active);
+        }
+
+        .nav-label {
+            font-size: 9px;
+            color: var(--nav-bar-icon);
+        }
+
+        .nav-label.active {
+            color: var(--nav-bar-icon-active);
+        }
+
+        .qr-button {
+            width: 56px;
+            height: 56px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+            color: var(--text-on-primary);
+            font-size: 24px;
+        }
+
+        /* ============ POPUP PREVIEW ============ */
+        .popup-preview {
+            width: 340px;
+            background: #1a1a2e;
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .popup-preview h3 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .popup-container {
+            background: var(--background);
+            border: 3px solid var(--primary);
+            border-radius: 20px;
+            overflow: hidden;
+        }
+
+        .popup-header {
+            background: var(--primary);
+            padding: 12px 16px;
+            text-align: center;
+        }
+
+        .popup-header-text {
+            color: var(--text-on-primary);
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .popup-content {
+            padding: 20px;
+        }
+
+        .popup-title {
+            color: var(--text-primary);
+            font-size: 18px;
+            font-weight: 700;
+            text-align: center;
+            margin-bottom: 8px;
+        }
+
+        .popup-subtitle {
+            color: var(--text-secondary);
+            font-size: 12px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .popup-input {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--primary);
+            border-radius: 10px;
+            background: var(--surface);
+            color: var(--text-primary);
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .popup-btn {
+            width: 100%;
+            padding: 14px;
+            background: var(--primary);
+            color: var(--text-on-primary);
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 2px 8px rgba(212, 168, 83, 0.3);
+        }
+
+        .popup-btn:hover {
+            transform: scale(1.02);
+            transition: transform 0.2s;
+        }
+
+        /* ============ REGISTER SECTION ============ */
+        .register-section {
+            padding: 16px;
+        }
+
+        .register-btn {
+            display: inline-block;
+            padding: 12px 32px;
+            background: var(--primary);
+            color: var(--text-on-primary);
+            border: none;
+            border-radius: 25px;
+            font-size: 14px;
+            font-weight: 600;
+            box-shadow: 0 2px 8px rgba(212, 168, 83, 0.3);
+        }
+
+        /* ============ CARD PREVIEW ============ */
+        .card-preview {
+            width: 340px;
+            background: #1a1a2e;
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .card-preview h3 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .full-card {
+            background: var(--card-background);
+            border-radius: 16px;
+            overflow: hidden;
+            border: 1px solid var(--card-border);
+        }
+
+        .full-card-image {
+            height: 180px;
+            background: linear-gradient(135deg, var(--surface-variant), var(--surface));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .full-card-image .logo {
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            opacity: 0.3;
+            border-radius: 12px;
+        }
+
+        .full-card-content {
+            padding: 16px;
+        }
+
+        .full-card-title {
+            color: var(--text-primary);
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .full-card-description {
+            color: var(--text-secondary);
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .full-card-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .card-expiry {
+            color: var(--badge-expiring);
+            font-size: 11px;
+            font-weight: 600;
+        }
+
+        .card-tickets {
+            background: var(--highlight);
+            color: var(--primary);
+            padding: 4px 10px;
+            border-radius: 12px;
+            font-size: 10px;
+            font-weight: 600;
+        }
+
+        /* ============ MEMBERSHIP CARD ============ */
+        .membership-card-preview {
+            width: 340px;
+            background: #1a1a2e;
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .membership-card-preview h3 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .membership-card {
+            background: var(--card-background);
+            border-radius: 16px;
+            /* No gold border - clean white card */
+            padding: 8px;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+        }
+
+        .membership-header-container {
+            position: relative;
+            margin-bottom: 8px;
+        }
+
+        .membership-header {
+            height: 70px;
+            background: var(--primary-dark);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            position: relative;
+        }
+
+        .membership-logo-icon {
+            width: 32px;
+            height: 32px;
+            background: var(--primary-dark);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-on-primary);
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .membership-logo-text {
+            color: var(--text-on-primary);
+            font-size: 16px;
+            font-weight: 700;
+            font-style: italic;
+        }
+
+        .membership-badge {
+            position: absolute;
+            top: 54px;
+            right: 8px;
+            background: var(--highlight);
+            padding: 6px 14px;
+            border-radius: 16px;
+            border: 1px solid rgba(0,0,0,0.1);
+        }
+
+        .membership-badge-text {
+            color: var(--text-primary);
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .membership-photo-container {
+            position: relative;
+            margin-top: -35px;
+            margin-left: 4px;
+            margin-bottom: 8px;
+        }
+
+        .membership-photo {
+            width: 70px;
+            height: 70px;
+            background: #BDBDBD;
+            border-radius: 50%;
+            /* No gold border - clean photo circle */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        .membership-photo-icon {
+            font-size: 32px;
+            color: #757575;
+        }
+
+        .membership-body {
+            padding: 8px 16px 12px 16px;
+        }
+
+        .membership-name {
+            color: var(--text-primary);
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .membership-info-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .membership-info-icon {
+            width: 20px;
+            height: 20px;
+            color: var(--text-primary);
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .membership-info-text {
+            color: var(--text-primary);
+            font-size: 13px;
+            flex: 1;
+        }
+
+        .membership-verified {
+            width: 20px;
+            height: 20px;
+            background: var(--badge-available);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 12px;
+        }
+
+        .membership-edit-btn {
+            width: 100%;
+            height: 44px;
+            background: var(--primary-dark);
+            border: none;
+            border-radius: 10px;
+            color: var(--text-on-primary);
+            font-family: 'Raleway', sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .membership-edit-btn:hover {
+            filter: brightness(1.1);
+        }
+
+        /* ============ SHIMMER PREVIEW ============ */
+        .shimmer-preview {
+            width: 340px;
+            background: #1a1a2e;
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .shimmer-preview h3 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .shimmer-card {
+            background: var(--card-background);
+            border-radius: 16px;
+            overflow: hidden;
+        }
+
+        .shimmer-image {
+            height: 120px;
+            background: linear-gradient(90deg, var(--surface-variant) 25%, var(--surface) 50%, var(--surface-variant) 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+        }
+
+        .shimmer-content {
+            padding: 16px;
+        }
+
+        .shimmer-line {
+            height: 14px;
+            background: linear-gradient(90deg, var(--surface-variant) 25%, var(--surface) 50%, var(--surface-variant) 75%);
+            background-size: 200% 100%;
+            animation: shimmer 1.5s infinite;
+            border-radius: 6px;
+            margin-bottom: 10px;
+        }
+
+        .shimmer-line.short {
+            width: 60%;
+        }
+
+        @keyframes shimmer {
+            0% { background-position: 200% 0; }
+            100% { background-position: -200% 0; }
+        }
+
+        /* ============ COLOR PALETTE DISPLAY ============ */
+        .color-palette {
+            width: 340px;
+            background: #1a1a2e;
+            border-radius: 20px;
+            padding: 20px;
+        }
+
+        .color-palette h3 {
+            color: #fff;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .palette-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+
+        .palette-item {
+            aspect-ratio: 1;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-size: 8px;
+            font-weight: 600;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .palette-item span {
+            margin-top: 4px;
+            font-size: 7px;
+            opacity: 0.7;
+        }
+
+        /* ============ JSON OUTPUT ============ */
+        .json-output {
+            margin-top: 15px;
+            background: #0d1117;
+            border-radius: 8px;
+            padding: 12px;
+            max-height: 200px;
+            overflow-y: auto;
+            display: none;
+        }
+
+        .json-output.visible {
+            display: block;
+        }
+
+        .json-output pre {
+            color: #7ee787;
+            font-size: 9px;
+            font-family: 'Monaco', monospace;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+    <!-- SIDEBAR - Color Controls -->
+    <div class="sidebar">
+        <h1>🎨 Theme Preview</h1>
+        <p>Customize colors and see live preview</p>
+
+        <h2>Presets</h2>
+        <div class="preset-buttons">
+            <button class="preset-btn preset-gold" onclick="applyPreset('gold')">Gold Theme</button>
+            <button class="preset-btn preset-blue" onclick="applyPreset('blue')">Blue Theme</button>
+            <button class="preset-btn preset-purple" onclick="applyPreset('purple')">Purple Theme</button>
+            <button class="preset-btn preset-green" onclick="applyPreset('green')">Green Theme</button>
+            <button class="preset-btn preset-red" onclick="applyPreset('red')">Red Theme</button>
+        </div>
+
+        <h2>Primary Brand</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Primary</label>
+                <input type="color" id="primary" value="#D4A853" onchange="updateColor('primary', this.value)">
+                <span class="color-hex" id="primary-hex">#D4A853</span>
+            </div>
+            <div class="color-input">
+                <label>Primary Light</label>
+                <input type="color" id="primary-light" value="#E8C97A" onchange="updateColor('primary-light', this.value)">
+                <span class="color-hex" id="primary-light-hex">#E8C97A</span>
+            </div>
+            <div class="color-input">
+                <label>Primary Dark</label>
+                <input type="color" id="primary-dark" value="#B8923D" onchange="updateColor('primary-dark', this.value)">
+                <span class="color-hex" id="primary-dark-hex">#B8923D</span>
+            </div>
+            <div class="color-input">
+                <label>Accent</label>
+                <input type="color" id="accent" value="#D4A853" onchange="updateColor('accent', this.value)">
+                <span class="color-hex" id="accent-hex">#D4A853</span>
+            </div>
+        </div>
+
+        <h2>Secondary Brand</h2>
+        <p>Secondary colors for highlights, badges, accents</p>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Secondary</label>
+                <input type="color" id="secondary" value="#FFF8E7" onchange="updateColor('secondary', this.value)">
+                <span class="color-hex" id="secondary-hex">#FFF8E7</span>
+            </div>
+            <div class="color-input">
+                <label>Secondary Light</label>
+                <input type="color" id="secondary-light" value="#FFFDF5" onchange="updateColor('secondary-light', this.value)">
+                <span class="color-hex" id="secondary-light-hex">#FFFDF5</span>
+            </div>
+            <div class="color-input">
+                <label>Secondary Dark</label>
+                <input type="color" id="secondary-dark" value="#F5ECD4" onchange="updateColor('secondary-dark', this.value)">
+                <span class="color-hex" id="secondary-dark-hex">#F5ECD4</span>
+            </div>
+        </div>
+
+        <h2>Backgrounds</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Background</label>
+                <input type="color" id="background" value="#F5F0E8" onchange="updateColor('background', this.value)">
+                <span class="color-hex" id="background-hex">#F5F0E8</span>
+            </div>
+            <div class="color-input">
+                <label>Surface</label>
+                <input type="color" id="surface" value="#FFFFFF" onchange="updateColor('surface', this.value)">
+                <span class="color-hex" id="surface-hex">#FFFFFF</span>
+            </div>
+            <div class="color-input">
+                <label>Surface Variant</label>
+                <input type="color" id="surface-variant" value="#FAF7F2" onchange="updateColor('surface-variant', this.value)">
+                <span class="color-hex" id="surface-variant-hex">#FAF7F2</span>
+            </div>
+            <div class="color-input">
+                <label>Highlight</label>
+                <input type="color" id="highlight" value="#FFF8E7" onchange="updateColor('highlight', this.value)">
+                <span class="color-hex" id="highlight-hex">#FFF8E7</span>
+            </div>
+        </div>
+
+        <h2>Navigation</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Nav Bar</label>
+                <input type="color" id="nav-bar" value="#1A1A1A" onchange="updateColor('nav-bar', this.value)">
+                <span class="color-hex" id="nav-bar-hex">#1A1A1A</span>
+            </div>
+            <div class="color-input">
+                <label>Nav Icon</label>
+                <input type="color" id="nav-bar-icon" value="#FFFFFF" onchange="updateColor('nav-bar-icon', this.value)">
+                <span class="color-hex" id="nav-bar-icon-hex">#FFFFFF</span>
+            </div>
+            <div class="color-input">
+                <label>Nav Active</label>
+                <input type="color" id="nav-bar-icon-active" value="#D4A853" onchange="updateColor('nav-bar-icon-active', this.value)">
+                <span class="color-hex" id="nav-bar-icon-active-hex">#D4A853</span>
+            </div>
+        </div>
+
+        <h2>Text Colors</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Text Primary</label>
+                <input type="color" id="text-primary" value="#1A1A1A" onchange="updateColor('text-primary', this.value)">
+                <span class="color-hex" id="text-primary-hex">#1A1A1A</span>
+            </div>
+            <div class="color-input">
+                <label>Text Secondary</label>
+                <input type="color" id="text-secondary" value="#666666" onchange="updateColor('text-secondary', this.value)">
+                <span class="color-hex" id="text-secondary-hex">#666666</span>
+            </div>
+            <div class="color-input">
+                <label>Text Tertiary</label>
+                <input type="color" id="text-tertiary" value="#999999" onchange="updateColor('text-tertiary', this.value)">
+                <span class="color-hex" id="text-tertiary-hex">#999999</span>
+            </div>
+            <div class="color-input">
+                <label>Text on Primary</label>
+                <input type="color" id="text-on-primary" value="#FFFFFF" onchange="updateColor('text-on-primary', this.value)">
+                <span class="color-hex" id="text-on-primary-hex">#FFFFFF</span>
+            </div>
+        </div>
+
+        <h2>Cards & Dividers</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Card Background</label>
+                <input type="color" id="card-background" value="#FFFFFF" onchange="updateColor('card-background', this.value)">
+                <span class="color-hex" id="card-background-hex">#FFFFFF</span>
+            </div>
+            <div class="color-input">
+                <label>Card Border</label>
+                <input type="color" id="card-border" value="#E0E0E0" onchange="updateColor('card-border', this.value)">
+                <span class="color-hex" id="card-border-hex">#E0E0E0</span>
+            </div>
+            <div class="color-input">
+                <label>Divider</label>
+                <input type="color" id="divider" value="#E0E0E0" onchange="updateColor('divider', this.value)">
+                <span class="color-hex" id="divider-hex">#E0E0E0</span>
+            </div>
+        </div>
+
+        <h2>Badges</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>New (Red)</label>
+                <input type="color" id="badge-new" value="#E53935" onchange="updateColor('badge-new', this.value)">
+                <span class="color-hex" id="badge-new-hex">#E53935</span>
+            </div>
+            <div class="color-input">
+                <label>Expiring (Orange)</label>
+                <input type="color" id="badge-expiring" value="#FF9800" onchange="updateColor('badge-expiring', this.value)">
+                <span class="color-hex" id="badge-expiring-hex">#FF9800</span>
+            </div>
+            <div class="color-input">
+                <label>Available (Green)</label>
+                <input type="color" id="badge-available" value="#4CAF50" onchange="updateColor('badge-available', this.value)">
+                <span class="color-hex" id="badge-available-hex">#4CAF50</span>
+            </div>
+        </div>
+
+        <h2>Gradients</h2>
+        <div class="color-group">
+            <div class="color-input">
+                <label>Primary Start</label>
+                <input type="color" id="primary-gradient-start" value="#F4BB58" onchange="updateColor('primary-gradient-start', this.value)">
+                <span class="color-hex" id="primary-gradient-start-hex">#F4BB58</span>
+            </div>
+            <div class="color-input">
+                <label>Primary End</label>
+                <input type="color" id="primary-gradient-end" value="#FFF4E1" onchange="updateColor('primary-gradient-end', this.value)">
+                <span class="color-hex" id="primary-gradient-end-hex">#FFF4E1</span>
+            </div>
+            <div class="color-input">
+                <label>Service Start</label>
+                <input type="color" id="service-gradient-start" value="#E8D9A0" onchange="updateColor('service-gradient-start', this.value)">
+                <span class="color-hex" id="service-gradient-start-hex">#E8D9A0</span>
+            </div>
+            <div class="color-input">
+                <label>Service End</label>
+                <input type="color" id="service-gradient-end" value="#D4C078" onchange="updateColor('service-gradient-end', this.value)">
+                <span class="color-hex" id="service-gradient-end-hex">#D4C078</span>
+            </div>
+        </div>
+
+        <h2>Button Standards</h2>
+        <div style="background: #0d1117; border-radius: 8px; padding: 12px; margin-bottom: 15px;">
+            <div style="color: #aaa; font-size: 10px; margin-bottom: 8px;">CORNER RADIUS</div>
+            <div style="color: #fff; font-size: 12px; font-family: monospace;">10px (all buttons)</div>
+            
+            <div style="color: #aaa; font-size: 10px; margin: 12px 0 8px 0;">BUTTON HEIGHTS</div>
+            <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                <span style="background: #1a1a2e; padding: 4px 8px; border-radius: 4px; color: #7ee787; font-size: 10px;">Small: 36px</span>
+                <span style="background: #1a1a2e; padding: 4px 8px; border-radius: 4px; color: #7ee787; font-size: 10px;">Medium: 48px</span>
+                <span style="background: #1a1a2e; padding: 4px 8px; border-radius: 4px; color: #7ee787; font-size: 10px;">Large: 56px</span>
+            </div>
+            
+            <div style="color: #aaa; font-size: 10px; margin: 12px 0 8px 0;">BUTTON COLORS</div>
+            <div style="color: #888; font-size: 10px;">Background: Primary color</div>
+            <div style="color: #888; font-size: 10px;">Text: Text on Primary</div>
+        </div>
+
+        <button class="export-btn" onclick="exportJSON()">📋 Export Theme JSON</button>
+        <div class="json-output" id="json-output">
+            <pre id="json-content"></pre>
+        </div>
+    </div>
+
+    <!-- PREVIEW AREA -->
+    <div class="preview-area">
+        <!-- Phone Frame -->
+        <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-content">
+                <!-- Header -->
+                <div class="app-header">
+                    <div class="header-content">
+                        <div class="logo-section">
+                            <div class="logo-icon">VM</div>
+                            <div class="logo-text">VENUE METRO</div>
+                        </div>
+                        <div class="notification-icon">🔔</div>
+                    </div>
+                </div>
+
+                <!-- Banner -->
+                <div class="banner-section">
+                    <div class="banner-card">
+                        <span>Banner Carousel</span>
+                    </div>
+                    <div class="banner-dots">
+                        <div class="banner-dot active"></div>
+                        <div class="banner-dot"></div>
+                        <div class="banner-dot"></div>
+                    </div>
+                </div>
+
+                <!-- Register Section (Non-registered users) -->
+                <div class="register-section" style="display: none;" id="register-section">
+                    <div class="section-title">MY REWARDS</div>
+                    <p style="color: var(--text-secondary); font-size: 11px; margin: 6px 0 14px 0;">Register to access your rewards and exclusive offers</p>
+                    <center><button class="register-btn">REGISTER HERE</button></center>
+                </div>
+
+                <!-- My Rewards Section (Registered users) -->
+                <div class="section-header">
+                    <span class="section-title">MY REWARDS</span>
+                    <span class="section-link">View All ›</span>
+                </div>
+                <div class="cards-scroll">
+                    <div class="reward-card">
+                        <div class="reward-card-image">
+                            <div class="logo"></div>
+                            <span class="card-badge badge-new">NEW</span>
+                        </div>
+                        <div class="reward-card-content">
+                            <div class="reward-card-title">Free Coffee</div>
+                            <div class="reward-card-subtitle">Expires in 5 days</div>
+                        </div>
+                    </div>
+                    <div class="reward-card">
+                        <div class="reward-card-image">
+                            <div class="logo"></div>
+                            <span class="card-badge badge-expiring">EXPIRING</span>
+                        </div>
+                        <div class="reward-card-content">
+                            <div class="reward-card-title">$10 Voucher</div>
+                            <div class="reward-card-subtitle">Expires tomorrow</div>
+                        </div>
+                    </div>
+                    <div class="reward-card">
+                        <div class="reward-card-image">
+                            <div class="logo"></div>
+                            <span class="card-badge badge-available">2 LEFT</span>
+                        </div>
+                        <div class="reward-card-content">
+                            <div class="reward-card-title">Meal Deal</div>
+                            <div class="reward-card-subtitle">Valid anytime</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Play to Win Section -->
+                <div class="section-header">
+                    <span class="section-title">PLAY TO WIN</span>
+                    <span class="section-link">View All ›</span>
+                </div>
+                <div class="cards-scroll">
+                    <div class="game-card">
+                        <div class="game-card-content">
+                            <div class="game-card-title">Spin the Wheel</div>
+                            <div class="game-card-subtitle">3 chances left</div>
+                        </div>
+                        <div class="game-card-image">
+                            <span class="game-icon">🎰</span>
+                        </div>
+                    </div>
+                    <div class="game-card">
+                        <div class="game-card-content">
+                            <div class="game-card-title">Lucky Draw</div>
+                            <div class="game-card-subtitle">1 entry available</div>
+                        </div>
+                        <div class="game-card-image">
+                            <span class="game-icon">🎲</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member Services -->
+                <div class="service-panel">
+                    <div class="service-panel-title">MEMBER SERVICES</div>
+                    <div class="service-grid">
+                        <div class="service-item">
+                            <div class="service-icon">🎫</div>
+                            <span class="service-label">Show Ticket</span>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-icon">📋</div>
+                            <span class="service-label">Orders</span>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-icon">🅿️</div>
+                            <span class="service-label">Parking</span>
+                        </div>
+                        <div class="service-item">
+                            <div class="service-icon">📍</div>
+                            <span class="service-label">Locations</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Accordion Section -->
+                <div class="accordion-section">
+                    <!-- Expanded Wallet Balance -->
+                    <div class="accordion-item expanded">
+                        <div class="accordion-header">
+                            <div class="accordion-icon outline">💰</div>
+                            <span class="accordion-title">My Wallet Balance</span>
+                            <span class="accordion-arrow">▲</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-divider"></div>
+                            <div class="points-row">
+                                <div class="points-icon">$</div>
+                                <span class="points-label">Available Points: </span>
+                                <span class="points-value">2,617</span>
+                                <span style="flex: 1"></span>
+                                <span style="font-size: 14px; color: var(--primary);">🔄</span>
+                            </div>
+                            <div class="points-hint">Your total wallet points is shown here</div>
+                            
+                            <!-- Wallet Items (dynamic from server) -->
+                            <div class="wallet-item wallet-item-light">
+                                <div class="wallet-item-icon">V</div>
+                                <span class="wallet-item-label">Loyalty Standard</span>
+                                <span class="wallet-item-value">0</span>
+                            </div>
+                            <div class="wallet-item wallet-item-light">
+                                <div class="wallet-item-icon">V</div>
+                                <span class="wallet-item-label">Birthday Points</span>
+                                <span class="wallet-item-value">0</span>
+                            </div>
+                            <div class="wallet-item wallet-item-light">
+                                <div class="wallet-item-icon">V</div>
+                                <span class="wallet-item-label">Gaming Standard</span>
+                                <span class="wallet-item-value">0</span>
+                            </div>
+                            <div class="wallet-item wallet-item-light">
+                                <div class="wallet-item-icon">V</div>
+                                <span class="wallet-item-label">Loyalty Bonus</span>
+                                <span class="wallet-item-value">0</span>
+                            </div>
+                            <div class="wallet-item wallet-item-light">
+                                <div class="wallet-item-icon">V</div>
+                                <span class="wallet-item-label">Gaming Bonus</span>
+                                <span class="wallet-item-value">0</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Collapsed Tier -->
+                    <div class="accordion-item">
+                        <div class="accordion-header">
+                            <div class="accordion-icon outline">🏆</div>
+                            <span class="accordion-title">How Far to Next Tier?</span>
+                            <span class="accordion-arrow">▼</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Navigation -->
+            <div class="bottom-nav">
+                <div class="nav-item">
+                    <span class="nav-icon active">🏠</span>
+                    <span class="nav-label active">Home</span>
+                </div>
+                <div class="nav-item">
+                    <span class="nav-icon">📋</span>
+                    <span class="nav-label">Offers</span>
+                </div>
+                <div class="qr-button">📱</div>
+                <div class="nav-item">
+                    <span class="nav-icon">👤</span>
+                    <span class="nav-label">Profile</span>
+                </div>
+                <div class="nav-item">
+                    <span class="nav-icon">⋯</span>
+                    <span class="nav-label">More</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Popup Preview -->
+        <div class="popup-preview">
+            <h3>📦 Popup Preview</h3>
+            <div class="popup-container">
+                <div class="popup-header">
+                    <span class="popup-header-text">SHARE WITH A FRIEND</span>
+                </div>
+                <div class="popup-content">
+                    <div class="popup-title">You've Won!</div>
+                    <div class="popup-subtitle">Share this reward with someone special</div>
+                    <input type="text" class="popup-input" placeholder="Enter mobile number">
+                    <button class="popup-btn">SHARE NOW</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Card Preview -->
+        <div class="card-preview">
+            <h3>🃏 Full Card Preview</h3>
+            <div class="full-card">
+                <div class="full-card-image">
+                    <div class="logo"></div>
+                    <span class="card-badge badge-new">NEW</span>
+                </div>
+                <div class="full-card-content">
+                    <div class="full-card-title">Special Dinner Offer</div>
+                    <div class="full-card-description">Enjoy a complimentary dessert with any main course purchase.</div>
+                    <div class="full-card-meta">
+                        <span class="card-expiry">⏰ Expires in 3 days</span>
+                        <span class="card-tickets">🎟 2 tickets</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Membership Card Preview -->
+        <div class="membership-card-preview">
+            <h3>👤 Membership Card</h3>
+            <div class="membership-card">
+                <!-- Header with logo and badge -->
+                <div class="membership-header-container">
+                    <div class="membership-header">
+                        <div class="membership-logo-icon">V</div>
+                        <span class="membership-logo-text">Venuemetro</span>
+                    </div>
+                    <!-- Membership number badge -->
+                    <div class="membership-badge">
+                        <span class="membership-badge-text">#50749</span>
+                    </div>
+                </div>
+                
+                <!-- Profile photo (overlapping) -->
+                <div class="membership-photo-container">
+                    <div class="membership-photo">
+                        <span class="membership-photo-icon">👤</span>
+                    </div>
+                </div>
+                
+                <!-- Body content -->
+                <div class="membership-body">
+                    <div class="membership-name">Santhosh Kumar</div>
+                    
+                    <div class="membership-info-row">
+                        <span class="membership-info-icon">✉️</span>
+                        <span class="membership-info-text">prasath@touchtier.com</span>
+                        <div class="membership-verified">✓</div>
+                    </div>
+                    
+                    <div class="membership-info-row">
+                        <span class="membership-info-icon">📱</span>
+                        <span class="membership-info-text">0469564758</span>
+                        <div class="membership-verified">✓</div>
+                    </div>
+                    
+                    <button class="membership-edit-btn">
+                        Edit Profile Details
+                        <span>›</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Shimmer Preview -->
+        <div class="shimmer-preview">
+            <h3>✨ Shimmer Loading</h3>
+            <div class="shimmer-card">
+                <div class="shimmer-image"></div>
+                <div class="shimmer-content">
+                    <div class="shimmer-line"></div>
+                    <div class="shimmer-line short"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Color Palette Display -->
+        <div class="color-palette">
+            <h3>🎨 Current Palette</h3>
+            <div class="palette-grid" id="palette-grid">
+                <!-- Populated by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Theme presets
+        const presets = {
+            gold: {
+                primary: '#D4A853',
+                'primary-light': '#E8C97A',
+                'primary-dark': '#B8923D',
+                secondary: '#FFF8E7',
+                'secondary-light': '#FFFDF5',
+                'secondary-dark': '#F5ECD4',
+                accent: '#D4A853',
+                background: '#F5F0E8',
+                surface: '#FFFFFF',
+                'surface-variant': '#FAF7F2',
+                highlight: '#FFF8E7',
+                'nav-bar': '#1A1A1A',
+                'nav-bar-icon': '#FFFFFF',
+                'nav-bar-icon-active': '#D4A853',
+                'text-primary': '#1A1A1A',
+                'text-secondary': '#666666',
+                'text-tertiary': '#999999',
+                'text-on-primary': '#FFFFFF',
+                'card-background': '#FFFFFF',
+                'card-border': '#E0E0E0',
+                divider: '#E0E0E0',
+                'badge-new': '#E53935',
+                'badge-expiring': '#FF9800',
+                'badge-available': '#4CAF50',
+                'primary-gradient-start': '#F4BB58',
+                'primary-gradient-end': '#FFF4E1',
+                'service-gradient-start': '#E8D9A0',
+                'service-gradient-end': '#D4C078'
+            },
+            blue: {
+                primary: '#0082BA',
+                'primary-light': '#29A3D6',
+                'primary-dark': '#006090',
+                secondary: '#E8F4FA',
+                'secondary-light': '#F0F8FC',
+                'secondary-dark': '#D4ECFA',
+                accent: '#0082BA',
+                background: '#F5F8FA',
+                surface: '#FFFFFF',
+                'surface-variant': '#F0F5F8',
+                highlight: '#E8F4FA',
+                'nav-bar': '#004966',
+                'nav-bar-icon': '#FFFFFF',
+                'nav-bar-icon-active': '#29A3D6',
+                'text-primary': '#1A1A1A',
+                'text-secondary': '#666666',
+                'text-tertiary': '#999999',
+                'text-on-primary': '#FFFFFF',
+                'card-background': '#FFFFFF',
+                'card-border': '#E0E0E0',
+                divider: '#E0E0E0',
+                'badge-new': '#E53935',
+                'badge-expiring': '#FF9800',
+                'badge-available': '#4CAF50',
+                'primary-gradient-start': '#29A3D6',
+                'primary-gradient-end': '#E8F4FA',
+                'service-gradient-start': '#A8D8EA',
+                'service-gradient-end': '#7EC8E3'
+            },
+            purple: {
+                primary: '#6B5B95',
+                'primary-light': '#9B8DC2',
+                'primary-dark': '#524078',
+                secondary: '#F0E8F5',
+                'secondary-light': '#F8F0FA',
+                'secondary-dark': '#E0D4E8',
+                accent: '#6B5B95',
+                background: '#F8F5FA',
+                surface: '#FFFFFF',
+                'surface-variant': '#F5F0F8',
+                highlight: '#F0E8F5',
+                'nav-bar': '#2D2540',
+                'nav-bar-icon': '#FFFFFF',
+                'nav-bar-icon-active': '#9B8DC2',
+                'text-primary': '#1A1A1A',
+                'text-secondary': '#666666',
+                'text-tertiary': '#999999',
+                'text-on-primary': '#FFFFFF',
+                'card-background': '#FFFFFF',
+                'card-border': '#E0E0E0',
+                divider: '#E0E0E0',
+                'badge-new': '#E53935',
+                'badge-expiring': '#FF9800',
+                'badge-available': '#4CAF50',
+                'primary-gradient-start': '#9B8DC2',
+                'primary-gradient-end': '#F0E8F5',
+                'service-gradient-start': '#D4C8E8',
+                'service-gradient-end': '#B8A8D8'
+            },
+            green: {
+                primary: '#2E8B57',
+                'primary-light': '#3CB371',
+                'primary-dark': '#1E6B47',
+                secondary: '#E8F5ED',
+                'secondary-light': '#F0F8F4',
+                'secondary-dark': '#D4E8DC',
+                accent: '#2E8B57',
+                background: '#F5FAF7',
+                surface: '#FFFFFF',
+                'surface-variant': '#F0F8F4',
+                highlight: '#E8F5ED',
+                'nav-bar': '#1A3028',
+                'nav-bar-icon': '#FFFFFF',
+                'nav-bar-icon-active': '#3CB371',
+                'text-primary': '#1A1A1A',
+                'text-secondary': '#666666',
+                'text-tertiary': '#999999',
+                'text-on-primary': '#FFFFFF',
+                'card-background': '#FFFFFF',
+                'card-border': '#E0E0E0',
+                divider: '#E0E0E0',
+                'badge-new': '#E53935',
+                'badge-expiring': '#FF9800',
+                'badge-available': '#4CAF50',
+                'primary-gradient-start': '#3CB371',
+                'primary-gradient-end': '#E8F5ED',
+                'service-gradient-start': '#A8D8B8',
+                'service-gradient-end': '#88C8A0'
+            },
+            red: {
+                primary: '#C41E3A',
+                'primary-light': '#E74C3C',
+                'primary-dark': '#A01830',
+                secondary: '#F5E8E8',
+                'secondary-light': '#FAF0F0',
+                'secondary-dark': '#E8D4D4',
+                accent: '#C41E3A',
+                background: '#FAF5F5',
+                surface: '#FFFFFF',
+                'surface-variant': '#F8F0F0',
+                highlight: '#F5E8E8',
+                'nav-bar': '#2D1A1A',
+                'nav-bar-icon': '#FFFFFF',
+                'nav-bar-icon-active': '#E74C3C',
+                'text-primary': '#1A1A1A',
+                'text-secondary': '#666666',
+                'text-tertiary': '#999999',
+                'text-on-primary': '#FFFFFF',
+                'card-background': '#FFFFFF',
+                'card-border': '#E0E0E0',
+                divider: '#E0E0E0',
+                'badge-new': '#E53935',
+                'badge-expiring': '#FF9800',
+                'badge-available': '#4CAF50',
+                'primary-gradient-start': '#E74C3C',
+                'primary-gradient-end': '#F5E8E8',
+                'service-gradient-start': '#E8B8B8',
+                'service-gradient-end': '#D8A0A0'
+            }
+        };
+
+        // Current theme state
+        let currentTheme = { ...presets.gold };
+
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            applyTheme(currentTheme);
+            updatePalette();
+        });
+
+        // Update a single color
+        function updateColor(key, value) {
+            currentTheme[key] = value;
+            document.documentElement.style.setProperty(`--${key}`, value);
+            document.getElementById(`${key}-hex`).textContent = value.toUpperCase();
+            
+            // Also update card-shadow with transparency
+            if (key === 'text-primary') {
+                document.documentElement.style.setProperty('--card-shadow', value + '1A');
+            }
+            
+            updatePalette();
+        }
+
+        // Apply preset theme
+        function applyPreset(presetName) {
+            currentTheme = { ...presets[presetName] };
+            applyTheme(currentTheme);
+            updatePalette();
+        }
+
+        // Apply full theme
+        function applyTheme(theme) {
+            Object.keys(theme).forEach(key => {
+                document.documentElement.style.setProperty(`--${key}`, theme[key]);
+                const input = document.getElementById(key);
+                if (input) {
+                    input.value = theme[key];
+                }
+                const hex = document.getElementById(`${key}-hex`);
+                if (hex) {
+                    hex.textContent = theme[key].toUpperCase();
+                }
+            });
+            // Set card shadow
+            document.documentElement.style.setProperty('--card-shadow', theme['text-primary'] + '1A');
+        }
+
+        // Update color palette display
+        function updatePalette() {
+            const grid = document.getElementById('palette-grid');
+            const colors = [
+                { key: 'primary', label: 'Primary' },
+                { key: 'primary-light', label: 'Pri Light' },
+                { key: 'primary-dark', label: 'Pri Dark' },
+                { key: 'secondary', label: 'Secondary' },
+                { key: 'secondary-light', label: 'Sec Light' },
+                { key: 'secondary-dark', label: 'Sec Dark' },
+                { key: 'accent', label: 'Accent' },
+                { key: 'background', label: 'BG' },
+                { key: 'surface', label: 'Surface' },
+                { key: 'surface-variant', label: 'Surf Var' },
+                { key: 'card-background', label: 'Card BG' },
+                { key: 'nav-bar', label: 'Nav Bar' },
+                { key: 'nav-bar-icon-active', label: 'Nav Act' },
+                { key: 'text-primary', label: 'Text Pri' },
+                { key: 'text-secondary', label: 'Text Sec' },
+                { key: 'badge-new', label: 'Badge New' },
+                { key: 'badge-expiring', label: 'Badge Exp' },
+                { key: 'badge-available', label: 'Badge OK' },
+                { key: 'divider', label: 'Divider' }
+            ];
+
+            grid.innerHTML = colors.map(c => {
+                const color = currentTheme[c.key];
+                const textColor = isLight(color) ? '#000' : '#fff';
+                return `<div class="palette-item" style="background: ${color}; color: ${textColor}">
+                    ${c.label}
+                    <span>${color}</span>
+                </div>`;
+            }).join('');
+        }
+
+        // Check if color is light
+        function isLight(color) {
+            const hex = color.replace('#', '');
+            const r = parseInt(hex.substr(0, 2), 16);
+            const g = parseInt(hex.substr(2, 2), 16);
+            const b = parseInt(hex.substr(4, 2), 16);
+            const brightness = (r * 299 + g * 587 + b * 114) / 1000;
+            return brightness > 155;
+        }
+
+        // Export theme as JSON
+        function exportJSON() {
+            const jsonOutput = document.getElementById('json-output');
+            const jsonContent = document.getElementById('json-content');
+            
+            const themeJson = {
+                systemId: "venuemetro",
+                systemName: "Custom Theme",
+                fontFamily: "Raleway",
+                primary: currentTheme['primary'],
+                primaryLight: currentTheme['primary-light'],
+                primaryDark: currentTheme['primary-dark'],
+                secondary: currentTheme['secondary'],
+                secondaryLight: currentTheme['secondary-light'],
+                secondaryDark: currentTheme['secondary-dark'],
+                background: currentTheme['background'],
+                surface: currentTheme['surface'],
+                surfaceVariant: currentTheme['surface-variant'],
+                navBar: currentTheme['nav-bar'],
+                navBarIcon: currentTheme['nav-bar-icon'],
+                navBarIconActive: currentTheme['nav-bar-icon-active'],
+                textPrimary: currentTheme['text-primary'],
+                textSecondary: currentTheme['text-secondary'],
+                textTertiary: currentTheme['text-tertiary'],
+                textOnPrimary: currentTheme['text-on-primary'],
+                textOnDark: "#FFFFFF",
+                success: "#4CAF50",
+                warning: "#FF9800",
+                error: "#E53935",
+                info: "#2196F3",
+                cardBackground: currentTheme['card-background'],
+                cardBorder: currentTheme['card-border'],
+                cardShadow: currentTheme['text-primary'] + '1A',
+                accent: currentTheme['accent'],
+                highlight: currentTheme['highlight'],
+                divider: currentTheme['divider'],
+                dividerLight: "#F0F0F0",
+                badgeNew: currentTheme['badge-new'],
+                badgeExpiring: currentTheme['badge-expiring'],
+                badgeAvailable: currentTheme['badge-available'],
+                serviceCardGradientStart: currentTheme['service-gradient-start'],
+                serviceCardGradientEnd: currentTheme['service-gradient-end'],
+                primaryGradientStart: currentTheme['primary-gradient-start'],
+                primaryGradientEnd: currentTheme['primary-gradient-end'],
+                secondaryGradientStart: currentTheme['primary-light'],
+                secondaryGradientEnd: currentTheme['primary-dark']
+            };
+
+            jsonContent.textContent = JSON.stringify(themeJson, null, 2);
+            jsonOutput.classList.toggle('visible');
+            
+            // Copy to clipboard
+            navigator.clipboard.writeText(JSON.stringify(themeJson, null, 2)).then(() => {
+                alert('Theme JSON copied to clipboard!');
+            });
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-invalid-icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="invalid-icon" clip-path="url(#clip-invalid-icon)">
+    <g id="invalid-icon-2" data-name="invalid-icon" transform="translate(-4924.625 57.376)">
+      <path id="Path_2346" data-name="Path 2346" d="M236.624,0C105.94,0,0,105.94,0,236.624S105.94,473.248,236.624,473.248s236.624-105.94,236.624-236.624S367.308,0,236.624,0Zm0,443.673c-114.35,0-207.049-92.7-207.049-207.049s92.7-207.049,207.049-207.049,207.049,92.7,207.049,207.049-92.7,207.049-207.049,207.049Z" transform="translate(4944 -38)" fill="#fff"/>
+      <g id="Group_23937" data-name="Group 23937" transform="translate(5158.938 83.268)">
+        <rect id="Rectangle_11400" data-name="Rectangle 11400" width="52.281" height="171.002" rx="3" transform="translate(0 0)" fill="#fff"/>
+        <rect id="Rectangle_11401" data-name="Rectangle 11401" width="52.281" height="51.192" rx="3" transform="translate(0 188.429)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

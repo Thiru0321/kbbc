@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-game_failure_icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="game_failure_icon" clip-path="url(#clip-game_failure_icon)">
+    <g id="game_failure_icon-2" data-name="game_failure_icon" transform="translate(36.745 36.745)">
+      <g id="Check_Circle">
+        <path id="Path_2346" data-name="Path 2346" d="M219.255,0C98.158,0,0,98.158,0,219.255S98.158,438.511,219.255,438.511s219.255-98.171,219.255-219.255S340.339,0,219.255,0Zm0,411.1C113.3,411.1,27.407,325.21,27.407,219.255S113.3,27.407,219.255,27.407,411.1,113.3,411.1,219.255,325.21,411.1,219.255,411.1Z" fill="#fff"/>
+        <path id="Path_2347" data-name="Path 2347" d="M307.567,125.52,166.586,265.241l-58.665-57.5a13.92,13.92,0,0,0-19.568,0,13.591,13.591,0,0,0,0,19.377l68.5,67.133c5.618,4.947,14.019,5.495,19.568,0L327.148,144.9a13.615,13.615,0,0,0,0-19.377A13.961,13.961,0,0,0,307.567,125.52Z" transform="translate(11.723 16.9)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

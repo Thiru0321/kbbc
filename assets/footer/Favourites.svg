@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_12594" data-name="Rectangle 12594" width="431" height="431" fill="#1382ba"/>
+    </clipPath>
+    <clipPath id="clip-Favourites">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="Favourites" clip-path="url(#clip-Favourites)">
+    <g id="Heart" transform="translate(35 35)" clip-path="url(#clip-path)">
+      <path id="Icon_ionic-ios-heart" data-name="Icon ionic-ios-heart" d="M299.561,3.938h-.967A110.853,110.853,0,0,0,206.029,54.6a110.853,110.853,0,0,0-92.563-50.66h-.97A110.146,110.146,0,0,0,3.375,114.029,237.158,237.158,0,0,0,49.948,243.306c58.66,80.191,156.082,150.351,156.082,150.351s97.426-70.16,156.085-150.351a237.158,237.158,0,0,0,46.562-129.277A110.146,110.146,0,0,0,299.561,3.938Z" transform="translate(9.539 16.769)" fill="#1382ba"/>
+    </g>
+  </g>
+</svg>

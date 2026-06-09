@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-App_Top_Menu">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="App_Top_Menu" clip-path="url(#clip-App_Top_Menu)">
+    <g id="Icon_ionic-ios-menu" data-name="Icon ionic-ios-menu" transform="translate(27.828 113.65)">
+      <path id="Path_11381" data-name="Path 11381" d="M438.954,47.9H23.389A18.945,18.945,0,0,1,4.5,29.014h0A18.945,18.945,0,0,1,23.389,10.125H438.954a18.945,18.945,0,0,1,18.889,18.889h0A18.945,18.945,0,0,1,438.954,47.9Z" transform="translate(0 0)" fill="#fff"/>
+      <path id="Path_11382" data-name="Path 11382" d="M438.954,54.654H23.389A18.945,18.945,0,0,1,4.5,35.764h0A18.945,18.945,0,0,1,23.389,16.875H438.954a18.945,18.945,0,0,1,18.889,18.889h0A18.945,18.945,0,0,1,438.954,54.654Z" transform="translate(0 106.586)" fill="#fff"/>
+      <path id="Path_11383" data-name="Path 11383" d="M438.954,61.4H23.389A18.945,18.945,0,0,1,4.5,42.514h0A18.945,18.945,0,0,1,23.389,23.625H438.954a18.945,18.945,0,0,1,18.889,18.889h0A18.945,18.945,0,0,1,438.954,61.4Z" transform="translate(0 213.172)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

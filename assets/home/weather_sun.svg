@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-weather_sun">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="weather_sun" clip-path="url(#clip-weather_sun)">
+    <g id="Icon_feather-sun" data-name="Icon feather-sun" transform="translate(45.653 41.653)">
+      <path id="Path_8397" data-name="Path 8397" d="M205.361,107.93A97.43,97.43,0,1,1,107.93,10.5,97.43,97.43,0,0,1,205.361,107.93Z" transform="translate(106.416 106.416)" fill="#fff" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8398" data-name="Path 8398" d="M18,1.5V40.472" transform="translate(196.347 -1.5)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8399" data-name="Path 8399" d="M18,31.5V70.472" transform="translate(196.347 358.222)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8400" data-name="Path 8400" d="M6.33,6.33,34,34" transform="translate(56.415 56.415)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8401" data-name="Path 8401" d="M27.54,27.54,55.21,55.21" transform="translate(310.738 310.738)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8402" data-name="Path 8402" d="M1.5,18H40.472" transform="translate(-1.5 196.347)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8403" data-name="Path 8403" d="M31.5,18H70.472" transform="translate(358.221 196.347)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8404" data-name="Path 8404" d="M6.33,55.21,34,27.54" transform="translate(56.415 310.738)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+      <path id="Path_8405" data-name="Path 8405" d="M27.54,34,55.21,6.33" transform="translate(310.738 56.415)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="30"/>
+    </g>
+  </g>
+</svg>

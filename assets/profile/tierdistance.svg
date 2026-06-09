@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-tierdistance">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="tierdistance" clip-path="url(#clip-tierdistance)">
+    <g id="tier_distance_icon" transform="translate(-838.68 -2462.013)">
+      <g id="Group_1665" data-name="Group 1665" transform="translate(931.369 2503.589)">
+        <g id="Group_1664" data-name="Group 1664" transform="translate(0 0)">
+          <path id="Path_2432" data-name="Path 2432" d="M287.622,49.721a14.908,14.908,0,0,0-10.073-4.579h0l-83.586-4.377a9.313,9.313,0,1,0-.98,18.571l63.99,3.342L65.983,197.746a9.34,9.34,0,0,0,10.769,15.228L270.2,76.139l-10.989,65.739a9.34,9.34,0,0,0,18.406,3.077L291.4,62.4h0a14.963,14.963,0,0,0-3.846-12.71Z" transform="translate(-62.454 -40.71)"/>
+        </g>
+      </g>
+      <g id="Group_1677" data-name="Group 1677" transform="translate(838.68 2913.755)">
+        <g id="Group_1676" data-name="Group 1676" transform="translate(0)">
+          <path id="Path_2438" data-name="Path 2438" d="M501.582,452.614H10.312a9.34,9.34,0,1,0,0,18.571h491.3a9.34,9.34,0,1,0,0-18.571Z" transform="translate(0.039 -452.559)"/>
+        </g>
+      </g>
+      <rect id="Rectangle_11095" data-name="Rectangle 11095" width="54.943" height="54.943" transform="translate(843.354 2832.193)"/>
+      <rect id="Rectangle_11096" data-name="Rectangle 11096" width="45.786" height="128.2" transform="translate(953.24 2758.936)"/>
+      <rect id="Rectangle_11097" data-name="Rectangle 11097" width="54.943" height="183.142" transform="translate(1053.968 2703.994)"/>
+      <rect id="Rectangle_11098" data-name="Rectangle 11098" width="54.943" height="265.556" transform="translate(1163.853 2621.58)"/>
+      <rect id="Rectangle_11099" data-name="Rectangle 11099" width="54.943" height="366.285" transform="translate(1264.582 2520.851)"/>
+    </g>
+  </g>
+</svg>

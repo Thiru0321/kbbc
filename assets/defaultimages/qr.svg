@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <filter id="Path_11401" x="-22" y="-22" width="345" height="345" filterUnits="userSpaceOnUse">
+      <feOffset input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="15" result="blur"/>
+      <feFlood flood-color="#0082ba"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <clipPath id="clip-qr">
+      <rect width="300" height="300"/>
+    </clipPath>
+  </defs>
+  <g id="qr" clip-path="url(#clip-qr)">
+    <g transform="matrix(1, 0, 0, 1, 0, 0)" filter="url(#Path_11401)">
+      <path id="Path_11401-2" data-name="Path 11401" d="M127.5,0A127.5,127.5,0,1,1,0,127.5,127.5,127.5,0,0,1,127.5,0Z" transform="translate(23 23)" fill="#0082ba"/>
+    </g>
+    <path id="qr-2" data-name="qr" d="M73.328,17.184V28.643H61.868V17.184Zm-11.459,67.3v16.328H73.328V84.484Zm34.373,62.155V135.2H84.782V123.736H73.328V146.65Zm22.9-85.058H84.782V73.041h34.362Zm0,22.9h16.041V73.041H119.144Zm0,16.328v11.459h27.5V84.484H135.2v16.328ZM84.782,0H73.328V17.184H84.787ZM73.328,51.557H84.787V28.643H73.328V40.076H61.868V73.014H73.328ZM0,61.581v22.9H11.459V73.041H28.643V61.581Zm84.782,22.9V73.041H73.328V84.484ZM107.7,95.943h11.449V84.484H107.7Zm27.5-22.914H146.65V61.581H135.2ZM96.241,84.484H84.782v16.328H73.328v11.459H96.241ZM61.868,123.726H73.328V112.282H61.868Zm34.373-11.459v11.459h22.9V112.282Zm34.373,22.914V123.736h-11.47V135.2Zm16.041,11.459V135.2H130.614v11.459Zm-38.955,0h11.443V135.2H107.7Zm-56.144-73.6V61.581H40.076V73.041H28.643V84.484H61.868V73.041Zm0-21.484H0V0H51.557Zm-11.481-40.1H11.459V40.076H40.076Zm-8.568,8.578H20.038v11.47h11.47ZM146.65,0V51.557H95.093V0ZM135.2,11.459H106.553V40.076H135.2ZM126.6,20.038H115.147v11.47h11.459ZM0,95.093H51.557V146.65H0Zm11.459,40.076H40.076V106.553H11.459Zm8.578-8.568h11.47V115.147H20.038Zm0,0" transform="translate(76.672 76.672)" fill="#fff"/>
+  </g>
+</svg>

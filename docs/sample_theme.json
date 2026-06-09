@@ -1,0 +1,66 @@
+{
+  "systemName": "Sharks at Kareela",
+  
+  "_comment_colors": "Primary brand colors",
+  "primary": "#D4A853",
+  "primaryLight": "#E8C97A",
+  "primaryDark": "#B8923D",
+  
+  "_comment_backgrounds": "Background colors",
+  "background": "#F5F0E8",
+  "surface": "#FFFFFF",
+  "surfaceVariant": "#FAF7F2",
+  
+  "_comment_navigation": "Navigation bar colors",
+  "navBar": "#1A1A1A",
+  "navBarIcon": "#FFFFFF",
+  "navBarIconActive": "#D4A853",
+  
+  "_comment_text": "Text colors",
+  "textPrimary": "#1A1A1A",
+  "textSecondary": "#666666",
+  "textTertiary": "#999999",
+  "textOnPrimary": "#FFFFFF",
+  "textOnDark": "#FFFFFF",
+  
+  "_comment_semantic": "Semantic colors",
+  "success": "#4CAF50",
+  "warning": "#FF9800",
+  "error": "#E53935",
+  "info": "#2196F3",
+  
+  "_comment_cards": "Card colors",
+  "cardBackground": "#FFFFFF",
+  "cardBorder": "#E0E0E0",
+  "cardShadow": "#1A000000",
+  
+  "_comment_accent": "Accent and highlight",
+  "accent": "#D4A853",
+  "highlight": "#FFF8E7",
+  
+  "_comment_dividers": "Divider colors",
+  "divider": "#E0E0E0",
+  "dividerLight": "#F0F0F0",
+  
+  "_comment_badges": "Badge colors",
+  "badgeNew": "#E53935",
+  "badgeExpiring": "#FF9800",
+  "badgeAvailable": "#4CAF50",
+  
+  "_comment_assets": "Asset paths (relative to assets folder)",
+  "logoPath": "logo.png",
+  "splashLogoPath": "splash_logo.png",
+  "navBarBgPath": "assets/new_ui/shapes/nav_bar_bg.png",
+  "qrButtonPath": "assets/new_ui/shapes/qr_button.png",
+  
+  "_comment_navbar_layout": "Navbar layout configuration - adjust these per club to position elements",
+  "qrButtonSize": 71.5,
+  "qrButtonTopOffset": 75.0,
+  "navBarPngAspectRatio": 2.33,
+  "navBarPngVerticalShift": 38.0,
+  "navBarIconRowHeight": 60.0,
+  "navBarVisiblePadding": 10.0,
+  
+  "_comment_font": "Font family",
+  "fontFamily": "NunitoSans"
+}

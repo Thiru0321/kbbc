@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-My_Wallet">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="My_Wallet" data-name="My Wallet" clip-path="url(#clip-My_Wallet)">
+    <g id="Icon_ionic-md-wallet" data-name="Icon ionic-md-wallet" transform="translate(44.728 59.134)">
+      <path id="Path_11397" data-name="Path 11397" d="M153.536,273.664V108.069a41.425,41.425,0,0,1,41.447-41.447H386.2V45.947A41.282,41.282,0,0,0,345.144,4.5H46.084c-23,0-42.709,17.957-42.709,40.768v291.2c0,22.81,19.7,40.768,42.709,40.768H345.047a41.219,41.219,0,0,0,41.059-41.447V315.111H194.886A41.4,41.4,0,0,1,153.536,273.664Z" transform="translate(0 0)" fill="#fff"/>
+      <path id="Path_11398" data-name="Path 11398" d="M17.227,27.484V163.376a15.576,15.576,0,0,0,15.531,15.531H214.27A15.576,15.576,0,0,0,229.8,163.376V27.484A15.576,15.576,0,0,0,214.27,11.953H32.757A15.576,15.576,0,0,0,17.227,27.484Zm74.838,98.91a31.076,31.076,0,1,1,29.023-29.023A31.079,31.079,0,0,1,92.064,126.394Z" transform="translate(177.368 95.437)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

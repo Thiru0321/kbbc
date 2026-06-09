@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bottom Tab Bar with Center Notch</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #1a1a1a 0%, #333333 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-end;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* Phone mockup container */
+        .phone-mockup {
+            width: 100%;
+            max-width: 400px;
+            height: 700px;
+            margin: 20px auto;
+            background: #f8f5f0;
+            border-radius: 40px;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .phone-content {
+            padding: 60px 20px 100px;
+            text-align: center;
+            color: #333;
+        }
+
+        .phone-content h2 {
+            margin-bottom: 10px;
+            color: #d4a84b;
+        }
+
+        /* Bottom Tab Bar Container */
+        .tab-bar-container {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 110px;
+            display: flex;
+            align-items: flex-end;
+        }
+
+        /* The three-part tab bar */
+        .tab-bar {
+            width: 100%;
+            height: 80px;
+            display: flex;
+            position: relative;
+        }
+
+        /* Left section - extends */
+        .tab-left {
+            flex: 1;
+            background: #1a1a1a;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        /* Center section with notch - fixed width */
+        .tab-center {
+            width: 120px;
+            height: 80px;
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .tab-center > svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+
+        /* Right section - extends */
+        .tab-right {
+            flex: 1;
+            background: #1a1a1a;
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        /* Floating Action Button - centered in tab-center */
+        .fab {
+            position: absolute;
+            top: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 62px;
+            height: 62px;
+            background: #1a1a1a;
+            border: 3px solid #333;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            z-index: 10;
+        }
+
+        .fab:hover {
+            transform: translateX(-50%) scale(1.1);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+        }
+
+        .fab svg {
+            width: 26px;
+            height: 26px;
+            fill: white;
+        }
+
+        /* Tab icons */
+        .tab-icon {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 4px;
+            color: #ffffff;
+            cursor: pointer;
+            transition: color 0.2s;
+            padding: 8px;
+        }
+
+        .tab-icon:hover {
+            color: #d4a84b;
+        }
+
+        .tab-icon.active {
+            color: #d4a84b;
+        }
+
+        .tab-icon svg {
+            width: 24px;
+            height: 24px;
+        }
+
+        .tab-icon span {
+            font-size: 10px;
+            font-weight: 500;
+        }
+
+        /* Standalone shape demo */
+        .shape-demo {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .shape-demo h3 {
+            color: #d4a84b;
+            margin-bottom: 20px;
+        }
+
+        .standalone-shape {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            height: 80px;
+            max-width: 500px;
+            margin: 0 auto 40px;
+        }
+
+        .standalone-shape .tab-left,
+        .standalone-shape .tab-right {
+            background: #d9d9d9;
+            height: 100%;
+            border-radius: 0;
+        }
+
+        .standalone-shape .tab-center svg path {
+            fill: #d9d9d9;
+        }
+
+        /* Three separate pieces demo */
+        .three-pieces {
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            gap: 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .piece {
+            background: #d9d9d9;
+            height: 120px;
+        }
+
+        .piece-left {
+            width: 150px;
+            border-radius: 4px;
+        }
+
+        .piece-center {
+            width: 150px;
+            height: 120px;
+            background: transparent;
+        }
+
+        .piece-center svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        .piece-right {
+            width: 150px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Shape Demo Section -->
+    <div class="shape-demo">
+        <h3>Standalone Shape (3 parts combined)</h3>
+        <div class="standalone-shape">
+            <div class="tab-left"></div>
+            <div class="tab-center">
+                <!-- Arc with sharp edges -->
+                <svg viewBox="0 0 120 80" preserveAspectRatio="none">
+                    <path d="M0,0 
+                             L0,80 
+                             L120,80 
+                             L120,0 
+                             L95,0
+                             A 38 38 0 0 1 25 0
+                             L0,0 Z" fill="#d9d9d9"/>
+                </svg>
+            </div>
+            <div class="tab-right"></div>
+        </div>
+
+        <h3>Three Separate Pieces</h3>
+        <div class="three-pieces">
+            <div class="piece piece-left"></div>
+            <div class="piece piece-center">
+                <!-- Arc with sharp edges -->
+                <svg viewBox="0 0 120 100" preserveAspectRatio="xMidYMax meet">
+                    <path d="M0,0 
+                             L0,100 
+                             L120,100 
+                             L120,0 
+                             L95,0
+                             A 38 38 0 0 1 25 0
+                             L0,0 Z" fill="#d9d9d9"/>
+                </svg>
+            </div>
+            <div class="piece piece-right"></div>
+        </div>
+    </div>
+
+    <!-- Phone Mockup -->
+    <div class="phone-mockup">
+        <div class="phone-content">
+            <h2>Bottom Tab Bar</h2>
+            <p>With QR code scanner button</p>
+        </div>
+
+        <!-- Tab Bar -->
+        <div class="tab-bar-container">
+            <div class="tab-bar">
+                <!-- Left Section -->
+                <div class="tab-left">
+                    <div class="tab-icon active">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9.5L12 3l9 6.5V20a1 1 0 01-1 1h-5v-6H9v6H4a1 1 0 01-1-1V9.5z"/>
+                        </svg>
+                        <span>Home</span>
+                    </div>
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="8" width="18" height="13" rx="1"/>
+                            <path d="M12 8V5a2 2 0 00-2-2h0a2 2 0 00-2 2v3"/>
+                            <path d="M16 8V5a2 2 0 00-2-2h0a2 2 0 00-2 2"/>
+                            <line x1="12" y1="12" x2="12" y2="16"/>
+                            <line x1="3" y1="12" x2="21" y2="12"/>
+                        </svg>
+                        <span>What's On</span>
+                    </div>
+                </div>
+
+                <!-- Center Section with Semi-circle Notch -->
+                <div class="tab-center">
+                    <!-- FAB Button with QR code icon - inside center for proper alignment -->
+                    <div class="fab">
+                        <svg viewBox="0 0 24 24">
+                            <path d="M3 11h2v2H3v-2zm8-6h2v4h-2V5zm-2 6h4v4h-2v-2H9v-2zm6 0h2v2h2v-2h2v2h-2v2h2v4h-2v2h-2v-2h-4v2h-2v-4h4v-2h2v-2h-2v-2zm4 8v-4h-2v4h2zM15 3h6v6h-6V3zm2 2v2h2V5h-2zM3 3h6v6H3V3zm2 2v2h2V5H5zM3 15h6v6H3v-6zm2 2v2h2v-2H5z"/>
+                        </svg>
+                    </div>
+                    <!-- Arc with sharp edges -->
+                    <svg viewBox="0 0 120 80" preserveAspectRatio="none">
+                        <path d="M0,0 
+                                 L0,80 
+                                 L120,80 
+                                 L120,0 
+                                 L95,0
+                                 A 38 38 0 0 1 25 0
+                                 L0,0 Z" fill="#1a1a1a"/>
+                    </svg>
+                </div>
+
+                <!-- Right Section -->
+                <div class="tab-right">
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="6" width="20" height="12" rx="2"/>
+                            <path d="M2 10h20"/>
+                            <rect x="6" y="14" width="4" height="2" rx="0.5" fill="currentColor"/>
+                        </svg>
+                        <span>MyWallet</span>
+                    </div>
+                    <div class="tab-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="8" r="4"/>
+                            <path d="M4 20c0-4 4-6 8-6s8 2 8 6"/>
+                            <circle cx="12" cy="12" r="10"/>
+                        </svg>
+                        <span>Profile</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-Profile-edit">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="Profile-edit" clip-path="url(#clip-Profile-edit)">
+    <g id="edit_profile_popup_icon" transform="translate(1.94 40.389)">
+      <path id="Path_2385" data-name="Path 2385" d="M484.674,316.236A13.074,13.074,0,0,0,471.6,329.31V445.439a39.272,39.272,0,0,1-39.234,39.234H65.395a39.272,39.272,0,0,1-39.234-39.234V104.567A39.349,39.349,0,0,1,65.395,65.333H181.512a13.08,13.08,0,0,0,0-26.161H65.395A65.471,65.471,0,0,0,0,104.567V445.388a65.471,65.471,0,0,0,65.395,65.395H432.366a65.471,65.471,0,0,0,65.395-65.395V329.259A13.074,13.074,0,0,0,484.674,316.236Zm0,0" transform="translate(0 -39.172)" fill="#fff"/>
+    </g>
+    <path id="Icon_material-edit" data-name="Icon material-edit" d="M4.5,275.858v71.4H75.9L286.478,136.679l-71.4-71.4ZM341.693,81.464a18.961,18.961,0,0,0,0-26.846L297.14,10.065a18.961,18.961,0,0,0-26.846,0L235.451,44.908l71.4,71.4,34.843-34.842Z" transform="translate(162.798 -4.496)" fill="#fff"/>
+  </g>
+</svg>

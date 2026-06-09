@@ -1,0 +1,28 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_2252_33112)">
+<mask id="mask0_2252_33112" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+<path d="M0 1.90735e-06H24V24H0V1.90735e-06Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_2252_33112)">
+<path d="M5.625 8.40375C2.90672 8.40375 0.703125 6.20015 0.703125 3.48187V1.3725H10.5469V3.48187C10.5469 6.20015 8.34328 8.40375 5.625 8.40375Z" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M18.375 8.40375C15.6567 8.40375 13.4531 6.20015 13.4531 3.48187V1.3725H23.2969V3.48187C23.2969 6.20015 21.0933 8.40375 18.375 8.40375Z" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M10.5469 1.3725H13.4531" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M10.4082 4.64697C10.8516 4.35494 11.4294 4.18502 12 4.18502C12.5706 4.18502 13.1485 4.35494 13.5919 4.64697" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+</g>
+<mask id="mask1_2252_33112" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="6" width="24" height="23">
+<path d="M0.959961 6.71999H23.04V28.8H0.959961V6.71999Z" fill="white"/>
+</mask>
+<g mask="url(#mask1_2252_33112)">
+<path d="M14.9413 13.0508C14.1091 12.7578 13.0976 12.585 12 12.585C10.9025 12.585 9.89102 12.7578 9.05879 13.0508C7.83195 13.4828 6.53932 13.7518 5.23886 13.8434C4.68806 13.8823 4.23987 14.3263 4.23969 14.8784L4.23776 20.9538C4.23763 21.3548 4.47558 21.7202 4.85295 21.8558C6.71026 22.5231 9.22447 22.935 12 22.935C14.7757 22.935 17.29 22.5231 19.1474 21.8557C19.5246 21.7201 19.7626 21.3549 19.7626 20.954V14.8787C19.7626 14.3265 19.3143 13.8824 18.7633 13.8443C17.4597 13.7542 16.182 13.4878 14.9413 13.0508Z" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M7.47192 16.4662H16.5282" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M7.47192 19.0537H16.5282" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M4.23756 20.2957C2.76126 20.056 1.60693 19.0118 1.60693 17.76C1.60693 16.5082 2.76126 15.464 4.23756 15.2242" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+<path d="M19.7625 15.2242C21.2387 15.464 22.3931 16.5082 22.3931 17.76C22.3931 19.0118 21.2387 20.056 19.7625 20.2957" stroke="black" stroke-width="0.8" stroke-miterlimit="10"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_2252_33112">
+<rect width="24" height="24" fill="white"/>
+</clipPath>
+</defs>
+</svg>

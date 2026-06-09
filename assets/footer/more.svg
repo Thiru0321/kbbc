@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_11253" data-name="Rectangle 11253" width="590" height="590" transform="translate(2474 1765)" fill="#029ddc"/>
+    </clipPath>
+    <clipPath id="clip-more">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="more" clip-path="url(#clip-more)">
+    <g id="footer_tab_more" transform="translate(-2519 -1810)" clip-path="url(#clip-path)">
+      <g id="Group_24127" data-name="Group 24127" transform="translate(2592.448 2020.958)">
+        <ellipse id="Page_Dot_-_Light" data-name="Page Dot - Light" cx="49.5" cy="49" rx="49.5" ry="49" transform="translate(273.552 0.042)" fill="#029ddc"/>
+        <circle id="Page_Dot_-_Light-2" data-name="Page Dot - Light" cx="49" cy="49" r="49" transform="translate(137.552 0.042)" fill="#029ddc"/>
+        <circle id="Page_Dot_-_Light-3" data-name="Page Dot - Light" cx="49" cy="49" r="49" transform="translate(-0.448 0.042)" fill="#029ddc"/>
+      </g>
+    </g>
+  </g>
+</svg>

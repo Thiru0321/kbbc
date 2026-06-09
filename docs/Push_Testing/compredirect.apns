@@ -1,0 +1,7 @@
+   {
+     "Simulator Target Bundle": "net.redeemx.patron.wtlc",
+     "aps": {
+       "alert": "test",
+       "sound": "default"
+     }
+   }

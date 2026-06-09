@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-inbox_email_icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="inbox_email_icon" clip-path="url(#clip-inbox_email_icon)">
+    <g id="email" transform="translate(42.995 92.652)">
+      <g id="Group_24032" data-name="Group 24032" transform="translate(21.546 0)">
+        <g id="Group_24031" data-name="Group 24031">
+          <path id="Path_8246" data-name="Path 8246" d="M395.372,61H41.871a37.257,37.257,0,0,0-16.15,3.778L217.783,256.84l43.047-41.37,0-.006s0,0,0,0L411.527,64.781A37.259,37.259,0,0,0,395.372,61Z" transform="translate(-25.721 -61)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_24034" data-name="Group 24034" transform="translate(283.314 21.552)">
+        <g id="Group_24033" data-name="Group 24033" transform="translate(0 0)">
+          <path id="Path_8247" data-name="Path 8247" d="M480.019,86.728l-141.806,141.8,141.8,141.8a37.254,37.254,0,0,0,3.777-16.15v-251.3A37.257,37.257,0,0,0,480.019,86.728Z" transform="translate(-338.213 -86.728)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_24036" data-name="Group 24036" transform="translate(0 21.546)">
+        <g id="Group_24035" data-name="Group 24035" transform="translate(0 0)">
+          <path id="Path_8248" data-name="Path 8248" d="M3.778,86.721A37.259,37.259,0,0,0,0,102.871v251.3A37.264,37.264,0,0,0,3.775,370.32l141.8-141.8Z" transform="translate(0 -86.721)" fill="#fff"/>
+        </g>
+      </g>
+      <g id="Group_24038" data-name="Group 24038" transform="translate(21.54 181.116)">
+        <g id="Group_24037" data-name="Group 24037" transform="translate(0 0)">
+          <path id="Path_8249" data-name="Path 8249" d="M269.72,277.212l-43.053,41.376a12.56,12.56,0,0,1-17.767,0L167.521,277.21,25.714,419.009A37.253,37.253,0,0,0,41.87,422.79h353.5a37.261,37.261,0,0,0,16.15-3.777Z" transform="translate(-25.714 -277.21)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

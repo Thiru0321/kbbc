@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-editicon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="editicon" clip-path="url(#clip-editicon)">
+    <g id="Group_19335" data-name="Group 19335">
+      <circle id="venue-image-with-logo-12" cx="256" cy="256" r="256"/>
+      <g id="edit" transform="translate(150.609 132.759)">
+        <g id="Group_6" data-name="Group 6" transform="translate(0 0)">
+          <g id="Group_5" data-name="Group 5" transform="translate(0)">
+            <path id="Path_24" data-name="Path 24" d="M238.185,59.211,181.715,2.741A9.367,9.367,0,0,0,175.089,0h0a9.367,9.367,0,0,0-6.6,2.741L18.658,152.847a9.4,9.4,0,0,0-2.53,4.608l-15.9,72.1a9.367,9.367,0,0,0,9.156,11.384,9.039,9.039,0,0,0,2.018-.211L83.5,224.8a9.367,9.367,0,0,0,4.578-2.53L238.185,72.463a9.367,9.367,0,0,0,0-13.252ZM76.785,207.089,21.669,219.136l12.047-55.115L174.968,22.468l43.369,43.369Z" transform="translate(-0.006 0)" fill="#96c4e8"/>
+          </g>
+        </g>
+        <g id="Group_8" data-name="Group 8" transform="translate(135.057 36.177)">
+          <g id="Group_7" data-name="Group 7" transform="translate(0 0)">
+            <rect id="Rectangle_2" data-name="Rectangle 2" width="18.733" height="79.872" transform="translate(0 13.246) rotate(-45)" fill="#96c4e8"/>
+          </g>
+        </g>
+        <g id="Group_10" data-name="Group 10" transform="translate(18.652 152.852)">
+          <g id="Group_9" data-name="Group 9" transform="translate(0 0)">
+            <rect id="Rectangle_3" data-name="Rectangle 3" width="18.733" height="79.45" transform="translate(0 13.246) rotate(-45)" fill="#96c4e8"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

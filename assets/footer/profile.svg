@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_12558" data-name="Rectangle 12558" width="637" height="637" transform="translate(2238.74 1764.682)" fill="#029ddc"/>
+    </clipPath>
+    <clipPath id="clip-profile">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="profile" clip-path="url(#clip-profile)">
+    <g id="footer_tab_myprofile" transform="translate(-2306.74 -1845.682)" clip-path="url(#clip-path)">
+      <g id="user" transform="translate(2387.568 1892.355)">
+        <g id="Group_26166" data-name="Group 26166" transform="translate(68.873)">
+          <g id="Group_26165" data-name="Group 26165">
+            <path id="Path_11378" data-name="Path 11378" d="M224.31,0a103.31,103.31,0,1,0,103.31,103.31A103.427,103.427,0,0,0,224.31,0Z" transform="translate(-121)" fill="#029ddc"/>
+          </g>
+        </g>
+        <g id="Group_26168" data-name="Group 26168" transform="translate(0 229.577)">
+          <g id="Group_26167" data-name="Group 26167" transform="translate(0)">
+            <path id="Path_11379" data-name="Path 11379" d="M331.72,344.533C303.436,315.815,265.94,300,226.14,300H180.225c-39.8,0-77.3,15.816-105.579,44.534A150.558,150.558,0,0,0,31,450.755a11.48,11.48,0,0,0,11.479,11.479H363.887a11.479,11.479,0,0,0,11.479-11.479A150.558,150.558,0,0,0,331.72,344.533Z" transform="translate(-31 -300)" fill="#029ddc"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

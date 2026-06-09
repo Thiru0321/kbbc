@@ -1,0 +1,108 @@
+{
+	"folders": [
+		{
+			"name": "kbbc (Main)",
+			"path": "."
+		},
+		{
+			"name": "rxp2_common",
+			"path": "../rxp2_common"
+		},
+		{
+			"name": "rxp2_apple_passkit",
+			"path": "../rxp2_apple_passkit"
+		},
+		// {
+		// 	"name": "rxp2_beacon",
+		// 	"path": "../rxp2_beacon"
+		// },
+		{
+			"name": "rxp2_keychain",
+			"path": "../rxp2_keychain"
+		},
+		{
+			"name": "rxp2_rbase",
+			"path": "../rxp2_rbase"
+		},
+		{
+			"name": "rxp2_comms",
+			"path": "../rxp2_comms"
+		}
+	],
+	"settings": {
+		"dart.lineLength": 80,
+		"editor.wordWrap": "on",
+		"editor.formatOnSave": true,
+		"editor.formatOnType": true,
+		"editor.suggest.snippetsPreventQuickSuggestions": false,
+		"editor.suggestSelection": "first",
+		"editor.tabCompletion": "onlySnippets",
+		"editor.wordBasedSuggestions": "off",
+		"editor.codeActionsOnSave": {
+			"source.fixAll": "explicit"
+		},
+		"files.exclude": {
+			"**/.dart_tool": true,
+			"**/.flutter-plugins": true,
+			"**/.flutter-plugins-dependencies": true,
+			"**/.packages": true,
+			"**/build": true
+		},
+		"search.exclude": {
+			"**/build": true,
+			"**/.dart_tool": true,
+			"**/.git": true,
+			"**/node_modules": true,
+			"ios/Pods": true,
+			"**/*.freezed.dart": true,
+			"**/*.g.dart": true
+		},
+		"dart.flutterSdkPath": null,
+		"dart.showTodos": true,
+		"[dart]": {
+			"editor.formatOnSave": true,
+			"editor.selectionHighlight": false,
+			"editor.suggest.snippetsPreventQuickSuggestions": false,
+			"editor.suggestSelection": "first",
+			"editor.tabCompletion": "onlySnippets",
+			"editor.wordBasedSuggestions": "off"
+		}
+	},
+	"extensions": {
+		"recommendations": [
+			"dart-code.dart-code",
+			"dart-code.flutter",
+			"alexisvt.flutter-snippets",
+			"nash.awesome-flutter-snippets",
+			"usernamehw.errorlens"
+		]
+	},
+	"launch": {
+		"version": "0.2.0",
+		"configurations": [
+			{
+				"name": "kbbc (Debug)",
+				"request": "launch",
+				"type": "dart",
+				"program": "lib/main.dart",
+				"cwd": "${workspaceFolder:kbbc (Main)}"
+			},
+			{
+				"name": "kbbc (Profile)",
+				"request": "launch",
+				"type": "dart",
+				"program": "lib/main.dart",
+				"flutterMode": "profile",
+				"cwd": "${workspaceFolder:kbbc (Main)}"
+			},
+			{
+				"name": "kbbc (Release)",
+				"request": "launch",
+				"type": "dart",
+				"program": "lib/main.dart",
+				"flutterMode": "release",
+				"cwd": "${workspaceFolder:kbbc (Main)}"
+			}
+		]
+	}
+}

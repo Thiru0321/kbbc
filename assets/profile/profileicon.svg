@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-profileicon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="profileicon" clip-path="url(#clip-profileicon)">
+    <g id="user" transform="translate(30.97)">
+      <g id="Group_37" data-name="Group 37" transform="translate(90.012 0)">
+        <g id="Group_36" data-name="Group 36">
+          <path id="Path_63" data-name="Path 63" d="M256.032,0A135.032,135.032,0,1,0,391.064,135.032,135.032,135.032,0,0,0,256.032,0Z" transform="translate(-121 0)"/>
+        </g>
+      </g>
+      <g id="Group_39" data-name="Group 39" transform="translate(0 300.049)">
+        <g id="Group_38" data-name="Group 38">
+          <path id="Path_64" data-name="Path 64" d="M424.03,358.251a192.479,192.479,0,0,0-138-58.25h-60a192.482,192.482,0,0,0-138,58.251A196.779,196.779,0,0,0,31,496.944,15.006,15.006,0,0,0,46.007,511.95H466.054a15.007,15.007,0,0,0,15.007-15.006A196.778,196.778,0,0,0,424.03,358.251Z" transform="translate(-31 -300)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

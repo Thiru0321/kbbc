@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-Favourites">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="Favourites" clip-path="url(#clip-Favourites)">
+    <g id="Group_23741" data-name="Group 23741" transform="translate(2181.005 2327.684)">
+      <path id="Path_2064" data-name="Path 2064" d="M719.426,755.122s239.8-148.774,239.8-298.4c0-80.775-59.008-146.2-131.872-146.2A128.5,128.5,0,0,0,719.426,372.68,128.447,128.447,0,0,0,611.5,310.518c-72.768,0-131.841,65.427-131.841,146.2,0,149.679,239.766,298.4,239.766,298.4" transform="translate(-2650.448 -2610.504)" fill="#fff"/>
+    </g>
+  </g>
+</svg>

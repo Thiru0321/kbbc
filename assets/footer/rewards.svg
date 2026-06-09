@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-My_rewards">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="My_rewards" data-name="My rewards" clip-path="url(#clip-My_rewards)">
+    <g id="gift" transform="translate(48.938 39.677)">
+      <g id="Group_23760" data-name="Group 23760" transform="translate(43.904 252.825)">
+        <path id="Path_8038" data-name="Path 8038" d="M2,14.5H148.106V164.555H29.642A27.774,27.774,0,0,1,2,136.913Z" transform="translate(-2 -14.5)" fill="#029ddc"/>
+      </g>
+      <g id="Group_23761" data-name="Group 23761" transform="translate(212.114 252.826)">
+        <path id="Path_8039" data-name="Path 8039" d="M158.856,14.5V136.913a27.774,27.774,0,0,1-27.642,27.642H12.75V14.5Z" transform="translate(-12.75 -14.5)" fill="#029ddc"/>
+      </g>
+      <g id="Group_23762" data-name="Group 23762" transform="translate(11.322 140.602)">
+        <path id="Path_8040" data-name="Path 8040" d="M0,34.593V74.011A27.725,27.725,0,0,0,27.593,101.6H177.382V7H27.593A27.725,27.725,0,0,0,0,34.593Z" transform="translate(0 -7)" fill="#029ddc"/>
+      </g>
+      <g id="Group_23763" data-name="Group 23763" transform="translate(213.42 140.602)">
+        <path id="Path_8041" data-name="Path 8041" d="M162.539,7H12.75v94.6H162.539a27.725,27.725,0,0,0,27.593-27.593V34.593A27.725,27.725,0,0,0,162.539,7Z" transform="translate(-12.75 -7)" fill="#029ddc"/>
+      </g>
+      <g id="Group_23764" data-name="Group 23764" transform="translate(195.232 17.765)">
+        <path id="Path_8042" data-name="Path 8042" d="M23.124,128.065a11.9,11.9,0,0,1-11.751-13.62C17.233,74.851,48.163-.045,123.36-.045c42.92.016,58.14,23.2,58.14,43.062,0,35.3-49.144,85.048-158.376,85.048ZM123.36,23.727c-56.73,0-78.269,53.927-85.412,80.233,44.757-2.091,72.98-13.414,89.229-23.06,22.537-13.383,30.567-28.349,30.567-37.9,0-14.222-17.754-19.274-34.383-19.274Z" transform="translate(-11.25 0.045)" fill="#029ddc"/>
+      </g>
+      <g id="Group_23765" data-name="Group 23765" transform="translate(36.643 17.765)">
+        <path id="Path_8043" data-name="Path 8043" d="M160.436,128.1C51.163,128.1,2,78.334,2,43.019,2,23.151,17.242-.044,60.178-.044c75.209,0,106.151,74.924,112.013,114.532a11.88,11.88,0,0,1-11.756,13.61ZM60.178,23.721c-16.636,0-34.412,5.07-34.412,19.3,0,20.232,35.378,57.1,119.824,60.981C138.461,77.668,116.914,23.721,60.178,23.721Z" transform="translate(-2.001 0.044)" fill="#029ddc"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="500" viewBox="0 0 500 500">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_12557" data-name="Rectangle 12557" width="543" height="543" transform="translate(2161 1765)" fill="#029ddc"/>
+    </clipPath>
+    <clipPath id="clip-home">
+      <rect width="500" height="500"/>
+    </clipPath>
+  </defs>
+  <g id="home" clip-path="url(#clip-home)">
+    <g id="footer_tab_home" transform="translate(-2182 -1786)" clip-path="url(#clip-path)">
+      <g id="_25694" data-name="25694" transform="translate(2189.637 1843.894)">
+        <g id="Group_26164" data-name="Group 26164" transform="translate(0 0)">
+          <path id="Path_11376" data-name="Path 11376" d="M241.172,120.939,66.005,265.346a4.132,4.132,0,0,1-.154.913,4.179,4.179,0,0,0-.153.909V413.394a19.783,19.783,0,0,0,19.5,19.5H202.174V315.912h78V432.9H397.149a19.8,19.8,0,0,0,19.5-19.508V267.167a4.293,4.293,0,0,0-.307-1.821Z" transform="translate(4.404 -42.037)" fill="#029ddc"/>
+          <path id="Path_11377" data-name="Path 11377" d="M487.763,237.4l-66.713-55.445V57.659a9.39,9.39,0,0,0-9.749-9.747h-58.49a9.378,9.378,0,0,0-9.748,9.747v59.4L268.731,54.914a37.793,37.793,0,0,0-46.3,0L3.385,237.4a8.848,8.848,0,0,0-3.35,6.547,9.865,9.865,0,0,0,2.131,7.163l18.888,22.544a10.39,10.39,0,0,0,6.4,3.353,11.323,11.323,0,0,0,7.314-2.132L245.576,99.09,456.389,274.873a9.388,9.388,0,0,0,6.4,2.124h.916a10.4,10.4,0,0,0,6.4-3.348l18.89-22.541a9.861,9.861,0,0,0,2.124-7.166A8.877,8.877,0,0,0,487.763,237.4Z" transform="translate(0.001 -46.994)" fill="#029ddc"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

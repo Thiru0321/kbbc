@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-Refresh_Update">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="Refresh_Update" clip-path="url(#clip-Refresh_Update)">
+    <g id="multimedia-option" transform="translate(-0.001)">
+      <g id="Group_342" data-name="Group 342" transform="translate(28.237)">
+        <g id="Group_341" data-name="Group 341">
+          <path id="Path_700" data-name="Path 700" d="M493.815,70.629a20,20,0,0,0-21.733,18.1l-2.65,29.069C424.473,47.194,346.429,0,256,0,158.719,0,72.988,55.522,30.43,138.854a20,20,0,0,0,35.623,18.193C102.07,86.523,174.4,40,256,40c74.377,0,141.5,38.731,179.953,99.408l-28.517-20.367a20,20,0,0,0-23.248,32.55l86.475,61.761A20.015,20.015,0,0,0,502.2,198.893l9.711-106.53A20,20,0,0,0,493.815,70.629Z" transform="translate(-28.237)"/>
+        </g>
+      </g>
+      <g id="Group_344" data-name="Group 344" transform="translate(0.001 294.913)">
+        <g id="Group_343" data-name="Group 343" transform="translate(0)">
+          <path id="Path_701" data-name="Path 701" d="M472.855,346.238a20,20,0,0,0-26.908,8.715C409.93,425.477,337.6,472,256,472c-74.377,0-141.5-38.73-179.953-99.407l28.517,20.365a20,20,0,1,0,23.248-32.549L41.337,298.648A20.019,20.019,0,0,0,9.8,313.107L.085,419.636a20,20,0,0,0,39.834,3.631l2.65-29.069C87.527,464.806,165.571,512,256,512c97.281,0,183.012-55.522,225.57-138.854A20,20,0,0,0,472.855,346.238Z" transform="translate(-0.001 -294.912)"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

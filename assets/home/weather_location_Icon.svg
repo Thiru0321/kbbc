@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-weather_location_Icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="weather_location_Icon" clip-path="url(#clip-weather_location_Icon)">
+    <path id="Icon_map-location-arrow" data-name="Icon map-location-arrow" d="M231.562,352.6l-54.07-161.376H1.773L339.693,1.581Z" transform="translate(83.268 78.91)" fill="#fff" stroke="#fff" stroke-width="30"/>
+  </g>
+</svg>

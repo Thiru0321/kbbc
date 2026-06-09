@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_11229" data-name="Rectangle 11229" width="329" height="329" transform="translate(-0.086 -0.336)" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <clipPath id="clip-close_icon_white">
+      <rect width="300" height="300"/>
+    </clipPath>
+  </defs>
+  <g id="close_icon_white" clip-path="url(#clip-close_icon_white)">
+    <g id="tierinfo_close" transform="translate(-6.914 -19.664)" clip-path="url(#clip-path)">
+      <g id="clear-24px" transform="translate(-63.282 -60.101)">
+        <path id="Path_7997" data-name="Path 7997" d="M0,0H437.633V437.633H0Z" fill="none"/>
+        <path id="Path_7998" data-name="Path 7998" d="M240.5,10.924a18.159,18.159,0,0,0-25.711,0L125.62,99.909,36.452,10.741A18.18,18.18,0,0,0,10.741,36.452L99.909,125.62,10.741,214.788A18.18,18.18,0,0,0,36.452,240.5l89.168-89.168L214.788,240.5A18.18,18.18,0,0,0,240.5,214.788L151.331,125.62,240.5,36.452A18.274,18.274,0,0,0,240.5,10.924Z" transform="translate(93.197 93.197)" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>

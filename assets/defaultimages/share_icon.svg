@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="300" height="300" viewBox="0 0 300 300">
+  <defs>
+    <clipPath id="clip-share_icon">
+      <rect width="300" height="300"/>
+    </clipPath>
+  </defs>
+  <g id="share_icon" clip-path="url(#clip-share_icon)">
+    <path id="share" d="M210.895,87.114a43.555,43.555,0,1,0-41.611-30.581L78.832,111.725a39.8,39.8,0,1,0-4.611,63.838L147.184,217.3a36.071,36.071,0,1,0,10.2-18.954L88.876,159.14a39.735,39.735,0,0,0,1.954-29.525l89.8-54.791A43.418,43.418,0,0,0,210.895,87.114Z" transform="translate(16.232 19.89)" fill="#fff"/>
+  </g>
+</svg>

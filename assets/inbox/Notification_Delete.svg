@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-Notification_Delete">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="Notification_Delete" clip-path="url(#clip-Notification_Delete)">
+    <path id="notification_Delete-2" data-name="notification_Delete" d="M32.961,411.983A51.089,51.089,0,0,0,83.882,462.9H287.624a51.089,51.089,0,0,0,50.922-50.922V106.371H32.961ZM364.089,29.989H275.046L249.446,4.5H122.115L96.654,29.961H7.5V80.882H364.034Z" transform="translate(70.206 22.298)"/>
+  </g>
+</svg>

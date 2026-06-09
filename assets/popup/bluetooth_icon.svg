@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_2" data-name="Rectangle 2" width="490" height="490" transform="translate(106.795 382.795)" fill="#fff"/>
+    </clipPath>
+    <clipPath id="clip-bluetooth_icon">
+      <rect width="512" height="512"/>
+    </clipPath>
+  </defs>
+  <g id="bluetooth_icon" clip-path="url(#clip-bluetooth_icon)">
+    <g id="bluetooth" transform="translate(-95.795 -371.795)" clip-path="url(#clip-path)">
+      <g id="bluetooth-2" data-name="bluetooth" transform="translate(119.243 427.075)">
+        <g id="bluetooth-3" data-name="bluetooth">
+          <g id="Group_5" data-name="Group 5">
+            <path id="Path_3" data-name="Path 3" d="M345.83,116.582,205.051,0V165.828l-86.758-72.87L98.087,117.042l99.168,83.252L98.087,283.61l20.2,24,86.758-72.87V401.568l140.71-117.625-99.633-83.649ZM236.466,66.817l60.3,49.951-60.3,50.622Zm60.407,217.126-60.407,50.441V233.247Z" transform="translate(-98.087)" fill="#fff"/>
+          </g>
+        </g>
+        <g id="Group_6" data-name="Group 6" transform="translate(462.802 48.166) rotate(90)">
+          <path id="Path_4" data-name="Path 4" d="M4.652,21.964A15.884,15.884,0,0,0,27.116,44.427a43.389,43.389,0,0,1,61.288,0,15.885,15.885,0,1,0,22.465-22.465,75.191,75.191,0,0,0-106.216,0Z" transform="translate(98.45 139.217)" fill="#fff"/>
+          <path id="Path_5" data-name="Path 5" d="M4.647,41.232A15.881,15.881,0,1,0,27.116,63.681a109.29,109.29,0,0,1,154.368,0,15.885,15.885,0,1,0,22.465-22.465,141.092,141.092,0,0,0-199.317,0Z" transform="translate(51.908 73.416)" fill="#fff"/>
+          <path id="Path_6" data-name="Path 6" d="M307.819,62.66C224.043-20.887,88.46-20.887,4.684,62.66A15.886,15.886,0,1,0,27.089,85.187a182.664,182.664,0,0,1,258.281,0A15.9,15.9,0,1,0,307.829,62.66Z" transform="translate(0 0)" fill="#fff"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

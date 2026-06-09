@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="75" height="75" viewBox="0 0 75 75">
+  <defs>
+    <clipPath id="clip-BackButton">
+      <rect width="75" height="75"/>
+    </clipPath>
+  </defs>
+  <g id="BackButton" clip-path="url(#clip-BackButton)">
+    <g id="Header" transform="translate(-8 -54.976)">
+      <g id="_54782" data-name="54782" transform="translate(18.936 54.976)">
+        <g id="_x37__34_" transform="translate(0 0)">
+          <g id="Group_40" data-name="Group 40" transform="translate(0 0)">
+            <path id="Path_65" data-name="Path 65" d="M159.694,36.9l31.44-28.829c2.555-2.555,2.836-4.121.292-6.676s-4.965-1.752-7.529.818L150.772,32.255A6.5,6.5,0,0,0,148.9,37.29a6.5,6.5,0,0,0,1.875,5.035L183.886,72.36c2.555,2.555,4.965,3.536,7.531.981s3.008-4.611.453-7.166S159.694,36.9,159.694,36.9Z" transform="translate(-148.882 0.164)" fill="#fff"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
