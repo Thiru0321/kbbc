@@ -1,10 +1,10 @@
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/new_ui/widgets/widgets.dart';
-import 'package:wtlc/new_ui/theme/theme.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/new_ui/widgets/widgets.dart';
+import 'package:kbbc/new_ui/theme/theme.dart';
 import 'package:rxp2_common/rxcommon.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shimmer/shimmer.dart';

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wtlc/app/presentation/common/widgets/base_scaffold.dart';
+import 'package:kbbc/app/presentation/common/widgets/base_scaffold.dart';
 import '../theme/theme.dart';
 import '../widgets/widgets.dart';
 

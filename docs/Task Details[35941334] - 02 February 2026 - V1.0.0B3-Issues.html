@@ -1,4720 +1,5079 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
 
-		<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
-		<html>
-		<head>
-			<title>WTLC iOS V1.0.0 B3 - ISSUES</title>
+<head>
+	<title>WTLC iOS V1.0.0 B3 - ISSUES</title>
 
-			<style>
-			body, table {
-				font-family: 'Lucida Grande', Verdana, Arial, sans-serif;
-				font-size: 11px;
-				font-style: normal;
-				font-variant: normal;
-				font-weight: normal;
-			}
+	<style>
+		body,
+		table {
+			font-family: 'Lucida Grande', Verdana, Arial, sans-serif;
+			font-size: 11px;
+			font-style: normal;
+			font-variant: normal;
+			font-weight: normal;
+		}
 
-			h3 {
-				border-bottom:1px solid #222;
-				color:#222;
-			}
+		h3 {
+			border-bottom: 1px solid #222;
+			color: #222;
+		}
 
-			table td.item {
-				width:150px;
-				font-weight:bold;
-				background-color:#f6f6f6 !important;
-			}
+		table td.item {
+			width: 150px;
+			font-weight: bold;
+			background-color: #f6f6f6 !important;
+		}
 
-			body {
-	font-family:Arial;
-	font-size:11px !important;	
-}
+		body {
+			font-family: Arial;
+			font-size: 11px !important;
+		}
 
-h1 {
-	margin-top:10px;
-}
+		h1 {
+			margin-top: 10px;
+		}
 
-body table {
-	font-family:Arial;
-	font-size:11px;	
-	background-color:#fff;	
-	margin-bottom:20px;
-	clear:both;
-}
+		body table {
+			font-family: Arial;
+			font-size: 11px;
+			background-color: #fff;
+			margin-bottom: 20px;
+			clear: both;
+		}
 
-body table th {
-	text-align:left;
-	background-color:#ccc;
-	padding:5px;
-}
+		body table th {
+			text-align: left;
+			background-color: #ccc;
+			padding: 5px;
+		}
 
-body table td {
-	background-color:#fff;
-	font-size:11px;
-	padding:5px;
-}
+		body table td {
+			background-color: #fff;
+			font-size: 11px;
+			padding: 5px;
+		}
 
-table, table td, table th {
-  border: solid #888;
-}
-table {
-  border-width: 1px 1px 0 0;
-}
-table td, table th {
-  border-width: 0 0 1px 1px;
-}
-			/*
+		table,
+		table td,
+		table th {
+			border: solid #888;
+		}
+
+		table {
+			border-width: 1px 1px 0 0;
+		}
+
+		table td,
+		table th {
+			border-width: 0 0 1px 1px;
+		}
+
+		/*
 
 	Any user content such as Messages/Comments/Notebooks need to use these consistant styles
 
 */
 
-span.bqhandle {
-	background-color:#BEBEBE;
-	clear: both;
-	text-align:center;
-	color: #fff;
-	cursor: pointer;
-	display: block;
-	font-family: Arial, sans-serif;
-	font-size: 14px;
-	font-weight:bold;
-	height: 10px;
-	line-height: 3px;
-	border-radius:2px;
-	margin-bottom: 0;
-	margin-left: 0;
-	margin-right: 0;
-	margin-top: 0;
-	outline-color: #222;
-	outline-style: none;
-	outline-width: 0;
-	padding-bottom: 0;
-	padding-left: 0;
-	padding-right: 0;
-	padding-top: 0;
-	position: relative;
-	width: 20px;
-}
-
-span.bqhandle:hover {
-	background-color:#888;
-}
-
-blockquote.bqCollapsed {
-	display:none;
-}
-
-blockquote.bqExpanded {
-	display:block;
-}
-
-/* Formatting */
-body .sectionContent div.formatted, body .sectionContent div.redactor-editor, body .sectionContent div.fr-view {
-  font-family: Helvetica, Arial, sans-serif !important;
-  font-size: 14px !important;
-  line-height: 1.6 !important;
-  color: #333;  
-  word-break: break-word; 
-}
-
-body .sectionContent div.fr-wrapper span.fr-placeholder {
-  padding-left:0 !important;
-  padding-top:0 !important;
-}
-
-.generic-theme.fr-box.fr-basic .fr-wrapper .fr-placeholder {
-  top: 10px;
-  left: 10px;
-  padding:0!important;
-}
-
-.notebook-theme.fr-box.fr-basic .fr-wrapper .fr-placeholder {
-  top: 10px;
-  left: 10px;
-  padding:0 !important;
-}
-
-@-moz-document url-prefix() {
-  body .sectionContent div.formatted, body .sectionContent div.redactor-editor{        
-    
-  }
-}
-
-body .sectionContent form div.redactor-editor p, body .sectionContent form div.fr-view p {
-  font-family: Helvetica, Arial, sans-serif !important;
-  font-size: 14px !important;
-  line-height: 1.6 !important;
-  color: #333 !important;   
-  margin: 0 0 15px 0;
-}
-
-body .sectionContent div.formatted a, body .sectionContent div.redactor-editor a, body .sectionContent div.fr-view a {
-  color: #4183C4;
-  text-decoration: none;
-}
-
-body .sectionContent div.formatted a:hover, body .sectionContent div.redactor-editor a:hover, body .sectionContent div.fr-view a:hover {
-  text-decoration:underline;
-}
-
-body .sectionContent div.formatted a.absent, body .sectionContent div.redactor-editor a.absent, body .sectionContent div.fr-view a.absent {
-  color: #cc0000;
-}
-
-body .sectionContent div.formatted a.anchor, body .sectionContent div.redactor-editor a.anchor, body .sectionContent div.fr-view a.anchor {
-  display: block;
-  padding-left: 30px;
-  margin-left: -30px;
-  cursor: pointer;
-  position: absolute;
-  top: 0;
-  left: 0;
-  bottom: 0;
-}
-
-body .sectionContent div.formatted h1, body .sectionContent div.formatted h2, body .sectionContent div.formatted h3, body .sectionContent div.formatted h4, body .sectionContent div.formatted h5, body .sectionContent div.formatted h6,
-body .sectionContent div.fr-view h1, body .sectionContent div.fr-view h2, body .sectionContent div.fr-view h3, body .sectionContent div.fr-view h4, body .sectionContent div.fr-view h5, body .sectionContent div.fr-view h6,
-body .sectionContent ul.fr-dropdown-list h1, body .sectionContent ul.fr-dropdown-list h2, body .sectionContent ul.fr-dropdown-list h3, body .sectionContent ul.fr-dropdown-list h4, body .sectionContent ul.fr-dropdown-list h5, body .sectionContent ul.fr-dropdown-list h6
- {
-  margin: 20px 0 10px !important;
-  font-weight:bold!important;
-  padding: 0 !important;
-  -webkit-font-smoothing: antialiased;
-  cursor: text;
-  position: relative;
-  font-family: Helvetica, Arial, sans-serif !important;
-  background:none !important;
-  border:none !important;
-}
-
-/* Froala editor specific */
-body .sectionContent ul.fr-dropdown-list h1 {
-  font-size: 28px!important;
-}
-
-body .sectionContent ul.fr-dropdown-list h2 {
-  font-size: 24px!important;    
-} 
-
-body .sectionContent ul.fr-dropdown-list h3 {
-  font-size: 18px!important;
-}
-
-body .sectionContent ul.fr-dropdown-list h4 {
-  font-size: 16px!important;
-} 
-
-body .sectionContent div.formatted h2:first-child, body .sectionContent div.formatted h1:first-child, body .sectionContent div.formatted h1:first-child + h2, body .sectionContent div.formatted h3:first-child, body .sectionContent div.formatted h4:first-child, body .sectionContent div.formatted h5:first-child, body .sectionContent div.formatted h6:first-child {
-  margin-top: 10px !important;
-  padding-top: 0 !important;
-}
-
-body .sectionContent div.formatted h1:hover a.anchor, body .sectionContent div.formatted h2:hover a.anchor, body .sectionContent div.formatted h3:hover a.anchor, body .sectionContent div.formatted h4:hover a.anchor, body .sectionContent div.formatted h5:hover a.anchor, body .sectionContent div.formatted h6:hover a.anchor {
-  text-decoration: none;
-}
-
-body .sectionContent div.formatted h1 tt, body .sectionContent div.formatted h1 code {
-  font-size: inherit;
-}
-
-body .sectionContent div.formatted h2 tt, body .sectionContent div.formatted h2 code {
-  font-size: inherit;
-}
-
-body .sectionContent div.formatted h3 tt, body .sectionContent div.formatted h3 code {
-  font-size: inherit;
-}
-
-body .sectionContent div.formatted h4 tt, body .sectionContent div.formatted h4 code {
-  font-size: inherit;
-}
-
-body .sectionContent div.formatted h5 tt, body .sectionContent div.formatted h5 code {
-  font-size: inherit;
-}
-
-body .sectionContent div.formatted h6 tt, body .sectionContent div.formatted h6 code {
-  font-size: inherit;
-}
-
-body .sectionContent div.formatted h1 {
-  font-size: 28px !important;
-  color: black;
-}
-
-body .sectionContent div.formatted h2 {
-  font-size: 24px !important;
-  border-bottom: 1px solid #CCC;
-  color: black !important;
-}
-
-body .sectionContent div.formatted h3 {
-  font-size: 18px !important;
-}
-
-body .sectionContent div.formatted h4 {
-  font-size: 16px !important;
-}
-
-body .sectionContent div.formatted h5 {
-  font-size: 14px !important;
-}
-
-body .sectionContent div.formatted h6 {
-  color: #777 !important;
-  font-size: 14px !important;
-}
-
-body .sectionContent div.formatted p div {
-  margin: 0 0 10px 0;  
-}
-
-body .sectionContent div.formatted p {
-  margin:10px 0px;
-  word-break: break-word;
-}
-
-
-
-body .sectionContent div.formatted hr {
-  border: 0 none;
-  background-color: #CCC;
-  height: 2px;
-  padding: 0;
-}
-
-body .sectionContent div.formatted  > h2:first-child {
-  margin-top: 0;
-  padding-top: 0;
-}
-
-body .sectionContent div.formatted  > h1:first-child {
-  margin-top: 0;
-  padding-top: 0;
-}
-
-body .sectionContent div.formatted  > h1:first-child + h2 {
-  margin-top: 0;
-  padding-top: 0;
-}
-
-body .sectionContent div.formatted  > h3:first-child, body .sectionContent div.formatted  > h4:first-child, body .sectionContent div.formatted  > h5:first-child, body .sectionContent div.formatted  > h6:first-child {
-  margin-top: 0;
-  padding-top: 0;
-}
-
-body .sectionContent div.formatted a:first-child h1, body .sectionContent div.formatted a:first-child h2, body .sectionContent div.formatted a:first-child h3, body .sectionContent div.formatted a:first-child h4, body .sectionContent div.formatted a:first-child h5, body .sectionContent div.formatted a:first-child h6 {
-  margin-top: 0;
-  padding-top: 0;
-}
-
-body .sectionContent div.formatted h1 p, body .sectionContent div.formatted h2 p, body .sectionContent div.formatted h3 p, body .sectionContent div.formatted h4 p, body .sectionContent div.formatted h5 p, body .sectionContent div.formatted h6 p {
-  margin-top: 0;
-}
-
-body .sectionContent div.formatted li p.first {
-  display: inline-block !important;
-}
-
-body .sectionContent div.formatted ul, body .sectionContent div.formatted ol, body .sectionContent .redactor-editor ul, body .sectionContent .redactor-editor ol, body .sectionContent .fr-view ul, body .sectionContent .fr-view ol {
-  padding-left: 30px !important;
-  margin-top:10px !important;
-  margin-bottom:10px !important;
-}
-
-body .sectionContent div.formatted ol ol li {
-  list-style-type: lower-alpha;
-}
-body .sectionContent div.formatted ol ol ol li {
-  list-style-type: lower-roman;
-}
-
-body .sectionContent div.formatted ul :first-child, body .sectionContent div.formatted ol :first-child, body .sectionContent .redactor-editor ul :first-child, body .sectionContent .redactor-editor ol :first-child, body .sectionContent .fr-view ul :first-child, body .sectionContent .fr-view ol :first-child {
-  margin-top: 0 !important;
-}
-
-body .sectionContent div.formatted ul :last-child, body .sectionContent div.formatted ol :last-child, body .sectionContent .redactor-editor ul :last-child, body .sectionContent .redactor-editor ol :last-child, body .sectionContent .fr-view ul :last-child, body .sectionContent .fr-view ol :last-child {
-  margin-bottom: 10px !important;
-}
-
-body .sectionContent div.formatted ul :last-child li, body .sectionContent div.formatted ol :last-child li {
-  margin-top:5px !important;
-  margin-bottom:5px !important;
-  line-height: 1.1 !important;
-}
-
-body .sectionContent div.formatted dl {
-  padding: 0 !important;
-}
-
-body .sectionContent div.formatted dl dt {
-  font-size: 14px;
-  font-weight: bold;
-  font-style: italic;
-  padding: 0;
-  margin: 15px 0 5px;
-}
-
-body .sectionContent div.formatted dl dt:first-child {
-  padding: 0;
-}
-
-body .sectionContent div.formatted dl dt > :first-child {
-  margin-top: 0;
-}
-
-body .sectionContent div.formatted dl dt > :last-child {
-  margin-bottom: 0;
-}
-
-body .sectionContent div.formatted dl dd {
-  margin: 0 0 15px;
-  padding: 0 15px;
-}
-
-body .sectionContent div.formatted dl dd > :first-child {
-  margin-top: 0;
-}
-
-body .sectionContent div.formatted dl dd > :last-child {
-  margin-bottom: 0;
-}
-
-body .sectionContent div.formatted blockquote, body .sectionContent .redactor-editor blockquote, body .sectionContent .fr-view blockquote {
-  border-left: 4px solid #DDD;
-  padding: 5px 10px !important;
-  color: #777;
-}
-
-body .sectionContent div.formatted blockquote p, body .sectionContent .redactor-editor blockquote p, body .sectionContent .fr-view blockquote p {
-  font-size:14px !important;
-  color: #777;
-}
-
-body .sectionContent div.formatted blockquote > :first-child, body .sectionContent .redactor-editor blockquote > :first-child, body .sectionContent .fr-view blockquote > :first-child {
-  margin-top: 0;
-}
-
-body .sectionContent div.formatted blockquote > :last-child, body .sectionContent .redactor-editor blockquote > :last-child, body .sectionContent .fr-view blockquote > :last-child {
-  margin-bottom: 0;
-}
-
-body .sectionContent div.formatted table, body .sectionContent div.formatted .fr-view table {
-  padding: 0;
-  word-break: normal; 
-}
-
-body .sectionContent div.formatted table tr, body .sectionContent div.formatted .fr-view table tr {
-  border-top: 1px solid #CCC;
-  background-color: white;
-  margin: 0;
-  padding: 0;
-}
-
-body .sectionContent div.formatted table tr:nth-child(2n), body .sectionContent div.formatted .fr-view table tr:nth-child(2n) {
-  background-color: #f8f8f8;
-}
-
-body .sectionContent div.formatted table tr th, body .sectionContent div.formatted .fr-view table tr th {
-  font-weight: bold;
-  border: 1px solid #CCC;
-  text-align: left;
-  margin: 0;
-  padding: 6px 13px;
-}
-
-body .sectionContent div.formatted table tr td, body .sectionContent div.formatted .fr-view table tr td {
-  border: 1px solid #CCC;
-  text-align: left;
-  margin: 0;
-  padding: 6px 13px;
-}
-
-body .sectionContent div.formatted table tr th :first-child, body .sectionContent div.formatted table tr td :first-child, body .sectionContent div.formatted .fr-view table tr td :first-child {
-  margin-top: 0;
-}
-
-body .sectionContent div.formatted table tr th :last-child, body .sectionContent div.formatted table tr td :last-child, body .sectionContent div.formatted .fr-view table tr td :last-child {
-  margin-bottom: 0;
-}
-
-body .sectionContent div.formatted p img, body .sectionContent div.formatted div img {
-  max-width: 100%;
-}
-
-body .sectionContent div.t_ContentContainer div.formatted img {
-  max-width: 100%;
-  width: auto;
-  height: auto;
-}
-
-body .sectionContent div.formatted span.frame {
-  display: block;
-  overflow: hidden;
-}
-
-body .sectionContent div.formatted span.frame > span {
-  border: 1px solid #DDD;
-  display: block;
-  float: left;
-  overflow: hidden;
-  margin: 13px 0 0;
-  padding: 7px;
-  width: auto;
-}
-
-body .sectionContent div.formatted span.frame span img {
-  display: block;
-  float: left;
-}
-
-body .sectionContent div.formatted span.frame span span {
-  clear: both;
-  color: #333;
-  display: block;
-  padding: 5px 0 0;
-}
-
-body .sectionContent div.formatted span.align-center {
-  display: block;
-  overflow: hidden;
-  clear: both;
-}
-
-body .sectionContent div.formatted span.align-center > span {
-  display: block;
-  overflow: hidden;
-  margin: 13px auto 0;
-  text-align: center;
-}
-
-body .sectionContent div.formatted span.align-center span img {
-  margin: 0 auto;
-  text-align: center;
-}
-
-body .sectionContent div.formatted span.align-right {
-  display: block;
-  overflow: hidden;
-  clear: both;
-}
-
-body .sectionContent div.formatted span.align-right > span {
-  display: block;
-  overflow: hidden;
-  margin: 13px 0 0;
-  text-align: right;
-}
-
-body .sectionContent div.formatted span.align-right span img {
-  margin: 0;
-  text-align: right;
-}
-
-body .sectionContent div.formatted span.float-left {
-  display: block;
-  margin-right: 13px;
-  overflow: hidden;
-  float: left;
-}
-
-span.float-left span {
-  margin: 13px 0 0;
-}
-
-body .sectionContent div.formatted span.float-right {
-  display: block;
-  margin-left: 13px;
-  overflow: hidden;
-  float: right;
-}
-
-body .sectionContent div.formatted span.float-right > span {
-  display: block;
-  overflow: hidden;
-  margin: 13px auto 0;
-  text-align: right;
-}
-
-body .sectionContent div.formatted code, body .sectionContent div.formatted tt, body .sectionContent div.redactor-editor pre, body .sectionContent .fr-view pre {
-  margin: 0 2px;
-  padding: 0 5px;
-  white-space: pre-wrap;
-  border: 1px solid #eaeaea;
-  background-color: #f8f8f8;
-  border-radius: 3px;
-}
-
-body .sectionContent div.formatted pre code, body .sectionContent div.formatted .fr-view pre code {
-  margin: 0;
-  padding: 0;
-  white-space: pre-wrap;
-  border: none;
-  background: transparent;
-}
-
-body .sectionContent div.formatted pre, body .sectionContent div.formatted .fr-view pre {
-  background-color: #f8f8f8;
-  border: 1px solid #CCC;
-  font-size: 13px;
-  line-height: 19px;
-  overflow: auto;
-  padding: 6px 10px;
-  border-radius: 3px;
-  white-space: pre-wrap;
-}
-
-body .sectionContent div.formatted .highlight pre {
-  background-color: #f8f8f8;
-  border: 1px solid #CCC;
-  font-size: 13px;
-  line-height: 19px;
-  overflow: auto;
-  padding: 6px 10px;
-  border-radius: 3px;
-}
-
-body .sectionContent div.redactor-editor code, body .sectionContent div.fr-view code {
-  border: 1px solid #eaeaea !important;
-  background-color: #f8f8f8 !important;
-  border-radius: 3px !important;
-}
-
-body .sectionContent div.formatted pre code, body .sectionContent div.formatted pre tt {
-  background-color: transparent;
-  border: none;
-}
-
-nobr {
-  white-space: normal !important;
-}
-
-body .sectionContent div.formatted table.borderless, body .sectionContent div.formatted table.borderless td, body .sectionContent div.formatted table.borderless th {
-  border:none !important;
-  padding:0px !important;
-  margin:0px !important;
-  background-color:transparent !important;
-}
-
-/* Diff Classes */
-span.diff-html-changed {
-  font-family: "Andale Mono" monospace;
-  font-size:80%;
-}
-
-span.diff-html-removed {
-  font-size:100%;
-  text-decoration:line-through;
-  color:#999;
-}
-
-span.diff-html-added {
-  font-size:100%;
-  background-color: #ccffcc; /* light green */
-}
-
-span.diff-html-added img {
-  border:10px solid #ccffcc;
-}
-
-*[dir="rtl"] {
-  direction: rtl !important;
-  unicode-bidi: embed !important;  
-  text-align:right!important;
-}
-
-.atwho-inserted {
-    display: inline-block;
-    border:1px solid #DBDBDB;
-    background-color:#E1E1E1;
-    color:#444;
-    border-radius: 5px;
-    font-size:12px;
-    padding:1px 2px;
-}
-			</style>
-		</head>
-
-		<body>
-			<p>Generated for Prasathbabu Chandrasekaran at 6:59PM 02/02/2026</p>
-
-			
-				<h2>[35941334] WTLC iOS V1.0.0 B3 - ISSUES</h2>
-				
-
-				
-
-				<h3>Details</h3>
-				<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-					<tr>
-						<td class="item">Status</td>
-						<td>Task is active</td>
-					</tr>
-					
-					<tr>
-						<td class="item">Start date</td>
-						<td>
-							
-								Not specified
-							
-						</td>
-					</tr>
-					<tr>
-						<td class="item">Due date</td>
-						<td>
-							
-								Not specified
-							
-						</td>
-					</tr>
-					
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-					<tr>
-						<td class="item">Estimated time</td>
-						<td>Not specified</td>
-					</tr>
-					
-					
-					<tr>
-						<td class="item">Privacy</td>
-						<td>Task is not private</td>
-					</tr>
-					<tr>
-						<td class="item">Progress</td>
-						<td>0%</td>
-					</tr>
-					<tr>
-						<td class="item">Assigned to</td>
-						<td>Prasathbabu C.</td>
-					</tr>
-					<tr>
-						<td class="item">Assigned by</td>
-						<td>RamKumar M</td>
-					</tr>
-					
-						<tr>
-							<td class="item">Date assigned</td>
-							<td>02/02/2026 11:13AM</td>
-						</tr>
-					
-					<tr>
-						<td class="item">Task list</td>
-						<td>Patron App</td>
-					</tr>
-					<tr>
-						<td class="item">Project</td>
-						<td>WTLC</td>
-					</tr>
-					<tr>
-						<td class="item">Company</td>
-						<td>REDEEMX PTY LTD</td>
-					</tr>
-					
-						<tr>
-							<td class="item">Last modified</td>
-							<td>02/02/2026 5:57PM</td>
-						</tr>
-					
-					
-				</table>
-
-				
-
-				
-
-				
-
-			<div id="activity">
-				
-					
+		span.bqhandle {
+			background-color: #BEBEBE;
+			clear: both;
+			text-align: center;
+			color: #fff;
+			cursor: pointer;
+			display: block;
+			font-family: Arial, sans-serif;
+			font-size: 14px;
+			font-weight: bold;
+			height: 10px;
+			line-height: 3px;
+			border-radius: 2px;
+			margin-bottom: 0;
+			margin-left: 0;
+			margin-right: 0;
+			margin-top: 0;
+			outline-color: #222;
+			outline-style: none;
+			outline-width: 0;
+			padding-bottom: 0;
+			padding-left: 0;
+			padding-right: 0;
+			padding-top: 0;
+			position: relative;
+			width: 20px;
+		}
+
+		span.bqhandle:hover {
+			background-color: #888;
+		}
+
+		blockquote.bqCollapsed {
+			display: none;
+		}
+
+		blockquote.bqExpanded {
+			display: block;
+		}
+
+		/* Formatting */
+		body .sectionContent div.formatted,
+		body .sectionContent div.redactor-editor,
+		body .sectionContent div.fr-view {
+			font-family: Helvetica, Arial, sans-serif !important;
+			font-size: 14px !important;
+			line-height: 1.6 !important;
+			color: #333;
+			word-break: break-word;
+		}
+
+		body .sectionContent div.fr-wrapper span.fr-placeholder {
+			padding-left: 0 !important;
+			padding-top: 0 !important;
+		}
+
+		.generic-theme.fr-box.fr-basic .fr-wrapper .fr-placeholder {
+			top: 10px;
+			left: 10px;
+			padding: 0 !important;
+		}
+
+		.notebook-theme.fr-box.fr-basic .fr-wrapper .fr-placeholder {
+			top: 10px;
+			left: 10px;
+			padding: 0 !important;
+		}
+
+		@-moz-document url-prefix() {
+
+			body .sectionContent div.formatted,
+			body .sectionContent div.redactor-editor {}
+		}
+
+		body .sectionContent form div.redactor-editor p,
+		body .sectionContent form div.fr-view p {
+			font-family: Helvetica, Arial, sans-serif !important;
+			font-size: 14px !important;
+			line-height: 1.6 !important;
+			color: #333 !important;
+			margin: 0 0 15px 0;
+		}
+
+		body .sectionContent div.formatted a,
+		body .sectionContent div.redactor-editor a,
+		body .sectionContent div.fr-view a {
+			color: #4183C4;
+			text-decoration: none;
+		}
+
+		body .sectionContent div.formatted a:hover,
+		body .sectionContent div.redactor-editor a:hover,
+		body .sectionContent div.fr-view a:hover {
+			text-decoration: underline;
+		}
+
+		body .sectionContent div.formatted a.absent,
+		body .sectionContent div.redactor-editor a.absent,
+		body .sectionContent div.fr-view a.absent {
+			color: #cc0000;
+		}
+
+		body .sectionContent div.formatted a.anchor,
+		body .sectionContent div.redactor-editor a.anchor,
+		body .sectionContent div.fr-view a.anchor {
+			display: block;
+			padding-left: 30px;
+			margin-left: -30px;
+			cursor: pointer;
+			position: absolute;
+			top: 0;
+			left: 0;
+			bottom: 0;
+		}
+
+		body .sectionContent div.formatted h1,
+		body .sectionContent div.formatted h2,
+		body .sectionContent div.formatted h3,
+		body .sectionContent div.formatted h4,
+		body .sectionContent div.formatted h5,
+		body .sectionContent div.formatted h6,
+		body .sectionContent div.fr-view h1,
+		body .sectionContent div.fr-view h2,
+		body .sectionContent div.fr-view h3,
+		body .sectionContent div.fr-view h4,
+		body .sectionContent div.fr-view h5,
+		body .sectionContent div.fr-view h6,
+		body .sectionContent ul.fr-dropdown-list h1,
+		body .sectionContent ul.fr-dropdown-list h2,
+		body .sectionContent ul.fr-dropdown-list h3,
+		body .sectionContent ul.fr-dropdown-list h4,
+		body .sectionContent ul.fr-dropdown-list h5,
+		body .sectionContent ul.fr-dropdown-list h6 {
+			margin: 20px 0 10px !important;
+			font-weight: bold !important;
+			padding: 0 !important;
+			-webkit-font-smoothing: antialiased;
+			cursor: text;
+			position: relative;
+			font-family: Helvetica, Arial, sans-serif !important;
+			background: none !important;
+			border: none !important;
+		}
+
+		/* Froala editor specific */
+		body .sectionContent ul.fr-dropdown-list h1 {
+			font-size: 28px !important;
+		}
+
+		body .sectionContent ul.fr-dropdown-list h2 {
+			font-size: 24px !important;
+		}
+
+		body .sectionContent ul.fr-dropdown-list h3 {
+			font-size: 18px !important;
+		}
+
+		body .sectionContent ul.fr-dropdown-list h4 {
+			font-size: 16px !important;
+		}
+
+		body .sectionContent div.formatted h2:first-child,
+		body .sectionContent div.formatted h1:first-child,
+		body .sectionContent div.formatted h1:first-child+h2,
+		body .sectionContent div.formatted h3:first-child,
+		body .sectionContent div.formatted h4:first-child,
+		body .sectionContent div.formatted h5:first-child,
+		body .sectionContent div.formatted h6:first-child {
+			margin-top: 10px !important;
+			padding-top: 0 !important;
+		}
+
+		body .sectionContent div.formatted h1:hover a.anchor,
+		body .sectionContent div.formatted h2:hover a.anchor,
+		body .sectionContent div.formatted h3:hover a.anchor,
+		body .sectionContent div.formatted h4:hover a.anchor,
+		body .sectionContent div.formatted h5:hover a.anchor,
+		body .sectionContent div.formatted h6:hover a.anchor {
+			text-decoration: none;
+		}
+
+		body .sectionContent div.formatted h1 tt,
+		body .sectionContent div.formatted h1 code {
+			font-size: inherit;
+		}
+
+		body .sectionContent div.formatted h2 tt,
+		body .sectionContent div.formatted h2 code {
+			font-size: inherit;
+		}
+
+		body .sectionContent div.formatted h3 tt,
+		body .sectionContent div.formatted h3 code {
+			font-size: inherit;
+		}
+
+		body .sectionContent div.formatted h4 tt,
+		body .sectionContent div.formatted h4 code {
+			font-size: inherit;
+		}
+
+		body .sectionContent div.formatted h5 tt,
+		body .sectionContent div.formatted h5 code {
+			font-size: inherit;
+		}
+
+		body .sectionContent div.formatted h6 tt,
+		body .sectionContent div.formatted h6 code {
+			font-size: inherit;
+		}
+
+		body .sectionContent div.formatted h1 {
+			font-size: 28px !important;
+			color: black;
+		}
+
+		body .sectionContent div.formatted h2 {
+			font-size: 24px !important;
+			border-bottom: 1px solid #CCC;
+			color: black !important;
+		}
+
+		body .sectionContent div.formatted h3 {
+			font-size: 18px !important;
+		}
+
+		body .sectionContent div.formatted h4 {
+			font-size: 16px !important;
+		}
+
+		body .sectionContent div.formatted h5 {
+			font-size: 14px !important;
+		}
+
+		body .sectionContent div.formatted h6 {
+			color: #777 !important;
+			font-size: 14px !important;
+		}
+
+		body .sectionContent div.formatted p div {
+			margin: 0 0 10px 0;
+		}
+
+		body .sectionContent div.formatted p {
+			margin: 10px 0px;
+			word-break: break-word;
+		}
+
+
+
+		body .sectionContent div.formatted hr {
+			border: 0 none;
+			background-color: #CCC;
+			height: 2px;
+			padding: 0;
+		}
+
+		body .sectionContent div.formatted>h2:first-child {
+			margin-top: 0;
+			padding-top: 0;
+		}
+
+		body .sectionContent div.formatted>h1:first-child {
+			margin-top: 0;
+			padding-top: 0;
+		}
+
+		body .sectionContent div.formatted>h1:first-child+h2 {
+			margin-top: 0;
+			padding-top: 0;
+		}
+
+		body .sectionContent div.formatted>h3:first-child,
+		body .sectionContent div.formatted>h4:first-child,
+		body .sectionContent div.formatted>h5:first-child,
+		body .sectionContent div.formatted>h6:first-child {
+			margin-top: 0;
+			padding-top: 0;
+		}
+
+		body .sectionContent div.formatted a:first-child h1,
+		body .sectionContent div.formatted a:first-child h2,
+		body .sectionContent div.formatted a:first-child h3,
+		body .sectionContent div.formatted a:first-child h4,
+		body .sectionContent div.formatted a:first-child h5,
+		body .sectionContent div.formatted a:first-child h6 {
+			margin-top: 0;
+			padding-top: 0;
+		}
+
+		body .sectionContent div.formatted h1 p,
+		body .sectionContent div.formatted h2 p,
+		body .sectionContent div.formatted h3 p,
+		body .sectionContent div.formatted h4 p,
+		body .sectionContent div.formatted h5 p,
+		body .sectionContent div.formatted h6 p {
+			margin-top: 0;
+		}
+
+		body .sectionContent div.formatted li p.first {
+			display: inline-block !important;
+		}
+
+		body .sectionContent div.formatted ul,
+		body .sectionContent div.formatted ol,
+		body .sectionContent .redactor-editor ul,
+		body .sectionContent .redactor-editor ol,
+		body .sectionContent .fr-view ul,
+		body .sectionContent .fr-view ol {
+			padding-left: 30px !important;
+			margin-top: 10px !important;
+			margin-bottom: 10px !important;
+		}
+
+		body .sectionContent div.formatted ol ol li {
+			list-style-type: lower-alpha;
+		}
+
+		body .sectionContent div.formatted ol ol ol li {
+			list-style-type: lower-roman;
+		}
+
+		body .sectionContent div.formatted ul :first-child,
+		body .sectionContent div.formatted ol :first-child,
+		body .sectionContent .redactor-editor ul :first-child,
+		body .sectionContent .redactor-editor ol :first-child,
+		body .sectionContent .fr-view ul :first-child,
+		body .sectionContent .fr-view ol :first-child {
+			margin-top: 0 !important;
+		}
+
+		body .sectionContent div.formatted ul :last-child,
+		body .sectionContent div.formatted ol :last-child,
+		body .sectionContent .redactor-editor ul :last-child,
+		body .sectionContent .redactor-editor ol :last-child,
+		body .sectionContent .fr-view ul :last-child,
+		body .sectionContent .fr-view ol :last-child {
+			margin-bottom: 10px !important;
+		}
+
+		body .sectionContent div.formatted ul :last-child li,
+		body .sectionContent div.formatted ol :last-child li {
+			margin-top: 5px !important;
+			margin-bottom: 5px !important;
+			line-height: 1.1 !important;
+		}
+
+		body .sectionContent div.formatted dl {
+			padding: 0 !important;
+		}
+
+		body .sectionContent div.formatted dl dt {
+			font-size: 14px;
+			font-weight: bold;
+			font-style: italic;
+			padding: 0;
+			margin: 15px 0 5px;
+		}
+
+		body .sectionContent div.formatted dl dt:first-child {
+			padding: 0;
+		}
+
+		body .sectionContent div.formatted dl dt> :first-child {
+			margin-top: 0;
+		}
+
+		body .sectionContent div.formatted dl dt> :last-child {
+			margin-bottom: 0;
+		}
+
+		body .sectionContent div.formatted dl dd {
+			margin: 0 0 15px;
+			padding: 0 15px;
+		}
+
+		body .sectionContent div.formatted dl dd> :first-child {
+			margin-top: 0;
+		}
+
+		body .sectionContent div.formatted dl dd> :last-child {
+			margin-bottom: 0;
+		}
+
+		body .sectionContent div.formatted blockquote,
+		body .sectionContent .redactor-editor blockquote,
+		body .sectionContent .fr-view blockquote {
+			border-left: 4px solid #DDD;
+			padding: 5px 10px !important;
+			color: #777;
+		}
+
+		body .sectionContent div.formatted blockquote p,
+		body .sectionContent .redactor-editor blockquote p,
+		body .sectionContent .fr-view blockquote p {
+			font-size: 14px !important;
+			color: #777;
+		}
+
+		body .sectionContent div.formatted blockquote> :first-child,
+		body .sectionContent .redactor-editor blockquote> :first-child,
+		body .sectionContent .fr-view blockquote> :first-child {
+			margin-top: 0;
+		}
+
+		body .sectionContent div.formatted blockquote> :last-child,
+		body .sectionContent .redactor-editor blockquote> :last-child,
+		body .sectionContent .fr-view blockquote> :last-child {
+			margin-bottom: 0;
+		}
+
+		body .sectionContent div.formatted table,
+		body .sectionContent div.formatted .fr-view table {
+			padding: 0;
+			word-break: normal;
+		}
+
+		body .sectionContent div.formatted table tr,
+		body .sectionContent div.formatted .fr-view table tr {
+			border-top: 1px solid #CCC;
+			background-color: white;
+			margin: 0;
+			padding: 0;
+		}
+
+		body .sectionContent div.formatted table tr:nth-child(2n),
+		body .sectionContent div.formatted .fr-view table tr:nth-child(2n) {
+			background-color: #f8f8f8;
+		}
+
+		body .sectionContent div.formatted table tr th,
+		body .sectionContent div.formatted .fr-view table tr th {
+			font-weight: bold;
+			border: 1px solid #CCC;
+			text-align: left;
+			margin: 0;
+			padding: 6px 13px;
+		}
+
+		body .sectionContent div.formatted table tr td,
+		body .sectionContent div.formatted .fr-view table tr td {
+			border: 1px solid #CCC;
+			text-align: left;
+			margin: 0;
+			padding: 6px 13px;
+		}
+
+		body .sectionContent div.formatted table tr th :first-child,
+		body .sectionContent div.formatted table tr td :first-child,
+		body .sectionContent div.formatted .fr-view table tr td :first-child {
+			margin-top: 0;
+		}
+
+		body .sectionContent div.formatted table tr th :last-child,
+		body .sectionContent div.formatted table tr td :last-child,
+		body .sectionContent div.formatted .fr-view table tr td :last-child {
+			margin-bottom: 0;
+		}
+
+		body .sectionContent div.formatted p img,
+		body .sectionContent div.formatted div img {
+			max-width: 100%;
+		}
+
+		body .sectionContent div.t_ContentContainer div.formatted img {
+			max-width: 100%;
+			width: auto;
+			height: auto;
+		}
+
+		body .sectionContent div.formatted span.frame {
+			display: block;
+			overflow: hidden;
+		}
+
+		body .sectionContent div.formatted span.frame>span {
+			border: 1px solid #DDD;
+			display: block;
+			float: left;
+			overflow: hidden;
+			margin: 13px 0 0;
+			padding: 7px;
+			width: auto;
+		}
+
+		body .sectionContent div.formatted span.frame span img {
+			display: block;
+			float: left;
+		}
+
+		body .sectionContent div.formatted span.frame span span {
+			clear: both;
+			color: #333;
+			display: block;
+			padding: 5px 0 0;
+		}
+
+		body .sectionContent div.formatted span.align-center {
+			display: block;
+			overflow: hidden;
+			clear: both;
+		}
+
+		body .sectionContent div.formatted span.align-center>span {
+			display: block;
+			overflow: hidden;
+			margin: 13px auto 0;
+			text-align: center;
+		}
+
+		body .sectionContent div.formatted span.align-center span img {
+			margin: 0 auto;
+			text-align: center;
+		}
+
+		body .sectionContent div.formatted span.align-right {
+			display: block;
+			overflow: hidden;
+			clear: both;
+		}
+
+		body .sectionContent div.formatted span.align-right>span {
+			display: block;
+			overflow: hidden;
+			margin: 13px 0 0;
+			text-align: right;
+		}
+
+		body .sectionContent div.formatted span.align-right span img {
+			margin: 0;
+			text-align: right;
+		}
+
+		body .sectionContent div.formatted span.float-left {
+			display: block;
+			margin-right: 13px;
+			overflow: hidden;
+			float: left;
+		}
+
+		span.float-left span {
+			margin: 13px 0 0;
+		}
+
+		body .sectionContent div.formatted span.float-right {
+			display: block;
+			margin-left: 13px;
+			overflow: hidden;
+			float: right;
+		}
+
+		body .sectionContent div.formatted span.float-right>span {
+			display: block;
+			overflow: hidden;
+			margin: 13px auto 0;
+			text-align: right;
+		}
+
+		body .sectionContent div.formatted code,
+		body .sectionContent div.formatted tt,
+		body .sectionContent div.redactor-editor pre,
+		body .sectionContent .fr-view pre {
+			margin: 0 2px;
+			padding: 0 5px;
+			white-space: pre-wrap;
+			border: 1px solid #eaeaea;
+			background-color: #f8f8f8;
+			border-radius: 3px;
+		}
+
+		body .sectionContent div.formatted pre code,
+		body .sectionContent div.formatted .fr-view pre code {
+			margin: 0;
+			padding: 0;
+			white-space: pre-wrap;
+			border: none;
+			background: transparent;
+		}
+
+		body .sectionContent div.formatted pre,
+		body .sectionContent div.formatted .fr-view pre {
+			background-color: #f8f8f8;
+			border: 1px solid #CCC;
+			font-size: 13px;
+			line-height: 19px;
+			overflow: auto;
+			padding: 6px 10px;
+			border-radius: 3px;
+			white-space: pre-wrap;
+		}
+
+		body .sectionContent div.formatted .highlight pre {
+			background-color: #f8f8f8;
+			border: 1px solid #CCC;
+			font-size: 13px;
+			line-height: 19px;
+			overflow: auto;
+			padding: 6px 10px;
+			border-radius: 3px;
+		}
+
+		body .sectionContent div.redactor-editor code,
+		body .sectionContent div.fr-view code {
+			border: 1px solid #eaeaea !important;
+			background-color: #f8f8f8 !important;
+			border-radius: 3px !important;
+		}
+
+		body .sectionContent div.formatted pre code,
+		body .sectionContent div.formatted pre tt {
+			background-color: transparent;
+			border: none;
+		}
+
+		nobr {
+			white-space: normal !important;
+		}
+
+		body .sectionContent div.formatted table.borderless,
+		body .sectionContent div.formatted table.borderless td,
+		body .sectionContent div.formatted table.borderless th {
+			border: none !important;
+			padding: 0px !important;
+			margin: 0px !important;
+			background-color: transparent !important;
+		}
+
+		/* Diff Classes */
+		span.diff-html-changed {
+			font-family: "Andale Mono" monospace;
+			font-size: 80%;
+		}
+
+		span.diff-html-removed {
+			font-size: 100%;
+			text-decoration: line-through;
+			color: #999;
+		}
+
+		span.diff-html-added {
+			font-size: 100%;
+			background-color: #ccffcc;
+			/* light green */
+		}
+
+		span.diff-html-added img {
+			border: 10px solid #ccffcc;
+		}
+
+		*[dir="rtl"] {
+			direction: rtl !important;
+			unicode-bidi: embed !important;
+			text-align: right !important;
+		}
+
+		.atwho-inserted {
+			display: inline-block;
+			border: 1px solid #DBDBDB;
+			background-color: #E1E1E1;
+			color: #444;
+			border-radius: 5px;
+			font-size: 12px;
+			padding: 1px 2px;
+		}
+	</style>
+</head>
+
+<body>
+	<p>Generated for Prasathbabu Chandrasekaran at 6:59PM 02/02/2026</p>
+
+
+	<h2>[35941334] WTLC iOS V1.0.0 B3 - ISSUES</h2>
+
+
+
+
+	<h3>Details</h3>
+	<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+		<tr>
+			<td class="item">Status</td>
+			<td>Task is active</td>
+		</tr>
+
+		<tr>
+			<td class="item">Start date</td>
+			<td>
+
+				Not specified
+
+			</td>
+		</tr>
+		<tr>
+			<td class="item">Due date</td>
+			<td>
+
+				Not specified
+
+			</td>
+		</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<tr>
+			<td class="item">Estimated time</td>
+			<td>Not specified</td>
+		</tr>
+
+
+		<tr>
+			<td class="item">Privacy</td>
+			<td>Task is not private</td>
+		</tr>
+		<tr>
+			<td class="item">Progress</td>
+			<td>0%</td>
+		</tr>
+		<tr>
+			<td class="item">Assigned to</td>
+			<td>Prasathbabu C.</td>
+		</tr>
+		<tr>
+			<td class="item">Assigned by</td>
+			<td>RamKumar M</td>
+		</tr>
+
+		<tr>
+			<td class="item">Date assigned</td>
+			<td>02/02/2026 11:13AM</td>
+		</tr>
+
+		<tr>
+			<td class="item">Task list</td>
+			<td>Patron App</td>
+		</tr>
+		<tr>
+			<td class="item">Project</td>
+			<td>WTLC</td>
+		</tr>
+		<tr>
+			<td class="item">Company</td>
+			<td>REDEEMX PTY LTD</td>
+		</tr>
+
+		<tr>
+			<td class="item">Last modified</td>
+			<td>02/02/2026 5:57PM</td>
+		</tr>
+
+
+	</table>
+
+
+
+
+
+
+
+	<div id="activity">
+
+
 
 		<div class="projectActivity">
-		<table class="overview" cellpadding="0" cellspacing="0" width=100%>
-		
+			<table class="overview" cellpadding="0" cellspacing="0" width=100%>
 
-			
 
-			
-			
-				
-					
-						
-					
-				
-			
-			
 
-			
-			
-			
 
-			
-				
-			
 
-			
-				
-			
 
-			<tr class=" task">
 
-			<td style="background-color:#f6f6f6" class="date admt" title="02 Feb" width=100>
 
-				
-					
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr class=" task">
+
+					<td style="background-color:#f6f6f6" class="date admt" title="02 Feb" width=100>
+
+
+
 						<span style="background-color:#EFBD4C;padding:2px;border-radius:3px;color:#fff;">Today</span>
-					
-				
 
-			</td>
 
-			<td class="action" style="text-align:left">
-				
-						
-								
 
-								
-								
-								
+					</td>
 
-								Created and assigned at 11:13AM by RamKumar M. to Prasathbabu C.
-							
-					
-			</td>
+					<td class="action" style="text-align:left">
 
-			<td class="item" style="text-align:right">
 
-			
-				<span style="font-size:11px;font-weight:normal;">Patron App</span>
-			
 
-			</td>
 
-			<td width=16 ></td>
-			</tr>
-		
-		</table>
+
+
+
+
+						Created and assigned at 11:13AM by RamKumar M. to Prasathbabu C.
+
+
+					</td>
+
+					<td class="item" style="text-align:right">
+
+
+						<span style="font-size:11px;font-weight:normal;">Patron App</span>
+
+
+					</td>
+
+					<td width=16></td>
+				</tr>
+
+			</table>
 		</div>
 
-		
-				
-			</div>
-		
-
-				
-
-				
-
-				
-					
-
-	
-
-	
-
-	
-
-	
-
-	
-
-	
-					
-						
-		<h3>Sub Tasks</h3>
-		
-			<ul>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928411] In &quot;Home -&gt; MY REWARDS&quot; title displayed in FULL CAPS, but in Mockup design &quot;My Rewards&quot; text display in Initial Caps format</h2>
-					
-						<p><p>Steps:</p>
-<p>» Non Register</p>
-<p>» In Home page, it display &quot;MY REWARDS&quot; title with &quot;REGISTER HERE&quot; button.</p>
-<p>» But the MY REWARDS text displayed in FULL CAPS formatting. But in Mockup it display as &quot;My Rewards&quot; as Initial Caps. Need to fix <strong>(ISSUE)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1bzpI6Aisp74E3BO1LRCOOqTG4zGlxvJZ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1bzpI6Aisp74E3BO1LRCOOqTG4zGlxvJZ/view?usp=drive_link</a></p>
-<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 3:53PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928539] In &quot;More-&gt;Functions-&gt;WEDDINGS&quot; - A HTML page displayed but text &quot;WEDDING&quot; &amp; Top Header blue banner touches the text</h2>
-					
-						<p><p>Steps:</p>
-<p>» Click &quot;More→Functions&quot;, it display List view items with Title &quot;Functions&quot;</p>
-<p>» The List view item Rectangular bar not as per WHATS ON list view rectangular bars. <strong>(ISSUE-1)</strong></p>
-<p>» Click &quot;WEDDINGS&quot; item, it display HTML page with Close and Sharelink icons.</p>
-<p>» But the text &quot;WEDDING&quot; touches top header bar <strong>(ISSUE-2)</strong></p>
-<p><strong>Refer below screenshots:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1j6AIvHRm4MBkbiDqLd_P8SkmgQiFKbpu/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1j6AIvHRm4MBkbiDqLd_P8SkmgQiFKbpu/view?usp=drive_link</a></p>
-<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 5:15PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928548] Without Internet - If pull to refresh then it display &quot;Error message&quot; box title with &quot;wtlc&quot; instead of &quot;West Tamwork Leagues Club&quot;</h2>
-					
-						<p><p>Steps:</p>
-<p>» Stay in What’s On page</p>
-<p>» Turn OFF internet, Pull to refresh the page, it display a message box</p>
-<p><strong>Title: wtlc</strong></p>
-<p>Message: Network/Communication Failure. Check for Wifi Connections or Cellular-Data Availability.&quot;</p>
-<p>» The title of the error message box should be same in all places. EXPECTED: &quot;West Tamworth Leagues Club&quot; <strong>(ISSUE)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/17soRsRc5vLhjVarywNktl2ygu7G5IHvx/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/17soRsRc5vLhjVarywNktl2ygu7G5IHvx/view?usp=drive_link</a></p>
-<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 5:33PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933334] In Home page - Giftshop widget display CUTTED Preview image inside square box &amp; If click PAY button in GIFTSHOP comp nothing happens</h2>
-					
-						<p><p>Steps:</p>
-<p>» Click &quot;More→Giftshop&quot;, it display &quot;RX UMBERLLA&quot; giftshop item with preview image</p>
-<p>» In Home page, it display under &quot;GIFTSHOP&quot; widget within SQUARE shaped box.</p>
-<p>» In Home Giftshop widget, that preview image looks CUTTED <strong>(ISSUE-1)</strong></p>
-<p>» If open the GIFTSHOP item, it display &quot;Click here to Pay&quot; button, Click this button nothing happens. Expected: Should redirect to Member Registration page. <strong>(ISSUE-2)</strong></p>
-<p><strong>Note:</strong></p>
-<p>No PMGWID command call triggers when click &quot;Pay button&quot;</p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1dNJF2wVH6dSxWAvHG1D8EWrHLO-4ZvUx/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1dNJF2wVH6dSxWAvHG1D8EWrHLO-4ZvUx/view?usp=drive_link</a> (ISSUE-1)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1GL9asEElSYwsOG7s2gvGQz2AcIR9XMwr/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1GL9asEElSYwsOG7s2gvGQz2AcIR9XMwr/view?usp=drive_link</a> (ISSUE-2)</p>
-<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B0.2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 9:59AM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933683] If Play a Game in PLAY TO WIN - After play the Pick A Box game, the Game Reward popup not displayed &amp; Game UI also not disappear.</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» During 160 Command call, A Online Attendance GAME popup displayed.</p>
-<p>» Not play the game, Click Close icon - Now game stay in HOME page &quot;Play to Win&quot; widget.</p>
-<p>» Now click &quot;Pick A Box&quot; Game, it open the GAME UI</p>
-<p>» Choose a box and then the GAME Success or Failure popup not displayed for Long time. <strong>(ISSUE)</strong></p>
-<p>202 RXWEB command Call: <strong>97790</strong></p>
-<p>502 PMGWID COMMAND CALL: <strong>97791 to 97812 (502 call continuously received)</strong></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1fO6iPYVmRDS-nQW6088ghWyOR7fbE9OA/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1fO6iPYVmRDS-nQW6088ghWyOR7fbE9OA/view?usp=drive_link</a></p>
-<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 3:31PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933676] Claim Success popup &amp; Perform Action popup - Not as per Mockup design - Button Background color also in BLACK instead of BLUE</h2>
-					
-						<p><p><strong>ISSUE-1</strong></p>
-<p>» Register as Member</p>
-<p>» Claim a What’s On comp - It display &quot;Claim Success popup&quot; with Close button. This popup design not as per Mockup &amp; &quot;Go to My Reward&quot; buttona and Close icon also not as per mockup. <strong>(ISSUE)</strong></p>
-<p><br />
-Refer below screenshot:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1EPzxtwF-9Mb7ukWAZ8kcuQiJ_Jwapggx/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1EPzxtwF-9Mb7ukWAZ8kcuQiJ_Jwapggx/view?usp=drive_link</a> (Claim Success popup-1)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link</a> (Claim Success popup-2)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1qB01dGYlGzU7qwKADUXvwWkVHrbUQgdG/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1qB01dGYlGzU7qwKADUXvwWkVHrbUQgdG/view?usp=drive_link</a> (Mockup)</p>
-<p><strong>ISSUE-2</strong></p>
-<p>» After Claim the Rewards, click My Rewards page &amp; Click &quot;Claimed Rewards&quot;</p>
-<p>» It display a Perform action Popup, this popup display with TICKETS count &amp; Close button at right corner touches the TITLE text. The close button also not as per mockup. <strong>(ISSUE-2)</strong></p>
-<p><strong>Refer below attachment:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link</a> (Claimed eticket reward Popup)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1bLmJcflI5-bUGNzjIDwcWVnIfVafaKc5/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1bLmJcflI5-bUGNzjIDwcWVnIfVafaKc5/view?usp=drive_link</a> (Mockup)</p>
-<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 3:19PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933705] In Profile page, click &quot;Edit Profile Details&quot; buttons - Edit Profile page BLUE COLOR HEADER BAR missing &amp; Mobile No field Keypad not contains DONE button.</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» Click PROFILE footer icon</p>
-<p>» Click button &quot;Edit Profile Details&quot;, then it display &quot;Edit Profile&quot; page.</p>
-<p>» The &quot;Edit Profile&quot; title and Back button not contains &quot;BLUE COLORED BAR&quot; <strong>(ISSUE-1)</strong></p>
-<p>» If click &quot;Mobile Number&quot; field it display a KEYPAD of Number. After enter Mobile number unable to go to &quot;UPDATE&quot; button. Need to insert &quot;DONE&quot; button in KEYPAD for Numbers. <strong>(ISSUE-2)</strong></p>
-<p>» The Label text for &quot;Member ID, Valid Till, Email <em>, Mobile Number</em> *&quot; are not match as per Mockup. Size was too small. <strong>(ISSUE-3)</strong></p>
-<p><strong>Refer below screenshot &amp; Video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1NJUnR15ccpeqmRkjrxxKFD76EjxMHz-z/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1NJUnR15ccpeqmRkjrxxKFD76EjxMHz-z/view?usp=drive_link</a><br />
-<a rel="nofollow" href="https://drive.google.com/file/d/1-1gGfrWfRJCYp0QMwvUGdiCRO9Wxi8I0/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1-1gGfrWfRJCYp0QMwvUGdiCRO9Wxi8I0/view?usp=drive_link</a><br />
-<a rel="nofollow" href="https://drive.google.com/file/d/1iSye5WZgyeCsx1kjrR3b06OWmUugzoCG/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1iSye5WZgyeCsx1kjrR3b06OWmUugzoCG/view?usp=drive_link</a> (MOCKUP)</p>
-<p><strong>ALREADY REPORTED IN iOS &quot;V1.0.0 B2&quot;</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 4:03PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35934182] If turn OFF &quot;RXPatronProfileLock&quot; DAF - Then in Profile page, Log Out button not disappear</h2>
-					
-						<p><p>Steps:</p>
-<p>» Turn OFF DAF &quot;RXPatronProfileLock&quot;</p>
-<p>» In Patron app, PROFILE page it display &quot;Logout&quot; button. Expected: It should disappear <strong>(ISSUE)</strong></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 6:03PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >Repeated Issue</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928545] In Favourites selection page, it display Default logo instead of respective ICON images</h2>
-					
-						<p><p>Refer below screenshot:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1C-KBBT_hnCSzqC3Od44sWFayOz1QNLFC/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1C-KBBT_hnCSzqC3Od44sWFayOz1QNLFC/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Rajiv Kumar J.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 5:25PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933722] Feedback Page - Font not as per &quot;NunitoSans&quot;</h2>
-					
-						<p><p>Steps:</p>
-<p>» In &quot;More→Feedback&quot;, it display Feedback page with Font looks different. It not match as per APP FONT: NunitoSans <strong>(ISSUE)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1nZmNy2qJHQ-d_tWAEoXzRBGLwiURwDUZ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1nZmNy2qJHQ-d_tWAEoXzRBGLwiURwDUZ/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Rajiv Kumar J.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 4:41PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35934225] If click &quot;Add to Apple Wallet&quot; button - It display App Logo image as &quot;BLURRY&quot;</h2>
-					
-						<p><p>Refer below screenshot:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1SZFr-zBotUvK57w4Zr2eUwzZdKsj4l0R/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1SZFr-zBotUvK57w4Zr2eUwzZdKsj4l0R/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Rajiv Kumar J.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 6:17PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928586] Terms &amp; Conditions page for Member &amp; Guest - Not as per App theme color &amp; Heading bar also not readable.</h2>
-					
-						<p><p>» Non Register</p>
-<p>» In Member Registration page &amp; GUEST registration page, click &quot;Term &amp; Conditions&quot; link, it display a Popup</p>
-<p>» Terms &amp; Conditions popup title &amp; Bacground not as per app theme color. Text Font for T$C page not as per app FONT. <strong>(ISSUE)</strong></p>
-<p>Refer below Terms &amp; Conditions screenshot:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/14KUUbFOxspn1gj-OqLxPLz7D2BigAsD0/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/14KUUbFOxspn1gj-OqLxPLz7D2BigAsD0/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Rajiv Kumar J.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 5:58PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933445] Install the app &amp; Open - During Learning pages, click &quot;Try as Guest&quot; button - Then it landed in HOME page only instead of GUEST registration page</h2>
-					
-						<p><p>Steps:</p>
-<p>» Install the Test flight file</p>
-<p>» Open the app</p>
-<p>» It display Splash screen &amp; Learning pages</p>
-<p>» Now click &quot;Try as Guest&quot; it display Home page with &quot;Allow Notification Permission&quot; popup. Click &quot;Allow&quot; button</p>
-<p>» It landed in App HOME page only, Not redirect to Guest Registration page. <strong>(ISSUE)</strong></p>
-<p><strong>While click &quot;Try as Guest&quot; button PMGWID for 803 display 2 times&quot;:</strong></p>
-<p><strong>803 PMGWID’s: 96230 &amp; 96231</strong></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1IH1Np3gcnx7uXkpUhzCJfI6DqxrdBGy5/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1IH1Np3gcnx7uXkpUhzCJfI6DqxrdBGy5/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 11:54AM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933781] Send PUSH msg via WEB - In Patron app, Click Ok it redirect PURL link, then click BACK it display message box without disappear &amp; Click Cancel button in Push message, then message box not close.</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» Stay in MORE menu page.</p>
-<p>» Sent a PUSH notification message via RXWEB as below:</p>
-<p>Test Member: 32177<br />
-<br />
-Message title: RX - Thursday Raffle<br />
-Message content: Hop into the Golfy for our Thursday Raffle: Easter Edition! $2000 in prizes every week from Thursday March 12th to 26th! Lucky winners can get their hands on.<br />
-PURL link:<br />
-What's On comp:<br />
-Comp Name: RX Test comp with eTickets<br />
-Comp ID: 30</p>
-<p>» In Patron app, once push message received as a Message box with &quot;Ok&quot; &amp; &quot;Cancel&quot; button.</p>
-<p>» Click &quot;Ok&quot; button, then it redirect to PURL comp Html page. &amp; Again Click &quot;Close icon&quot; in HTML page, it redirect to More menu &amp; Display &quot;Message box with OK and Cancel button&quot;. Expected: Should disappear the message box. <strong>(ISSUE-1)</strong></p>
-<p><strong>»</strong> If click &quot;Cancel&quot; in Push message box, Then nothing happens. Message box also not disappear <strong>(ISSUE-2)</strong></p>
-<p><strong>»</strong> If put the app Background &amp; Come back the app at Forground, then only Message box disappear</p>
-<p>» If click &quot;Home→Bell icon&quot; button (or) My Profile→Notifications&quot; button, it display &quot;No notifications&quot; message only. Expected: Received PUSH message should display in List view item <strong>(ISSUE-3)</strong></p>
-<p>» After Kill and open the app, it display &quot;Notification&quot; page with received PUSH message. If open the Push message it display title &quot;Rx - Thursday Raffle&quot; with &quot;VIEW MORE&quot; button. The inside text displayed in WHITE colored text wrongly. <strong>(ISSUE-4)</strong></p>
-<p>Refer below video recording:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1FbsCOfYmE9OYfKPCQr1e4-mA-vLeIUmJ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1FbsCOfYmE9OYfKPCQr1e4-mA-vLeIUmJ/view?usp=drive_link</a><br />
-<a rel="nofollow" href="https://drive.google.com/file/d/1YXb59M1HynyA8obnAah3JVMeZekBBC8C/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1YXb59M1HynyA8obnAah3JVMeZekBBC8C/view?usp=drive_link</a> (ISSUE-4)</p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 5:02PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933328] If add a What's On promotion comp with Horizontal Banner image - In Home page, That image display with CUTTED image</h2>
-					
-						<p><p>Steps:</p>
-<p>» Via RXWEB portal, create a WHAT’S ON comp with Home banner image.</p>
-<p><strong>Comp Name: RX Test comp with eTickets</strong></p>
-<p><strong>Comp ID: 30</strong></p>
-<p>» In Patron app, What’s On page created comp displayed.</p>
-<p>» In Home page - Horizontal Banner image displayed with title &quot;RX Test comp with eTickets&quot;. Here Banner image FOUR sided was CUTTED. <strong>(ISSUE)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/13q8SmSaJOFi2nuRW-YsSgC5WctsZHuCY/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/13q8SmSaJOFi2nuRW-YsSgC5WctsZHuCY/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 9:41AM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928549] In Member Registration page - If click &quot;REGISTER&quot; button without type any data, it display mesage box with OK button, again type &amp; click &quot;Register&quot; button, nothing happens.</h2>
-					
-						<p><p>Steps:</p>
-<p>» Non Register</p>
-<p>» Stay in Member Registration page</p>
-<p>» Now without give any data, click &quot;Register&quot; button - It display a message box &quot;Member number required to complete your registration ...&quot;</p>
-<p>» Click &quot;Ok&quot; button in message box.</p>
-<p>» Redirect to Registration page. Now give all data click &quot;Register&quot; button, nothing happens <strong>(ISSUE)</strong></p>
-<p>Note:</p>
-<p>If go back to any other pages &amp; Come to &quot;Register&quot; page, it works. Issue occurs in GUEST registration page also.</p>
-<p>Refer below video recording:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1wh_oUacnCCs_KD7bE-TVgXqSz86qH4qM/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1wh_oUacnCCs_KD7bE-TVgXqSz86qH4qM/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 5:34PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933717] Profile-&gt;Points Transfer button, it display a GSL Popup without HEADING BAR &amp; Defaul app logo looks cutted &amp; Need validation in GSL popup</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» Go to MY PROFILE page</p>
-<p>» Click &quot;Points Transfer&quot; button, it display a Popup</p>
-<p>» In Points Transfer popup, there is no TITLE BAR displayed. <strong>(ISSUE-1)</strong></p>
-<p>» The default app LOGO image also cutted.</p>
-<p>» Member has &quot;Points Balance: $0&quot;, then here it should display &quot;Error instruction message&quot; in RED color font. <strong>(ISSUE-2)</strong></p>
-<p>» In &quot;Enter Transfer Amount&quot; input field, can able to type any amount (For Ex: &quot;$10&quot;) <strong>(ISSUE-3)</strong></p>
-<p><strong>»</strong> If click &quot;OK&quot; button, then SUCCESS popup displayed. This success popup not match with APP theme color. <strong>(ISSUE-4)</strong></p>
-<p>Refer below screenshot:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1eTJX7iBdB7qBNRTLUEgIdUQI6y5eiNSO/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1eTJX7iBdB7qBNRTLUEgIdUQI6y5eiNSO/view?usp=drive_link</a><br />
-<a rel="nofollow" href="https://drive.google.com/file/d/1DHrVEdJKG6hBcYfxI5pJ--6dHUUKYILn/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1DHrVEdJKG6hBcYfxI5pJ--6dHUUKYILn/view?usp=drive_link</a> (GSL SUCCESS)</p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 4:31PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933713] Profile page - In &quot;Communication Preferences&quot; widget not as per mockup design - In Profile page, icon images for all the widget not match with Mockup</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as member</p>
-<p>» Stay in MY PROFILE page</p>
-<p>» In &quot;Communication Preferences&quot; widget, the icon image not as per mockup. (ISSUE-1)</p>
-<p>» The text &quot;Opt for Marketing&quot; label not display in MOCKUP <strong>(ISSUE-2)</strong></p>
-<p>» Below &quot;Communication Preferences&quot; text &quot;DOTTED LINE&quot; was not displayed <strong>(ISSUE-3)</strong></p>
-<p>» Promotional &amp; Gaming optin status for &quot;ON&quot; not display in GREEN color <strong>(ISSUE-4)</strong></p>
-<p>» In Logo images for &quot;FAQs&quot;, &quot;Points Transfer&quot;, &quot;Notifications&quot; was not match as per mockup <strong>(ISSUE-5)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1UEnjqWpUR4wPB6lqLqS9ie_i5OQ3cRzg/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1UEnjqWpUR4wPB6lqLqS9ie_i5OQ3cRzg/view?usp=drive_link</a></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1MOCzl_UX8eI6VUG7jTzXGQN2iHyY7Y9P/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1MOCzl_UX8eI6VUG7jTzXGQN2iHyY7Y9P/view?usp=drive_link</a> (Mockup)</p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 4:23PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933481] All the List view pages (Like What's On, Giftshop, About Us...) If a content not having Preview image, then the Rectangular border outline not filled properly.</h2>
-					
-						<p><p>Steps:</p>
-<p>» Stay in What’s On page, It display 3 List item contents.</p>
-<p>» Some List item content not having Preview images, so &quot;Default App image&quot; displayed in rectangular area.</p>
-<p>» The &quot;Top Left corner&quot; &amp; &quot;Top Right Corners&quot; of the rectangular border lines are not filled properly. <strong>(ISSUE)</strong></p>
-<p>Note:</p>
-<p>This issue occurs in all the List view pages &amp; Content pages.</p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/19Bh4zK-E1fMjcIyv6TyYUlLXLLevdaWj/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/19Bh4zK-E1fMjcIyv6TyYUlLXLLevdaWj/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 12:08PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933596] Member - Home page widget for MY REWARDS, PLAY TO WIN, GIFTSHOP - Square box border lines not filled properly</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» Stay in HOME page</p>
-<p>» The &quot;MY REWARDS&quot;, &quot;PLAY TO WIN&quot;, &quot;GIFTSHOP&quot; widget &quot;TILE VIEW&quot; inside SQUARE BOX.</p>
-<p>» The SQUARE BOX outline border not filled properly <strong>(ISSUE)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1p7Ty4h-Y_7tBgth8gyD-JY4AsR3cw4Vl/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1p7Ty4h-Y_7tBgth8gyD-JY4AsR3cw4Vl/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 1:26PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933448] App in Background - If click &quot;What's On&quot; List view page deeplink - It display the app &amp; show the Footer selection as MY REWARDS with Blue empty screen</h2>
-					
-						<p><p>Steps:</p>
-<p>» In all cases, if click &quot;What’s On&quot; List view deeplink, it display &quot;My Rewards&quot; page with Empty BLUE screen. <strong>(ISSUE)</strong></p>
-<p><strong>Deeplink:</strong></p>
-<p>Content - What's on - <a rel="nofollow" href="https://cua.rxcx.au/QYaN" target="_blank">https://cua.rxcx.au/QYaN</a></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1s2Iwli8MfsQ_LgIZnjxMrqxhKIqYgHYu/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1s2Iwli8MfsQ_LgIZnjxMrqxhKIqYgHYu/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 12:00PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35928398] In Home page the Topmost BLUE colored Banner, The vertical space between &quot;Default Logo&quot; &amp; &quot;More icon, Map icon, Bell icon&quot; was too large</h2>
-					
-						<p><p>Steps:</p>
-<p>» Install &amp; Open the app (Non Register)</p>
-<p>» In Home page, top BLUE rectangulare area with &quot;Default Logo icon&quot; at center displayed</p>
-<p>» But the &quot;More icon, Bell icon, Map icon&quot; bar was display below the Default Logo icon image, Need to reduce the top space for this bar. Refer Mockup <strong>(ISSUE)</strong></p>
-<p><strong>Refer below screenshot:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1KwtU-Abck3zKAspjZa3Y1Q8js6uI0_ik/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1KwtU-Abck3zKAspjZa3Y1Q8js6uI0_ik/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>29/01/2026 3:46PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35933694] Sharelink popup - Not match as per Mockup design &amp; In Mobile number input field able to place cursor before &quot;04&quot;</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» Click the What’s On footer menu</p>
-<p>» Click any one Promotion HTML page, click Sharelink icon</p>
-<p>» It display a popup with Heading of What’s On content.</p>
-<p>» The field and it’s Label text was not as per Mockup design sharelink. <strong>(ISSUE-1)</strong></p>
-<p>» In Mobile Number field with 04 by default, can able to place cursor before 04 number. <strong>(ISSUE-2)</strong></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1L-XEOzWwAzUrxXPBQoNPBlAJhEF7ITTh/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1L-XEOzWwAzUrxXPBQoNPBlAJhEF7ITTh/view?usp=drive_link</a> (ISSUE)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1xtAXWXgQwDy8A5fZg67AdFwH0_JT3sNr/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1xtAXWXgQwDy8A5fZg67AdFwH0_JT3sNr/view?usp=drive_link</a> (MOCKUP)</p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C., Thirumalai S.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>30/01/2026 3:50PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35941373] Stay in More menu - If &quot;Pull to Refresh&quot; with Internet, it loaded and PMGWID display a 502 Command call. Turn OFF internet, Pull to refresh display LOADING only (No error message box display)</h2>
-					
-						<p><p>Steps:</p>
-<p>» Stay in MORE menu page.</p>
-<p>» With Internet, try &quot;Pull to Refresh&quot; - It display a Loading icon at center, then display the MORE MENU.</p>
-<p>» In RXWEB - PMGWID Command call triggers successfully - <strong>502 PMGWID: 105201</strong></p>
-<p>» Stay in More menu - Now TURN OFF internet</p>
-<p>» If try to &quot;Pull to Refresh&quot;, it display a Loading icon at center &amp; Display same More menu. Expected:- Should display &quot;Network/Communication Failure...&quot; error message box <strong>(ISSUE)</strong></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1IXzzCJrcdwJ6wSTe3byf_fcRG1QVFQk8/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1IXzzCJrcdwJ6wSTe3byf_fcRG1QVFQk8/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>02/02/2026 12:05PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35941380] Already visited &quot;Listview pages&quot; (Eg: Giftshop &amp; Dining) - Now Turn Off internet, click same List view pages, it display &quot;Shimmer Effort&quot; only</h2>
-					
-						<p><p>Steps:</p>
-<p>» Stay in Home page</p>
-<p>» Visit all the List view pages with Internet.</p>
-<p>» Now turn OFF the Internet</p>
-<p>» Click &quot;More→Giftshop&quot; &amp; &quot;More→Dining&quot; List view page - It display &quot;Shimmer Effort&quot; under respective TITLE’s. <strong>(ISSUE)</strong><br />
-<br />
-<strong>Expected</strong>: Without Internet - Already visited List view pages should display the Respective List view page with it’s content.<br />
-If Not visited Already, Without Internet, it should display &quot;Network/Communication failure...&quot; error message box.</p>
-<p>502 PMGWID Command Call: 105276 &amp; 105277</p>
-<p><strong>Note:</strong></p>
-<p>if not open Listview page with internet (Ex: About Us), now turn off and Open now, it display Shimmer effort only.</p>
-<p>Refer below video recording:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1G8X3EymWXHRKKYmxVBIoKlwK1QVHGvYR/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1G8X3EymWXHRKKYmxVBIoKlwK1QVHGvYR/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>02/02/2026 12:18PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35941442] Without Internet - If click a HTML page first time, it display &quot;Null&quot; text inside HTML page. Expected: Display a message box for &quot;Network error&quot;</h2>
-					
-						<p><p>Steps:</p>
-<p>» Install the app</p>
-<p>» With Internet visit &quot;What’s On&quot; list view page</p>
-<p>» Click a HTML promotion content &amp; Visit this HTML page.</p>
-<p>» Remaining 2 What’s On HTML pages not visited yet.</p>
-<p>» Now Turn OFF internet, Click not visited HTML promotion item, ti display HTML page with WHITE Blank screen &amp; Text &quot;null&quot; display in this page. <strong>(ISSUE)</strong></p>
-<p><strong>EXPECTED:</strong></p>
-<p><strong>WITHOUT INTERNET - Not visited HTML page should display &quot;Network/Communication Failure...&quot; error message box.</strong></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1H5ogSbNAvfE-kHEEYQTzq6krKT7WOXm6/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1H5ogSbNAvfE-kHEEYQTzq6krKT7WOXm6/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>02/02/2026 12:47PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35941517] App installed not Yet open &amp; App not installed cases - If click any Deeplinks it display HOME page only. Not redirect to respective pages.</h2>
-					
-						<p><p>Steps:</p>
-<p>» App not installed case &amp; App installed not yet open case</p>
-<p>» If click below deeplinks, then app display and HOME page only display. Deeplinks not redirect to respective pages.</p>
-<p><strong>Deeplinks:</strong></p>
-<p>Content - More - About Us (LISTVIEW)</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/TAlx" target="_blank">https://cua.rxcx.au/TAlx</a></p>
-<p>Content - More - Giftshop (LISTVIEW)</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/ciPr" target="_blank">https://cua.rxcx.au/ciPr</a></p>
-<p>Content - What's on (LISTVIEW)</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/QYaN" target="_blank">https://cua.rxcx.au/QYaN</a></p>
-<p>Content - Functions - WEDDINGS (HTML)</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/yX5b" target="_blank">https://cua.rxcx.au/yX5b</a></p>
-<p>What's On Comp HTML:</p>
-<p>Comp name : RX Test comp with eTickets</p>
-<p>Comp id : 30</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/Grz3" target="_blank">https://cua.rxcx.au/Grz3</a></p>
-<p>Giftshop HTML comp:</p>
-<p>Comp Name: RX Umberlla</p>
-<p>Comp id : 64</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/hMF9" target="_blank">https://cua.rxcx.au/hMF9</a></p>
-<p>Content - About us - Meet the Team (EXTERNAL URL)</p>
-<p><a rel="nofollow" href="https://cua.rxcx.au/vXMu" target="_blank">https://cua.rxcx.au/vXMu</a></p>
-<p>My Profile - <a rel="nofollow" href="https://cua.rxcx.au/pkEh" target="_blank">https://cua.rxcx.au/pkEh</a></p>
-<p>My Rewards - <a rel="nofollow" href="https://cua.rxcx.au/UHIz" target="_blank">https://cua.rxcx.au/UHIz</a></p>
-<p>PMGWID:</p>
-<p>802 PMGWID: <strong>105662</strong></p>
-<p><strong>502 PMGWID: 105663 to 105670</strong></p>
-<p><strong>803 PMGWID: 105671</strong></p>
-<p><strong>502 PMGWID: 105672</strong></p>
-<p><strong>Refer below video recording:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/11899hIY3nb_nL4Tzq9dKkjS1wYOWwt3z/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/11899hIY3nb_nL4Tzq9dKkjS1wYOWwt3z/view?usp=drive_link</a></p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>02/02/2026 2:02PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35941644] After 160 Command call - A Game popup displayed, but the TEXT &quot;You've Won&quot; &amp; &quot;Chance to Play&quot; looks in Grey color &amp; Font size also too small.</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» After 160 Command Call, A Online Attendance Game popup displayed.</p>
-<p>» But the Popup text was too small in size. Need to increase size. <strong>(ISSUE-1)</strong></p>
-<p>» In Text &quot;You’ve Won&quot; &amp; &quot;Chance to Play&quot; was in GREY text color. It should match as per mockup design. <strong>(ISSUE-2)</strong></p>
-<p>160 COMMAND CALL: 105966</p>
-<p>Refer below screenshot:</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1qZLafIca4hSOAKLYZrRSixZ5jaioUMsJ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1qZLafIca4hSOAKLYZrRSixZ5jaioUMsJ/view?usp=drive_link</a> (ISSUE)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1oVKLBg5koiuOyWJ7rYo5T_uz-bFZuBsQ/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1oVKLBg5koiuOyWJ7rYo5T_uz-bFZuBsQ/view?usp=drive_link</a> (Mockup)</p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>02/02/2026 4:00PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:57PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-			<ul>
-			
-				
-
-				<li>
-					<h2 style="font-size:14px;"> [35941657] In Home page, Play To Win title should be as Games as per mockup &amp; As per mockup design, Game name only displayed. But in app, it display Game Name &amp; Description text</h2>
-					
-						<p><p>Steps:</p>
-<p>» Register as Member</p>
-<p>» In Home page, a Game display under &quot;Play To Win&quot; title</p>
-<p>» The title for widget display as &quot;Play To Win&quot; - But in MOCKUP it display as &quot;Games&quot; <strong>(ISSUE-1)</strong></p>
-<p><strong>»</strong> In Square tile view for &quot;Pick A Box&quot; game it display with &quot;Description text&quot; as &quot;ATTENDANCEHTMLGAME&quot;. - But as per mockup, GAME name only displayed. <strong>(ISSUE-2)</strong></p>
-<p><strong>»</strong> In Play To Win widget, square outline borders not filled properly. <strong>(ISSUE-3)</strong></p>
-<p><strong>Refer below screenshots:</strong></p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1s14v9aqxOVq4x-99gkeDLA0F7zVEVD7j/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1s14v9aqxOVq4x-99gkeDLA0F7zVEVD7j/view?usp=drive_link</a> (ISSUE)</p>
-<p><a rel="nofollow" href="https://drive.google.com/file/d/1pihoiuUkUfoPpwSJzBNajlSC5FpKWJuS/view?usp=drive_link" target="_blank">https://drive.google.com/file/d/1pihoiuUkUfoPpwSJzBNajlSC5FpKWJuS/view?usp=drive_link</a> (MOCKUP)</p>
-</p>
-					
-					<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
-						<tr>
-							<td class="item">Status</td>
-							<td>Task is active</td>
-						</tr>
-						
-						<tr>
-							<td class="item">Start date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						<tr>
-							<td class="item">Due date</td>
-							<td>
-								
-									Not specified
-								
-							</td>
-						</tr>
-						
-
-		
-		
-
-		
-		
-
-		
-		
-		
-
-
-		
-		
-
-		
-		
-			
-				
-					
-					
-					
-				
-			
-		
-
-		
-		
-		
-
-		
-
-		
-		
-
-		
-		
-
-		
-		
-						<tr>
-							<td class="item">Estimated time</td>
-							<td>Not specified</td>
-						</tr>
-						
-						
-						<tr>
-							<td class="item">Privacy</td>
-							<td>Task is not private</td>
-						</tr>
-						<tr>
-							<td class="item">Progress</td>
-							<td>0%</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned to</td>
-							<td>Prasathbabu C.</td>
-						</tr>
-						<tr>
-							<td class="item">Assigned by</td>
-							<td>RamKumar M</td>
-						</tr>
-						
-							<tr>
-								<td class="item">Date assigned</td>
-								<td>02/02/2026 4:18PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Last modified</td>
-								<td>02/02/2026 5:56PM</td>
-							</tr>
-						
-						
-							<tr>
-								<td class="item">Tags</td>
-								<td>
-				<span class="tagHolder" >
-				
-					<span >ISSUE</span>
-				
-				</span>
-			</td>
-							</tr>
-						
-					</table>
-				</li>
-			
-			</ul>
-		
-	
-					
-				
-			
-		</body>
-		</html>
-	
+
+
+	</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<h3>Sub Tasks</h3>
+
+	<ul>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928411] In &quot;Home -&gt; MY REWARDS&quot; title displayed in FULL CAPS,
+				but in Mockup design &quot;My Rewards&quot; text display in Initial Caps format</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Non Register</p>
+			<p>» In Home page, it display &quot;MY REWARDS&quot; title with &quot;REGISTER HERE&quot; button.</p>
+			<p>» But the MY REWARDS text displayed in FULL CAPS formatting. But in Mockup it display as &quot;My
+				Rewards&quot; as Initial Caps. Need to fix <strong>(ISSUE)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1bzpI6Aisp74E3BO1LRCOOqTG4zGlxvJZ/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1bzpI6Aisp74E3BO1LRCOOqTG4zGlxvJZ/view?usp=drive_link</a>
+			</p>
+			<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 3:53PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928539] In &quot;More-&gt;Functions-&gt;WEDDINGS&quot; - A HTML page
+				displayed but text &quot;WEDDING&quot; &amp; Top Header blue banner touches the text</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Click &quot;More→Functions&quot;, it display List view items with Title &quot;Functions&quot;</p>
+			<p>» The List view item Rectangular bar not as per WHATS ON list view rectangular bars.
+				<strong>(ISSUE-1)</strong></p>
+			<p>» Click &quot;WEDDINGS&quot; item, it display HTML page with Close and Sharelink icons.</p>
+			<p>» But the text &quot;WEDDING&quot; touches top header bar <strong>(ISSUE-2)</strong></p>
+			<p><strong>Refer below screenshots:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1j6AIvHRm4MBkbiDqLd_P8SkmgQiFKbpu/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1j6AIvHRm4MBkbiDqLd_P8SkmgQiFKbpu/view?usp=drive_link</a>
+			</p>
+			<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 5:15PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928548] Without Internet - If pull to refresh then it display &quot;Error
+				message&quot; box title with &quot;wtlc&quot; instead of &quot;West Tamwork Leagues Club&quot;</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Stay in What’s On page</p>
+			<p>» Turn OFF internet, Pull to refresh the page, it display a message box</p>
+			<p><strong>Title: wtlc</strong></p>
+			<p>Message: Network/Communication Failure. Check for Wifi Connections or Cellular-Data Availability.&quot;
+			</p>
+			<p>» The title of the error message box should be same in all places. EXPECTED: &quot;West Tamworth Leagues
+				Club&quot; <strong>(ISSUE)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/17soRsRc5vLhjVarywNktl2ygu7G5IHvx/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/17soRsRc5vLhjVarywNktl2ygu7G5IHvx/view?usp=drive_link</a>
+			</p>
+			<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 5:33PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933334] In Home page - Giftshop widget display CUTTED Preview image inside
+				square box &amp; If click PAY button in GIFTSHOP comp nothing happens</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Click &quot;More→Giftshop&quot;, it display &quot;RX UMBERLLA&quot; giftshop item with preview image
+			</p>
+			<p>» In Home page, it display under &quot;GIFTSHOP&quot; widget within SQUARE shaped box.</p>
+			<p>» In Home Giftshop widget, that preview image looks CUTTED <strong>(ISSUE-1)</strong></p>
+			<p>» If open the GIFTSHOP item, it display &quot;Click here to Pay&quot; button, Click this button nothing
+				happens. Expected: Should redirect to Member Registration page. <strong>(ISSUE-2)</strong></p>
+			<p><strong>Note:</strong></p>
+			<p>No PMGWID command call triggers when click &quot;Pay button&quot;</p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1dNJF2wVH6dSxWAvHG1D8EWrHLO-4ZvUx/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1dNJF2wVH6dSxWAvHG1D8EWrHLO-4ZvUx/view?usp=drive_link</a>
+				(ISSUE-1)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1GL9asEElSYwsOG7s2gvGQz2AcIR9XMwr/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1GL9asEElSYwsOG7s2gvGQz2AcIR9XMwr/view?usp=drive_link</a>
+				(ISSUE-2)</p>
+			<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B0.2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 9:59AM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933683] If Play a Game in PLAY TO WIN - After play the Pick A Box game, the
+				Game Reward popup not displayed &amp; Game UI also not disappear.</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» During 160 Command call, A Online Attendance GAME popup displayed.</p>
+			<p>» Not play the game, Click Close icon - Now game stay in HOME page &quot;Play to Win&quot; widget.</p>
+			<p>» Now click &quot;Pick A Box&quot; Game, it open the GAME UI</p>
+			<p>» Choose a box and then the GAME Success or Failure popup not displayed for Long time.
+				<strong>(ISSUE)</strong></p>
+			<p>202 RXWEB command Call: <strong>97790</strong></p>
+			<p>502 PMGWID COMMAND CALL: <strong>97791 to 97812 (502 call continuously received)</strong></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1fO6iPYVmRDS-nQW6088ghWyOR7fbE9OA/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1fO6iPYVmRDS-nQW6088ghWyOR7fbE9OA/view?usp=drive_link</a>
+			</p>
+			<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 3:31PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933676] Claim Success popup &amp; Perform Action popup - Not as per Mockup
+				design - Button Background color also in BLACK instead of BLUE</h2>
+
+			<p>
+			<p><strong>ISSUE-1</strong></p>
+			<p>» Register as Member</p>
+			<p>» Claim a What’s On comp - It display &quot;Claim Success popup&quot; with Close button. This popup
+				design not as per Mockup &amp; &quot;Go to My Reward&quot; buttona and Close icon also not as per
+				mockup. <strong>(ISSUE)</strong></p>
+			<p><br />
+				Refer below screenshot:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1EPzxtwF-9Mb7ukWAZ8kcuQiJ_Jwapggx/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1EPzxtwF-9Mb7ukWAZ8kcuQiJ_Jwapggx/view?usp=drive_link</a>
+				(Claim Success popup-1)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link</a>
+				(Claim Success popup-2)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1qB01dGYlGzU7qwKADUXvwWkVHrbUQgdG/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1qB01dGYlGzU7qwKADUXvwWkVHrbUQgdG/view?usp=drive_link</a>
+				(Mockup)</p>
+			<p><strong>ISSUE-2</strong></p>
+			<p>» After Claim the Rewards, click My Rewards page &amp; Click &quot;Claimed Rewards&quot;</p>
+			<p>» It display a Perform action Popup, this popup display with TICKETS count &amp; Close button at right
+				corner touches the TITLE text. The close button also not as per mockup. <strong>(ISSUE-2)</strong></p>
+			<p><strong>Refer below attachment:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1nXwJlOGTQhb7HT5yG-ZiHHmz2U5G3Drg/view?usp=drive_link</a>
+				(Claimed eticket reward Popup)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1bLmJcflI5-bUGNzjIDwcWVnIfVafaKc5/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1bLmJcflI5-bUGNzjIDwcWVnIfVafaKc5/view?usp=drive_link</a>
+				(Mockup)</p>
+			<p><strong>ALREADY REPORTED IN IOS &quot;V1.0.0 B2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 3:19PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933705] In Profile page, click &quot;Edit Profile Details&quot; buttons -
+				Edit Profile page BLUE COLOR HEADER BAR missing &amp; Mobile No field Keypad not contains DONE button.
+			</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» Click PROFILE footer icon</p>
+			<p>» Click button &quot;Edit Profile Details&quot;, then it display &quot;Edit Profile&quot; page.</p>
+			<p>» The &quot;Edit Profile&quot; title and Back button not contains &quot;BLUE COLORED BAR&quot;
+				<strong>(ISSUE-1)</strong></p>
+			<p>» If click &quot;Mobile Number&quot; field it display a KEYPAD of Number. After enter Mobile number
+				unable to go to &quot;UPDATE&quot; button. Need to insert &quot;DONE&quot; button in KEYPAD for Numbers.
+				<strong>(ISSUE-2)</strong></p>
+			<p>» The Label text for &quot;Member ID, Valid Till, Email <em>, Mobile Number</em> *&quot; are not match as
+				per Mockup. Size was too small. <strong>(ISSUE-3)</strong></p>
+			<p><strong>Refer below screenshot &amp; Video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1NJUnR15ccpeqmRkjrxxKFD76EjxMHz-z/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1NJUnR15ccpeqmRkjrxxKFD76EjxMHz-z/view?usp=drive_link</a><br />
+				<a rel="nofollow"
+					href="https://drive.google.com/file/d/1-1gGfrWfRJCYp0QMwvUGdiCRO9Wxi8I0/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1-1gGfrWfRJCYp0QMwvUGdiCRO9Wxi8I0/view?usp=drive_link</a><br />
+				<a rel="nofollow"
+					href="https://drive.google.com/file/d/1iSye5WZgyeCsx1kjrR3b06OWmUugzoCG/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1iSye5WZgyeCsx1kjrR3b06OWmUugzoCG/view?usp=drive_link</a>
+				(MOCKUP)
+			</p>
+			<p><strong>ALREADY REPORTED IN iOS &quot;V1.0.0 B2&quot;</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 4:03PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35934182] If turn OFF &quot;RXPatronProfileLock&quot; DAF - Then in Profile
+				page, Log Out button not disappear</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Turn OFF DAF &quot;RXPatronProfileLock&quot;</p>
+			<p>» In Patron app, PROFILE page it display &quot;Logout&quot; button. Expected: It should disappear
+				<strong>(ISSUE)</strong></p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 6:03PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>Repeated Issue</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928545] In Favourites selection page, it display Default logo instead of
+				respective ICON images</h2>
+
+			<p>
+			<p>Refer below screenshot:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1C-KBBT_hnCSzqC3Od44sWFayOz1QNLFC/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1C-KBBT_hnCSzqC3Od44sWFayOz1QNLFC/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Rajiv Kumar J.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 5:25PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933722] Feedback Page - Font not as per &quot;NunitoSans&quot;</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» In &quot;More→Feedback&quot;, it display Feedback page with Font looks different. It not match as per
+				APP FONT: NunitoSans <strong>(ISSUE)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1nZmNy2qJHQ-d_tWAEoXzRBGLwiURwDUZ/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1nZmNy2qJHQ-d_tWAEoXzRBGLwiURwDUZ/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Rajiv Kumar J.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 4:41PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35934225] If click &quot;Add to Apple Wallet&quot; button - It display App
+				Logo image as &quot;BLURRY&quot;</h2>
+
+			<p>
+			<p>Refer below screenshot:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1SZFr-zBotUvK57w4Zr2eUwzZdKsj4l0R/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1SZFr-zBotUvK57w4Zr2eUwzZdKsj4l0R/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Rajiv Kumar J.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 6:17PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928586] Terms &amp; Conditions page for Member &amp; Guest - Not as per App
+				theme color &amp; Heading bar also not readable.</h2>
+
+			<p>
+			<p>» Non Register</p>
+			<p>» In Member Registration page &amp; GUEST registration page, click &quot;Term &amp; Conditions&quot;
+				link, it display a Popup</p>
+			<p>» Terms &amp; Conditions popup title &amp; Bacground not as per app theme color. Text Font for T$C page
+				not as per app FONT. <strong>(ISSUE)</strong></p>
+			<p>Refer below Terms &amp; Conditions screenshot:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/14KUUbFOxspn1gj-OqLxPLz7D2BigAsD0/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/14KUUbFOxspn1gj-OqLxPLz7D2BigAsD0/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Rajiv Kumar J.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 5:58PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933445] Install the app &amp; Open - During Learning pages, click &quot;Try
+				as Guest&quot; button - Then it landed in HOME page only instead of GUEST registration page</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Install the Test flight file</p>
+			<p>» Open the app</p>
+			<p>» It display Splash screen &amp; Learning pages</p>
+			<p>» Now click &quot;Try as Guest&quot; it display Home page with &quot;Allow Notification Permission&quot;
+				popup. Click &quot;Allow&quot; button</p>
+			<p>» It landed in App HOME page only, Not redirect to Guest Registration page. <strong>(ISSUE)</strong></p>
+			<p><strong>While click &quot;Try as Guest&quot; button PMGWID for 803 display 2 times&quot;:</strong></p>
+			<p><strong>803 PMGWID’s: 96230 &amp; 96231</strong></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1IH1Np3gcnx7uXkpUhzCJfI6DqxrdBGy5/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1IH1Np3gcnx7uXkpUhzCJfI6DqxrdBGy5/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 11:54AM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933781] Send PUSH msg via WEB - In Patron app, Click Ok it redirect PURL
+				link, then click BACK it display message box without disappear &amp; Click Cancel button in Push
+				message, then message box not close.</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» Stay in MORE menu page.</p>
+			<p>» Sent a PUSH notification message via RXWEB as below:</p>
+			<p>Test Member: 32177<br />
+				<br />
+				Message title: RX - Thursday Raffle<br />
+				Message content: Hop into the Golfy for our Thursday Raffle: Easter Edition! $2000 in prizes every week
+				from Thursday March 12th to 26th! Lucky winners can get their hands on.<br />
+				PURL link:<br />
+				What's On comp:<br />
+				Comp Name: RX Test comp with eTickets<br />
+				Comp ID: 30
+			</p>
+			<p>» In Patron app, once push message received as a Message box with &quot;Ok&quot; &amp; &quot;Cancel&quot;
+				button.</p>
+			<p>» Click &quot;Ok&quot; button, then it redirect to PURL comp Html page. &amp; Again Click &quot;Close
+				icon&quot; in HTML page, it redirect to More menu &amp; Display &quot;Message box with OK and Cancel
+				button&quot;. Expected: Should disappear the message box. <strong>(ISSUE-1)</strong></p>
+			<p><strong>»</strong> If click &quot;Cancel&quot; in Push message box, Then nothing happens. Message box
+				also not disappear <strong>(ISSUE-2)</strong></p>
+			<p><strong>»</strong> If put the app Background &amp; Come back the app at Forground, then only Message box
+				disappear</p>
+			<p>» If click &quot;Home→Bell icon&quot; button (or) My Profile→Notifications&quot; button, it display
+				&quot;No notifications&quot; message only. Expected: Received PUSH message should display in List view
+				item <strong>(ISSUE-3)</strong></p>
+			<p>» After Kill and open the app, it display &quot;Notification&quot; page with received PUSH message. If
+				open the Push message it display title &quot;Rx - Thursday Raffle&quot; with &quot;VIEW MORE&quot;
+				button. The inside text displayed in WHITE colored text wrongly. <strong>(ISSUE-4)</strong></p>
+			<p>Refer below video recording:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1FbsCOfYmE9OYfKPCQr1e4-mA-vLeIUmJ/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1FbsCOfYmE9OYfKPCQr1e4-mA-vLeIUmJ/view?usp=drive_link</a><br />
+				<a rel="nofollow"
+					href="https://drive.google.com/file/d/1YXb59M1HynyA8obnAah3JVMeZekBBC8C/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1YXb59M1HynyA8obnAah3JVMeZekBBC8C/view?usp=drive_link</a>
+				(ISSUE-4)
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 5:02PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933328] If add a What's On promotion comp with Horizontal Banner image - In
+				Home page, That image display with CUTTED image</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Via RXWEB portal, create a WHAT’S ON comp with Home banner image.</p>
+			<p><strong>Comp Name: RX Test comp with eTickets</strong></p>
+			<p><strong>Comp ID: 30</strong></p>
+			<p>» In Patron app, What’s On page created comp displayed.</p>
+			<p>» In Home page - Horizontal Banner image displayed with title &quot;RX Test comp with eTickets&quot;.
+				Here Banner image FOUR sided was CUTTED. <strong>(ISSUE)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/13q8SmSaJOFi2nuRW-YsSgC5WctsZHuCY/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/13q8SmSaJOFi2nuRW-YsSgC5WctsZHuCY/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 9:41AM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928549] In Member Registration page - If click &quot;REGISTER&quot; button
+				without type any data, it display mesage box with OK button, again type &amp; click &quot;Register&quot;
+				button, nothing happens.</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Non Register</p>
+			<p>» Stay in Member Registration page</p>
+			<p>» Now without give any data, click &quot;Register&quot; button - It display a message box &quot;Member
+				number required to complete your registration ...&quot;</p>
+			<p>» Click &quot;Ok&quot; button in message box.</p>
+			<p>» Redirect to Registration page. Now give all data click &quot;Register&quot; button, nothing happens
+				<strong>(ISSUE)</strong></p>
+			<p>Note:</p>
+			<p>If go back to any other pages &amp; Come to &quot;Register&quot; page, it works. Issue occurs in GUEST
+				registration page also.</p>
+			<p>Refer below video recording:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1wh_oUacnCCs_KD7bE-TVgXqSz86qH4qM/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1wh_oUacnCCs_KD7bE-TVgXqSz86qH4qM/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 5:34PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933717] Profile-&gt;Points Transfer button, it display a GSL Popup without
+				HEADING BAR &amp; Defaul app logo looks cutted &amp; Need validation in GSL popup</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» Go to MY PROFILE page</p>
+			<p>» Click &quot;Points Transfer&quot; button, it display a Popup</p>
+			<p>» In Points Transfer popup, there is no TITLE BAR displayed. <strong>(ISSUE-1)</strong></p>
+			<p>» The default app LOGO image also cutted.</p>
+			<p>» Member has &quot;Points Balance: $0&quot;, then here it should display &quot;Error instruction
+				message&quot; in RED color font. <strong>(ISSUE-2)</strong></p>
+			<p>» In &quot;Enter Transfer Amount&quot; input field, can able to type any amount (For Ex: &quot;$10&quot;)
+				<strong>(ISSUE-3)</strong></p>
+			<p><strong>»</strong> If click &quot;OK&quot; button, then SUCCESS popup displayed. This success popup not
+				match with APP theme color. <strong>(ISSUE-4)</strong></p>
+			<p>Refer below screenshot:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1eTJX7iBdB7qBNRTLUEgIdUQI6y5eiNSO/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1eTJX7iBdB7qBNRTLUEgIdUQI6y5eiNSO/view?usp=drive_link</a><br />
+				<a rel="nofollow"
+					href="https://drive.google.com/file/d/1DHrVEdJKG6hBcYfxI5pJ--6dHUUKYILn/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1DHrVEdJKG6hBcYfxI5pJ--6dHUUKYILn/view?usp=drive_link</a>
+				(GSL SUCCESS)
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 4:31PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933713] Profile page - In &quot;Communication Preferences&quot; widget not
+				as per mockup design - In Profile page, icon images for all the widget not match with Mockup</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as member</p>
+			<p>» Stay in MY PROFILE page</p>
+			<p>» In &quot;Communication Preferences&quot; widget, the icon image not as per mockup. (ISSUE-1)</p>
+			<p>» The text &quot;Opt for Marketing&quot; label not display in MOCKUP <strong>(ISSUE-2)</strong></p>
+			<p>» Below &quot;Communication Preferences&quot; text &quot;DOTTED LINE&quot; was not displayed
+				<strong>(ISSUE-3)</strong></p>
+			<p>» Promotional &amp; Gaming optin status for &quot;ON&quot; not display in GREEN color
+				<strong>(ISSUE-4)</strong></p>
+			<p>» In Logo images for &quot;FAQs&quot;, &quot;Points Transfer&quot;, &quot;Notifications&quot; was not
+				match as per mockup <strong>(ISSUE-5)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1UEnjqWpUR4wPB6lqLqS9ie_i5OQ3cRzg/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1UEnjqWpUR4wPB6lqLqS9ie_i5OQ3cRzg/view?usp=drive_link</a>
+			</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1MOCzl_UX8eI6VUG7jTzXGQN2iHyY7Y9P/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1MOCzl_UX8eI6VUG7jTzXGQN2iHyY7Y9P/view?usp=drive_link</a>
+				(Mockup)</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 4:23PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933481] All the List view pages (Like What's On, Giftshop, About Us...) If a
+				content not having Preview image, then the Rectangular border outline not filled properly.</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Stay in What’s On page, It display 3 List item contents.</p>
+			<p>» Some List item content not having Preview images, so &quot;Default App image&quot; displayed in
+				rectangular area.</p>
+			<p>» The &quot;Top Left corner&quot; &amp; &quot;Top Right Corners&quot; of the rectangular border lines are
+				not filled properly. <strong>(ISSUE)</strong></p>
+			<p>Note:</p>
+			<p>This issue occurs in all the List view pages &amp; Content pages.</p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/19Bh4zK-E1fMjcIyv6TyYUlLXLLevdaWj/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/19Bh4zK-E1fMjcIyv6TyYUlLXLLevdaWj/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 12:08PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933596] Member - Home page widget for MY REWARDS, PLAY TO WIN, GIFTSHOP -
+				Square box border lines not filled properly</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» Stay in HOME page</p>
+			<p>» The &quot;MY REWARDS&quot;, &quot;PLAY TO WIN&quot;, &quot;GIFTSHOP&quot; widget &quot;TILE VIEW&quot;
+				inside SQUARE BOX.</p>
+			<p>» The SQUARE BOX outline border not filled properly <strong>(ISSUE)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1p7Ty4h-Y_7tBgth8gyD-JY4AsR3cw4Vl/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1p7Ty4h-Y_7tBgth8gyD-JY4AsR3cw4Vl/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 1:26PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933448] App in Background - If click &quot;What's On&quot; List view page
+				deeplink - It display the app &amp; show the Footer selection as MY REWARDS with Blue empty screen</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» In all cases, if click &quot;What’s On&quot; List view deeplink, it display &quot;My Rewards&quot; page
+				with Empty BLUE screen. <strong>(ISSUE)</strong></p>
+			<p><strong>Deeplink:</strong></p>
+			<p>Content - What's on - <a rel="nofollow" href="https://cya.rxcx.au/QYaN"
+					target="_blank">https://cya.rxcx.au/QYaN</a></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1s2Iwli8MfsQ_LgIZnjxMrqxhKIqYgHYu/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1s2Iwli8MfsQ_LgIZnjxMrqxhKIqYgHYu/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 12:00PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35928398] In Home page the Topmost BLUE colored Banner, The vertical space
+				between &quot;Default Logo&quot; &amp; &quot;More icon, Map icon, Bell icon&quot; was too large</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Install &amp; Open the app (Non Register)</p>
+			<p>» In Home page, top BLUE rectangulare area with &quot;Default Logo icon&quot; at center displayed</p>
+			<p>» But the &quot;More icon, Bell icon, Map icon&quot; bar was display below the Default Logo icon image,
+				Need to reduce the top space for this bar. Refer Mockup <strong>(ISSUE)</strong></p>
+			<p><strong>Refer below screenshot:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1KwtU-Abck3zKAspjZa3Y1Q8js6uI0_ik/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1KwtU-Abck3zKAspjZa3Y1Q8js6uI0_ik/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>29/01/2026 3:46PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35933694] Sharelink popup - Not match as per Mockup design &amp; In Mobile
+				number input field able to place cursor before &quot;04&quot;</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» Click the What’s On footer menu</p>
+			<p>» Click any one Promotion HTML page, click Sharelink icon</p>
+			<p>» It display a popup with Heading of What’s On content.</p>
+			<p>» The field and it’s Label text was not as per Mockup design sharelink. <strong>(ISSUE-1)</strong></p>
+			<p>» In Mobile Number field with 04 by default, can able to place cursor before 04 number.
+				<strong>(ISSUE-2)</strong></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1L-XEOzWwAzUrxXPBQoNPBlAJhEF7ITTh/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1L-XEOzWwAzUrxXPBQoNPBlAJhEF7ITTh/view?usp=drive_link</a>
+				(ISSUE)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1xtAXWXgQwDy8A5fZg67AdFwH0_JT3sNr/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1xtAXWXgQwDy8A5fZg67AdFwH0_JT3sNr/view?usp=drive_link</a>
+				(MOCKUP)</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C., Thirumalai S.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>30/01/2026 3:50PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35941373] Stay in More menu - If &quot;Pull to Refresh&quot; with Internet, it
+				loaded and PMGWID display a 502 Command call. Turn OFF internet, Pull to refresh display LOADING only
+				(No error message box display)</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Stay in MORE menu page.</p>
+			<p>» With Internet, try &quot;Pull to Refresh&quot; - It display a Loading icon at center, then display the
+				MORE MENU.</p>
+			<p>» In RXWEB - PMGWID Command call triggers successfully - <strong>502 PMGWID: 105201</strong></p>
+			<p>» Stay in More menu - Now TURN OFF internet</p>
+			<p>» If try to &quot;Pull to Refresh&quot;, it display a Loading icon at center &amp; Display same More
+				menu. Expected:- Should display &quot;Network/Communication Failure...&quot; error message box
+				<strong>(ISSUE)</strong></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1IXzzCJrcdwJ6wSTe3byf_fcRG1QVFQk8/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1IXzzCJrcdwJ6wSTe3byf_fcRG1QVFQk8/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>02/02/2026 12:05PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35941380] Already visited &quot;Listview pages&quot; (Eg: Giftshop &amp;
+				Dining) - Now Turn Off internet, click same List view pages, it display &quot;Shimmer Effort&quot; only
+			</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Stay in Home page</p>
+			<p>» Visit all the List view pages with Internet.</p>
+			<p>» Now turn OFF the Internet</p>
+			<p>» Click &quot;More→Giftshop&quot; &amp; &quot;More→Dining&quot; List view page - It display &quot;Shimmer
+				Effort&quot; under respective TITLE’s. <strong>(ISSUE)</strong><br />
+				<br />
+				<strong>Expected</strong>: Without Internet - Already visited List view pages should display the
+				Respective List view page with it’s content.<br />
+				If Not visited Already, Without Internet, it should display &quot;Network/Communication failure...&quot;
+				error message box.
+			</p>
+			<p>502 PMGWID Command Call: 105276 &amp; 105277</p>
+			<p><strong>Note:</strong></p>
+			<p>if not open Listview page with internet (Ex: About Us), now turn off and Open now, it display Shimmer
+				effort only.</p>
+			<p>Refer below video recording:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1G8X3EymWXHRKKYmxVBIoKlwK1QVHGvYR/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1G8X3EymWXHRKKYmxVBIoKlwK1QVHGvYR/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>02/02/2026 12:18PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35941442] Without Internet - If click a HTML page first time, it display
+				&quot;Null&quot; text inside HTML page. Expected: Display a message box for &quot;Network error&quot;
+			</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Install the app</p>
+			<p>» With Internet visit &quot;What’s On&quot; list view page</p>
+			<p>» Click a HTML promotion content &amp; Visit this HTML page.</p>
+			<p>» Remaining 2 What’s On HTML pages not visited yet.</p>
+			<p>» Now Turn OFF internet, Click not visited HTML promotion item, ti display HTML page with WHITE Blank
+				screen &amp; Text &quot;null&quot; display in this page. <strong>(ISSUE)</strong></p>
+			<p><strong>EXPECTED:</strong></p>
+			<p><strong>WITHOUT INTERNET - Not visited HTML page should display &quot;Network/Communication
+					Failure...&quot; error message box.</strong></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1H5ogSbNAvfE-kHEEYQTzq6krKT7WOXm6/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1H5ogSbNAvfE-kHEEYQTzq6krKT7WOXm6/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>02/02/2026 12:47PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35941517] App installed not Yet open &amp; App not installed cases - If click
+				any Deeplinks it display HOME page only. Not redirect to respective pages.</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» App not installed case &amp; App installed not yet open case</p>
+			<p>» If click below deeplinks, then app display and HOME page only display. Deeplinks not redirect to
+				respective pages.</p>
+			<p><strong>Deeplinks:</strong></p>
+			<p>Content - More - About Us (LISTVIEW)</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/TAlx" target="_blank">https://cya.rxcx.au/TAlx</a></p>
+			<p>Content - More - Giftshop (LISTVIEW)</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/ciPr" target="_blank">https://cya.rxcx.au/ciPr</a></p>
+			<p>Content - What's on (LISTVIEW)</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/QYaN" target="_blank">https://cya.rxcx.au/QYaN</a></p>
+			<p>Content - Functions - WEDDINGS (HTML)</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/yX5b" target="_blank">https://cya.rxcx.au/yX5b</a></p>
+			<p>What's On Comp HTML:</p>
+			<p>Comp name : RX Test comp with eTickets</p>
+			<p>Comp id : 30</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/Grz3" target="_blank">https://cya.rxcx.au/Grz3</a></p>
+			<p>Giftshop HTML comp:</p>
+			<p>Comp Name: RX Umberlla</p>
+			<p>Comp id : 64</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/hMF9" target="_blank">https://cya.rxcx.au/hMF9</a></p>
+			<p>Content - About us - Meet the Team (EXTERNAL URL)</p>
+			<p><a rel="nofollow" href="https://cya.rxcx.au/vXMu" target="_blank">https://cya.rxcx.au/vXMu</a></p>
+			<p>My Profile - <a rel="nofollow" href="https://cya.rxcx.au/pkEh"
+					target="_blank">https://cya.rxcx.au/pkEh</a></p>
+			<p>My Rewards - <a rel="nofollow" href="https://cya.rxcx.au/UHIz"
+					target="_blank">https://cya.rxcx.au/UHIz</a></p>
+			<p>PMGWID:</p>
+			<p>802 PMGWID: <strong>105662</strong></p>
+			<p><strong>502 PMGWID: 105663 to 105670</strong></p>
+			<p><strong>803 PMGWID: 105671</strong></p>
+			<p><strong>502 PMGWID: 105672</strong></p>
+			<p><strong>Refer below video recording:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/11899hIY3nb_nL4Tzq9dKkjS1wYOWwt3z/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/11899hIY3nb_nL4Tzq9dKkjS1wYOWwt3z/view?usp=drive_link</a>
+			</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>02/02/2026 2:02PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35941644] After 160 Command call - A Game popup displayed, but the TEXT
+				&quot;You've Won&quot; &amp; &quot;Chance to Play&quot; looks in Grey color &amp; Font size also too
+				small.</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» After 160 Command Call, A Online Attendance Game popup displayed.</p>
+			<p>» But the Popup text was too small in size. Need to increase size. <strong>(ISSUE-1)</strong></p>
+			<p>» In Text &quot;You’ve Won&quot; &amp; &quot;Chance to Play&quot; was in GREY text color. It should match
+				as per mockup design. <strong>(ISSUE-2)</strong></p>
+			<p>160 COMMAND CALL: 105966</p>
+			<p>Refer below screenshot:</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1qZLafIca4hSOAKLYZrRSixZ5jaioUMsJ/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1qZLafIca4hSOAKLYZrRSixZ5jaioUMsJ/view?usp=drive_link</a>
+				(ISSUE)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1oVKLBg5koiuOyWJ7rYo5T_uz-bFZuBsQ/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1oVKLBg5koiuOyWJ7rYo5T_uz-bFZuBsQ/view?usp=drive_link</a>
+				(Mockup)</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>02/02/2026 4:00PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:57PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+	<ul>
+
+
+
+		<li>
+			<h2 style="font-size:14px;"> [35941657] In Home page, Play To Win title should be as Games as per mockup
+				&amp; As per mockup design, Game name only displayed. But in app, it display Game Name &amp; Description
+				text</h2>
+
+			<p>
+			<p>Steps:</p>
+			<p>» Register as Member</p>
+			<p>» In Home page, a Game display under &quot;Play To Win&quot; title</p>
+			<p>» The title for widget display as &quot;Play To Win&quot; - But in MOCKUP it display as &quot;Games&quot;
+				<strong>(ISSUE-1)</strong></p>
+			<p><strong>»</strong> In Square tile view for &quot;Pick A Box&quot; game it display with &quot;Description
+				text&quot; as &quot;ATTENDANCEHTMLGAME&quot;. - But as per mockup, GAME name only displayed.
+				<strong>(ISSUE-2)</strong></p>
+			<p><strong>»</strong> In Play To Win widget, square outline borders not filled properly.
+				<strong>(ISSUE-3)</strong></p>
+			<p><strong>Refer below screenshots:</strong></p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1s14v9aqxOVq4x-99gkeDLA0F7zVEVD7j/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1s14v9aqxOVq4x-99gkeDLA0F7zVEVD7j/view?usp=drive_link</a>
+				(ISSUE)</p>
+			<p><a rel="nofollow"
+					href="https://drive.google.com/file/d/1pihoiuUkUfoPpwSJzBNajlSC5FpKWJuS/view?usp=drive_link"
+					target="_blank">https://drive.google.com/file/d/1pihoiuUkUfoPpwSJzBNajlSC5FpKWJuS/view?usp=drive_link</a>
+				(MOCKUP)</p>
+			</p>
+
+			<table class="timeReport" cellspacing=1 cellpadding=0 width="100%">
+				<tr>
+					<td class="item">Status</td>
+					<td>Task is active</td>
+				</tr>
+
+				<tr>
+					<td class="item">Start date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+				<tr>
+					<td class="item">Due date</td>
+					<td>
+
+						Not specified
+
+					</td>
+				</tr>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				<tr>
+					<td class="item">Estimated time</td>
+					<td>Not specified</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Privacy</td>
+					<td>Task is not private</td>
+				</tr>
+				<tr>
+					<td class="item">Progress</td>
+					<td>0%</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned to</td>
+					<td>Prasathbabu C.</td>
+				</tr>
+				<tr>
+					<td class="item">Assigned by</td>
+					<td>RamKumar M</td>
+				</tr>
+
+				<tr>
+					<td class="item">Date assigned</td>
+					<td>02/02/2026 4:18PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Last modified</td>
+					<td>02/02/2026 5:56PM</td>
+				</tr>
+
+
+				<tr>
+					<td class="item">Tags</td>
+					<td>
+						<span class="tagHolder">
+
+							<span>ISSUE</span>
+
+						</span>
+					</td>
+				</tr>
+
+			</table>
+		</li>
+
+	</ul>
+
+
+
+
+
+</body>
+
+</html>

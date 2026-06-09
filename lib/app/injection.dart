@@ -1,10 +1,10 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:get_it/get_it.dart';
 import 'package:http/http.dart' as http;
-import 'package:wtlc/app/services/navigation_service.dart';
-import 'package:wtlc/app/services/refresh_service.dart';
-import 'package:wtlc/app/services/secure_storage_service.dart';
-import 'package:wtlc/app/utils/error_handler.dart';
+import 'package:kbbc/app/services/navigation_service.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
+import 'package:kbbc/app/services/secure_storage_service.dart';
+import 'package:kbbc/app/utils/error_handler.dart';
 
 final locator = GetIt.instance;
 

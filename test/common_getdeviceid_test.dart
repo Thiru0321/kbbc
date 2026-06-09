@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
-import 'package:wtlc/app/constant/constant.dart';
+import 'package:kbbc/app/constant/constant.dart';
 import 'package:rxp2_comms/commonheader.dart';
 
 // Mock classes

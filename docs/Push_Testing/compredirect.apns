@@ -1,5 +1,5 @@
    {
-     "Simulator Target Bundle": "net.redeemx.patron.wtlc",
+     "Simulator Target Bundle": "net.redeemx.patron.kbbc",
      "aps": {
        "alert": "test",
        "sound": "default"

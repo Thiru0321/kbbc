@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/colors.dart';
+import 'package:kbbc/app/constant/colors.dart';
 import 'package:pinput/pinput.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
 
 import '../app/constant/constant.dart';
 

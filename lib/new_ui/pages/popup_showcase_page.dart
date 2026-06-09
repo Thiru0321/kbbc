@@ -1,11 +1,11 @@
 import 'package:flutter/services.dart';
-import 'package:wtlc/new_ui/widgets/header/app_header.dart';
-import 'package:wtlc/new_ui/theme/theme.dart';
-import 'package:wtlc/new_ui/widgets/popups/popup_button.dart';
-import 'package:wtlc/new_ui/widgets/popups/ticket_reward_popup.dart';
-import 'package:wtlc/new_ui/widgets/popups/ticket_reward_popup_no_qr.dart';
-import 'package:wtlc/new_ui/widgets/popups/qr_code_popup.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/new_ui/widgets/header/app_header.dart';
+import 'package:kbbc/new_ui/theme/theme.dart';
+import 'package:kbbc/new_ui/widgets/popups/popup_button.dart';
+import 'package:kbbc/new_ui/widgets/popups/ticket_reward_popup.dart';
+import 'package:kbbc/new_ui/widgets/popups/ticket_reward_popup_no_qr.dart';
+import 'package:kbbc/new_ui/widgets/popups/qr_code_popup.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 
 import '../../app_imports.dart';
 import '../../custom-widget-tabs.widget.dart';

@@ -10,7 +10,7 @@ class SecureStorageService {
   SecureStorageService._internal();
 
   /// Keychain service identifier
-  static const String _keychainService = 'net.redeemx.patron.wtlc';
+  static const String _keychainService = 'net.redeemx.patron.kbbc';
 
   // Storage keys for sensitive data
   static const String keyUserPin = 'user_pin';

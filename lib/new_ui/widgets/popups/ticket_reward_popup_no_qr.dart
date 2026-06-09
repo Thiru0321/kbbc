@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
 import '../../theme/theme.dart';
 
 /// Helper function to check if URL is valid for image loading
@@ -112,14 +112,15 @@ class TicketRewardPopupNoQr extends StatelessWidget {
                           Container(
                             color: AppColors.surfaceVariant,
                             padding: const EdgeInsets.all(24),
-                            child: AppColors.logoPath!.toLowerCase().endsWith('.svg')
+                            child: AppColors.logoPath!
+                                    .toLowerCase()
+                                    .endsWith('.svg')
                                 ? SvgPicture.asset(
                                     AppColors.logoPath ??
                                         AppColors.splashLogoPath ??
                                         AppColors.defaultLogoPath,
                                     fit: BoxFit.contain,
-                                    placeholderBuilder:
-                                        (_) => Icon(
+                                    placeholderBuilder: (_) => Icon(
                                       Icons.card_giftcard,
                                       size: 48,
                                       color: AppColors.primary,

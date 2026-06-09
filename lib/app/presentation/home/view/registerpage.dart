@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/strings.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/app/constant/strings.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 import 'package:rxp2_common/rxcommon.dart';
 import '../../../../bubble/loginbyData.dart';

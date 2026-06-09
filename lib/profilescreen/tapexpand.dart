@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/constant.dart';
+import 'package:kbbc/app/constant/constant.dart';
 
 import 'model.dart';
 import 'constants.dart';

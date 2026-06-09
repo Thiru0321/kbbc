@@ -1,8 +1,8 @@
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
-import 'package:wtlc/app/constant/strings.dart';
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/custom-widget-tabs.widget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/app/constant/strings.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/custom-widget-tabs.widget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 
 import '../../../common/common_function/commonFunction.dart';
 import '../../../registerpage/browserviewwidget.dart';

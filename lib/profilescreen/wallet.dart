@@ -1,4 +1,4 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import '../new_ui/theme/app_colors.dart';
 
 // ignore: must_be_immutable
@@ -6,9 +6,9 @@ class Wallet extends StatefulWidget {
   List<dynamic> data;
 
   Wallet({
-    Key? key,
+    super.key,
     required this.data,
-  }) : super(key: key);
+  });
 
   @override
   State<Wallet> createState() => _WalletState();

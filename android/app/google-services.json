@@ -9,7 +9,7 @@
       "client_info": {
         "mobilesdk_app_id": "1:609031357634:android:9d65dba0f1064f0519675b",
         "android_client_info": {
-          "package_name": "net.redeemx.patron.wtlc"
+          "package_name": "net.redeemx.patron.kbbc"
         }
       },
       "oauth_client": [
@@ -17,7 +17,7 @@
           "client_id": "609031357634-00i685g26icj6efa73lkso17j04cjm2h.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "25c0b2ff6ba95243af6ad42881156511a2947ed3"
           }
         },
@@ -25,7 +25,7 @@
           "client_id": "609031357634-0mvvijg6unvlm95p520npajo2m8qjmn7.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "522ec97340c67ee2c8d6623423db99da7e8fa70a"
           }
         },
@@ -33,7 +33,7 @@
           "client_id": "609031357634-49kvvv4esa195epfmqa4o9k9sduj8vrg.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "f961ee0afc642acb561c943c7d21152590cc7945"
           }
         },
@@ -41,7 +41,7 @@
           "client_id": "609031357634-b09qeokn9idbhjlt6vk8huo5a1c6u4nn.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "7d55736f847bd6e2f10d4300a89021fdd1108a74"
           }
         },
@@ -49,7 +49,7 @@
           "client_id": "609031357634-clcbm8s5gh05uohulqpu1evopto8l2r3.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "42320385275c2291b44817e84486c3500e4a5df2"
           }
         },
@@ -57,7 +57,7 @@
           "client_id": "609031357634-ga7q9hu5arfo7c7hu7o99179c36njcqj.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "09a8ba1a1f3610bde2bddfb393bc578dc6f0882c"
           }
         },
@@ -65,7 +65,7 @@
           "client_id": "609031357634-ijetljog0q6ioik9166rnc5cn47e7i5t.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "37a779aba0040fda9e8a76ad96b819649112265f"
           }
         },
@@ -73,7 +73,7 @@
           "client_id": "609031357634-p39drkr7bvmaunuu1ht9ej594092fbn7.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "0ab35dba39c8e612d5500c23313579f42e289996"
           }
         },
@@ -81,7 +81,7 @@
           "client_id": "609031357634-r0h4ofehonppahluva97sopv68fseb78.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "2eb329ed132dfea24bf951db2d29c5e0965ee725"
           }
         },
@@ -89,7 +89,7 @@
           "client_id": "609031357634-svo933ljov89nsaib6q24uhgeccfcu1i.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "net.redeemx.patron.wtlc",
+            "package_name": "net.redeemx.patron.kbbc",
             "certificate_hash": "d4b479d488f63cce3eec8a761b972c25c8a64878"
           }
         },
@@ -114,7 +114,7 @@
               "client_id": "609031357634-snqdt5sur51eikd1k5c928vtj42lqsu4.apps.googleusercontent.com",
               "client_type": 2,
               "ios_info": {
-                "bundle_id": "net.redeemx.patron.wtlc"
+                "bundle_id": "net.redeemx.patron.kbbc"
               }
             }
           ]

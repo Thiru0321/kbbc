@@ -1,5 +1,5 @@
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/command_call.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/command_call.dart';
 import '../new_ui/theme/app_colors.dart';
 
 class PointTransfer extends StatefulWidget {
@@ -397,10 +397,6 @@ class _PointTransferState extends State<PointTransfer> {
 }
 
 class DialButton extends StatefulWidget {
-  // ignore: overridden_fields
-  @override
-  // ignore: overridden_fields
-  final Key? key;
   final String? title;
   final Color? color;
   final Color? textColor;
@@ -408,7 +404,7 @@ class DialButton extends StatefulWidget {
   final Color? iconColor;
   final VoidCallback onPressed; // Specify the exact function signature
   const DialButton(
-      {this.key,
+      {super.key,
       this.title,
       this.color,
       this.textColor,

@@ -243,7 +243,7 @@ flutter analyze    # ✅ No asset-related errors (581 pre-existing infos/warning
 **Usage example:**
 
 ```dart
-import 'package:wtlc/app/constant/asset_images.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
 
 Image.asset(BrandingAssets.wtlcLogo);
 SvgPicture.asset(AppAssets.iconSports);

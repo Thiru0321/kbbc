@@ -1,6 +1,6 @@
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/foundation.dart' show ValueNotifier;
-import 'package:wtlc/app/state/app_state.dart';
+import 'package:kbbc/app/state/app_state.dart';
 import 'package:rxp2_common/rxcommon.dart';
 
 /// @deprecated Use [AppState] instead for new code.
@@ -47,13 +47,11 @@ class GlobalController {
 
   /// WTLC does not implement FRSL-style profile QR hiding. Kept so popups and
   /// [card.dart] compile; [isQRVisible] stays at [false] (QR row visible).
-  static final ValueNotifier<bool> isQRVisible =
-      ValueNotifier<bool>(false);
+  static final ValueNotifier<bool> isQRVisible = ValueNotifier<bool>(false);
 
   /// Bottom tab index for listeners (e.g. profile card). Not used to blank QR
   /// on iOS in WTLC the way FRSL does.
-  static final ValueNotifier<int> activeTabIndex =
-      ValueNotifier<int>(0);
+  static final ValueNotifier<int> activeTabIndex = ValueNotifier<int>(0);
 
   /// Runs [body] only. FRSL would hide profile QR during sensitive flows; WTLC
   /// does not.

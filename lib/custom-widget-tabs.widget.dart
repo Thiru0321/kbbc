@@ -1,4 +1,4 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:async';
 import 'dart:convert';
 import 'package:drift/drift.dart' as d;
@@ -7,19 +7,19 @@ import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:push/push.dart';
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
-import 'package:wtlc/app/presentation/facilities/myrewards.dart';
-import 'package:wtlc/bubble/selet_bubble.dart';
-import 'package:wtlc/common/widget/svg_image.dart';
-import 'package:wtlc/main.dart';
-import 'package:wtlc/popup_reward.dart';
-import 'package:wtlc/new_ui/new_ui.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
-import 'package:wtlc/registerpage/commonregister.dart';
-import 'package:wtlc/upgrader/src/upgrade_messages.dart';
-import 'package:wtlc/upgrader/src/upgrade_now.dart';
-import 'package:wtlc/upgrader/src/upgrader.dart';
-import 'package:wtlc/app/services/refresh_service.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/app/presentation/facilities/myrewards.dart';
+import 'package:kbbc/bubble/selet_bubble.dart';
+import 'package:kbbc/common/widget/svg_image.dart';
+import 'package:kbbc/main.dart';
+import 'package:kbbc/popup_reward.dart';
+import 'package:kbbc/new_ui/new_ui.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/registerpage/commonregister.dart';
+import 'package:kbbc/upgrader/src/upgrade_messages.dart';
+import 'package:kbbc/upgrader/src/upgrade_now.dart';
+import 'package:kbbc/upgrader/src/upgrader.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
 import 'package:rxp2_rbase/enhanced_deeplink.dart'
     show EnhancedDeeplink, DeeplinkConfiguration, DeeplinkData;
 import 'app/constant/asset_images.dart';
@@ -348,8 +348,7 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
     final online = await RXCommon.isInternetConnected();
     if (notifyWhenOfflineEmpty && !online && isEmpty && context.mounted) {
       final systemName = await RXP2AppSpecific.getSystemName();
-      final offlineMsg =
-          await Common.messageTable.getMessagesByCode('100');
+      final offlineMsg = await Common.messageTable.getMessagesByCode('100');
       if (context.mounted) {
         PopUpWidgets.iosStylePopup(
           context,
@@ -1677,7 +1676,8 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
               lastUIMsgStackID = 0;
 
               await Common.uiMsgstackTable.deleteItem(item.uIMsgStackID);
-              await rxp2LocalNotificationsPlugin.cancel(pushPopupNotificationId);
+              await rxp2LocalNotificationsPlugin
+                  .cancel(pushPopupNotificationId);
               CustomWidgetExample.isDialogOpen = false;
               await Common.handleSilentPush(
                   Common.getUpdateRecordPack(ITEM_MYOFFERS));
@@ -1706,8 +1706,7 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
             cancelButtonName!,
             cancel: () async {
               lastUIMsgStackID = 0;
-              await Common.uiMsgstackTable
-                  .deleteItem(item.uIMsgStackID);
+              await Common.uiMsgstackTable.deleteItem(item.uIMsgStackID);
               await rxp2LocalNotificationsPlugin
                   .cancel(pushPopupNotificationId);
               CustomWidgetExample.isDialogOpen = false;
@@ -1717,8 +1716,7 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
             },
             ok: () async {
               lastUIMsgStackID = 0;
-              await Common.uiMsgstackTable
-                  .deleteItem(item.uIMsgStackID);
+              await Common.uiMsgstackTable.deleteItem(item.uIMsgStackID);
               await rxp2LocalNotificationsPlugin
                   .cancel(pushPopupNotificationId);
               CustomWidgetExample.isDialogOpen = false;
@@ -2673,12 +2671,12 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
                           isButtonDisabled = true;
                         });
                         RXP2AppSpecific.profileupdate = 'profilepage';
-            
+
                         setState(() {
                           isMyRewards = false;
                         });
                         backToHome();
-            
+
                         if (GlobalController.isRegistered &&
                             GlobalController.isLogIn == '0' &&
                             (index == 1 || index == 2)) {
@@ -2715,19 +2713,19 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
                           // var previousCall =
                           //     await Common.getPreferenceInt('previousCall');
                           // if (previousCall != ITEM_MYOFFERS) {
-                          var isNotFirstCall = await Common.getPreferenceBool(
-                              'isNotFirstCall');
-            
+                          var isNotFirstCall =
+                              await Common.getPreferenceBool('isNotFirstCall');
+
                           if (isNotFirstCall) {
                             await prefs.setInt(
                                 'refreshItemtype', ITEM_MYOFFERS);
                           }
                           // }
-            
+
                           // await Common.handleSilentPush(
                           //     Common.getUpdateRecordPack(ITEM_MYOFFERS));
                           //   }
-            
+
                           navigateHome();
                         } else if (index == 3) {
                           await _syncWhatsOnPromotionData(
@@ -2743,7 +2741,7 @@ class _CustomWidgetExampleState extends State<CustomWidgetExample>
                         );
                         if (index == 2)
                           CustomWidgetExample.onTab2Selected?.call();
-            
+
                         // Enable the button after a delay (e.g., 2 seconds)
                         Future.delayed(
                           const Duration(milliseconds: 500),

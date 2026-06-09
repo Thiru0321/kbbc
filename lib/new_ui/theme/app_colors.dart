@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wtlc/app/constant/asset_images.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
 import 'theme_service.dart';
 
 /// Color palette for the new UI.

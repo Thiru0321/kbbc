@@ -2,7 +2,7 @@
 ///
 /// Import this file to access all new UI components:
 /// ```dart
-/// import 'package:wtlc/new_ui/new_ui.dart';
+/// import 'package:kbbc/new_ui/new_ui.dart';
 /// ```
 library;
 

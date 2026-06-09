@@ -3,14 +3,14 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:geolocator/geolocator.dart';
-import 'package:wtlc/app/presentation/common/pages/quickviewclick.dart';
-import 'package:wtlc/app/presentation/common/pages/webview.dart';
-import 'package:wtlc/app/presentation/facilities/giftshop_page.dart';
-import 'package:wtlc/app/presentation/item/view/item_page.dart';
-import 'package:wtlc/app/presentation/registration/common_registration.dart';
-import 'package:wtlc/custom-widget-tabs.widget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/app/presentation/common/pages/quickviewclick.dart';
+import 'package:kbbc/app/presentation/common/pages/webview.dart';
+import 'package:kbbc/app/presentation/facilities/giftshop_page.dart';
+import 'package:kbbc/app/presentation/item/view/item_page.dart';
+import 'package:kbbc/app/presentation/registration/common_registration.dart';
+import 'package:kbbc/custom-widget-tabs.widget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
 import 'package:location/location.dart' as loc;
 import 'package:path_provider/path_provider.dart';
 import 'package:push/push.dart';
@@ -88,8 +88,7 @@ class RXP2AppSpecific {
   /// Android whenever overlays were pushed with `rootNavigator: true`.
   static void popRootNavigatorToMainShell(BuildContext context) {
     if (!context.mounted) return;
-    final NavigatorState rootNav =
-        Navigator.of(context, rootNavigator: true);
+    final NavigatorState rootNav = Navigator.of(context, rootNavigator: true);
     if (rootNav.canPop()) {
       rootNav.popUntil((route) => route.isFirst);
     }
@@ -205,35 +204,19 @@ class RXP2AppSpecific {
         if (handleMoreAction) {
           final RXCommon sync = RXCommon();
           final Map<String, dynamic> syncRequest = {
-            'appSpecificVersion':
-                await RXP2AppSpecific.getAppSpecificVersion(),
-            'appSpecificBuild':
-                await RXP2AppSpecific.getAppSpecificBuild(),
+            'appSpecificVersion': await RXP2AppSpecific.getAppSpecificVersion(),
+            'appSpecificBuild': await RXP2AppSpecific.getAppSpecificBuild(),
             'appSystemID': Constant.systemID,
             'deviceType': 'RXMEMBER',
             'skinType': await RXP2AppSpecific.getSkinType(),
           };
           try {
-            await sync.get502CmdForItemComp(
-                ITEM_GIFTSHOP, syncRequest);
+            await sync.get502CmdForItemComp(ITEM_GIFTSHOP, syncRequest);
           } catch (_) {}
 
           if (!context.mounted) return;
-          await handleClickItem(
-              context,
-              replacedTitle,
-              '',
-              '',
-              linkItemType,
-              Constant.systemID,
-              linkTXID,
-              '',
-              '',
-              '',
-              '',
-              '',
-              '',
-              linkTXID);
+          await handleClickItem(context, replacedTitle, '', '', linkItemType,
+              Constant.systemID, linkTXID, '', '', '', '', '', '', linkTXID);
         }
       } else {
         final RXCommon command502 = RXCommon();
@@ -2035,4 +2018,3 @@ Future<void> initializeBeacon(BuildContext context, {bool? beacon}) async {
     }
   }
 }
- 

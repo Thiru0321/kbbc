@@ -1,6 +1,6 @@
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/profilescreen/wallet.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/profilescreen/wallet.dart';
 
 import '../app/constant/asset_images.dart';
 import '../app/constant/colors.dart';

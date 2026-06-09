@@ -1,11 +1,11 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:ui';
 import 'package:flutter/services.dart';
 import 'package:keyboard_actions/keyboard_actions.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/common/widget/custom_text.dart';
-import 'package:wtlc/profilescreen/constants.dart';
-import 'package:wtlc/profilescreen/prefrences.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/common/widget/custom_text.dart';
+import 'package:kbbc/profilescreen/constants.dart';
+import 'package:kbbc/profilescreen/prefrences.dart';
 import '../app/constant/asset_images.dart';
 import '../common/widget/svg_image.dart';
 import '../screens/loadingscreen.dart';
@@ -92,7 +92,7 @@ class _CustomDialogBoxState extends State<CustomDialogBox> {
     );
   }
 
-  contentBox(context) {
+  GestureDetector contentBox(context) {
     final width = MediaQuery.of(context).size.width;
     final mediaQueryData = MediaQuery.of(context);
     return GestureDetector(

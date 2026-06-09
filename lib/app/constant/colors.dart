@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 
 class ThemeColors {
   // Use theme-aware primary color (now dark blue)

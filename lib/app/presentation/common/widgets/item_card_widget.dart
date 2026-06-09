@@ -1,16 +1,16 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:isolate';
 // import 'package:flutter/foundation.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
-import 'package:wtlc/app/constant/colors.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/app/constant/colors.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import '../../../../persistentBottomNavigationBar/persistent_tab_view.dart';
 import '../../../../popup_reward.dart';
 import '../../../../screens/loadingscreen.dart';
 import '../../../constant/asset_images.dart';
 import '../../../constant/custom_text_style.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
-import 'package:wtlc/new_ui/theme/app_typography.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_typography.dart';
 
 import '../pages/item_click.dart';
 

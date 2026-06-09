@@ -1,4 +1,4 @@
-import "package:wtlc/app_imports.dart";
+import "package:kbbc/app_imports.dart";
 import 'dart:async';
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -7,9 +7,9 @@ import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import 'package:geolocator/geolocator.dart';
-import 'package:wtlc/app/injection.dart' as dependencyinjection;
-import 'package:wtlc/push/rxp2app.dart';
-import 'package:wtlc/new_ui/theme/theme_service.dart';
+import 'package:kbbc/app/injection.dart' as dependencyinjection;
+import 'package:kbbc/push/rxp2app.dart';
+import 'package:kbbc/new_ui/theme/theme_service.dart';
 import 'app/injection.dart';
 import 'firebase_options.dart';
 import 'package:firebase_messaging/firebase_messaging.dart' as fcm;

@@ -2,7 +2,7 @@ import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:wtlc/common/rxp2appspecific.dart';
+import 'package:kbbc/common/rxp2appspecific.dart';
 
 import '../../popup/popup.dart';
 

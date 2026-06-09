@@ -1,6 +1,6 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:flutter/services.dart';
-import 'package:wtlc/command_call.dart';
+import 'package:kbbc/command_call.dart';
 import '../new_ui/theme/app_colors.dart';
 import '../new_ui/theme/app_typography.dart';
 
@@ -232,7 +232,7 @@ class _SendAppLinkState extends State<SendAppLink> {
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
                           const SizedBox(height: 20),
-                                            
+
                           // Title
                           Text(
                             'SEND APP LINK',
@@ -245,9 +245,9 @@ class _SendAppLinkState extends State<SendAppLink> {
                               ],
                             ),
                           ),
-                                            
+
                           const SizedBox(height: 8),
-                                            
+
                           // Subtitle
                           Text(
                             'Share the app with a friend',
@@ -259,9 +259,9 @@ class _SendAppLinkState extends State<SendAppLink> {
                               ],
                             ),
                           ),
-                                            
+
                           const SizedBox(height: 32),
-                                            
+
                           // First Name Field
                           TextFormField(
                             controller: _firstNameController,
@@ -290,9 +290,9 @@ class _SendAppLinkState extends State<SendAppLink> {
                             },
                             onChanged: (_) => setState(() {}),
                           ),
-                                            
+
                           const SizedBox(height: 20),
-                                            
+
                           // Last Name Field
                           TextFormField(
                             controller: _lastNameController,
@@ -315,14 +315,13 @@ class _SendAppLinkState extends State<SendAppLink> {
                             ),
                             textInputAction: TextInputAction.next,
                             onFieldSubmitted: (_) {
-                              FocusScope.of(context)
-                                  .requestFocus(_mobileFocus);
+                              FocusScope.of(context).requestFocus(_mobileFocus);
                             },
                             onChanged: (_) => setState(() {}),
                           ),
-                                            
+
                           const SizedBox(height: 20),
-                                            
+
                           // Mobile Number Field
                           TextFormField(
                             controller: _mobileController,
@@ -352,16 +351,15 @@ class _SendAppLinkState extends State<SendAppLink> {
                                 _mobileController.selection =
                                     TextSelection.fromPosition(
                                   TextPosition(
-                                      offset:
-                                          _mobileController.text.length),
+                                      offset: _mobileController.text.length),
                                 );
                               }
                               setState(() {});
                             },
                           ),
-                                            
+
                           const SizedBox(height: 8),
-                                            
+
                           // Helper text for mobile
                           Text(
                             'Australian mobile number starting with 04',
@@ -372,9 +370,9 @@ class _SendAppLinkState extends State<SendAppLink> {
                               ],
                             ),
                           ),
-                                            
+
                           const SizedBox(height: 32),
-                                            
+
                           // Submit Button
                           SizedBox(
                             height: 54,
@@ -384,8 +382,8 @@ class _SendAppLinkState extends State<SendAppLink> {
                                   : null,
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: AppColors.primary,
-                                disabledBackgroundColor: AppColors.primary
-                                    .withValues(alpha: 0.3),
+                                disabledBackgroundColor:
+                                    AppColors.primary.withValues(alpha: 0.3),
                                 foregroundColor: Colors.white,
                                 shape: RoundedRectangleBorder(
                                   borderRadius: BorderRadius.circular(12),
@@ -405,8 +403,7 @@ class _SendAppLinkState extends State<SendAppLink> {
                                     )
                                   : Text(
                                       'SEND',
-                                      style:
-                                          AppTypography.labelLarge.copyWith(
+                                      style: AppTypography.labelLarge.copyWith(
                                         color: Colors.white,
                                         fontWeight: FontWeight.bold,
                                         fontVariations: [
@@ -416,9 +413,9 @@ class _SendAppLinkState extends State<SendAppLink> {
                                     ),
                             ),
                           ),
-                                            
+
                           const SizedBox(height: 16),
-                                            
+
                           // Close/Cancel Button (outlined)
                           SizedBox(
                             height: 54,
@@ -449,7 +446,7 @@ class _SendAppLinkState extends State<SendAppLink> {
                               ),
                             ),
                           ),
-                                            
+
                           // // Bottom padding for home indicator
                           // SizedBox(
                           //     height:

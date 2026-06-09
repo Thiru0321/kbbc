@@ -1,7 +1,7 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:flutter/services.dart';
 import 'package:grouped_list/grouped_list.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/profilescreen/model.dart';
 
 import '../app/constant/asset_images.dart';
 import '../common/widget/svg_image.dart';

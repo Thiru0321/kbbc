@@ -1,9 +1,9 @@
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
-import 'package:wtlc/app/presentation/common/pages/item_click.dart';
-import 'package:wtlc/common/widget/custom_text.dart';
-import 'package:wtlc/profilescreen/model.dart';
-import 'package:wtlc/profilescreen/editprofile.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/app/presentation/common/pages/item_click.dart';
+import 'package:kbbc/common/widget/custom_text.dart';
+import 'package:kbbc/profilescreen/model.dart';
+import 'package:kbbc/profilescreen/editprofile.dart';
 import 'package:rxp2_common/data/datasources/deviceappfeature_datasource.dart';
 import '../app/constant/asset_images.dart';
 import '../common/widget/svg_image.dart';

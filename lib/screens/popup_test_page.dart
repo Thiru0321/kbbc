@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
-import 'package:wtlc/popup/popup.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
+import 'package:kbbc/popup/popup.dart';
 
 import '../new_ui/theme/app_assets.dart';
 

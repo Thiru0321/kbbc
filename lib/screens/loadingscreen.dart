@@ -1,8 +1,8 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:async';
 
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:wtlc/new_ui/theme/theme_service.dart';
+import 'package:kbbc/new_ui/theme/theme_service.dart';
 
 import '../popup/prograssive_dots.dart';
 

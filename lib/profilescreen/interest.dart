@@ -1,7 +1,7 @@
-import 'package:wtlc/app/constant/asset_images.dart';
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/profilescreen/model.dart';
 import '../bubble/selet_bubble.dart';
 import '../common/widget/svg_image.dart';
 import '../custom-widget-tabs.widget.dart';

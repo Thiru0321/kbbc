@@ -1,15 +1,15 @@
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/popup/popup.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/popup/popup.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/colors.dart';
+import 'package:kbbc/app/constant/colors.dart';
 import 'package:rxp2_common/rxcommon.dart';
 
 import '../../../../common/common_function/global_controller.dart';
 import '../../../constant/asset_images.dart';
 import '../../../constant/constant.dart';
 import '../pages/item_click.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 
 class ItemGame extends StatefulWidget {

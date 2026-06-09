@@ -1,4 +1,4 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:drift/drift.dart' as d;
 import 'dart:async';
 import 'package:firebase_auth/firebase_auth.dart';
@@ -7,8 +7,8 @@ import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:http/http.dart' as http;
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 import '../app/constant/deviceappfeatures.dart';
 import '../app/constant/strings.dart';
 import '../common/webview_error_helper.dart';

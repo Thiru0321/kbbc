@@ -1,12 +1,12 @@
 import 'package:drift/drift.dart' as d;
 import 'package:flutter/services.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
-import 'package:wtlc/app/constant/custom_text_style.dart';
-import 'package:wtlc/common/webview_error_helper.dart';
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
-import 'package:wtlc/custom-widget-tabs.widget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/app/constant/custom_text_style.dart';
+import 'package:kbbc/common/webview_error_helper.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/custom-widget-tabs.widget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 
 import '../../../../app_imports.dart';
 import '../../../../common/widget/svg_image.dart';
@@ -91,7 +91,6 @@ class _WebViewUrlState extends State<WebViewUrl> {
             // Reset flag before popping to ensure correct navigation back
             GlobalController.isBubblePage = false;
             safePop(context);
-            ;
           }
         },
         child: Stack(
@@ -137,7 +136,6 @@ class _WebViewUrlState extends State<WebViewUrl> {
                                         ),
                                         onPressed: () {
                                           safePop(context);
-                                          ;
                                         },
                                       ),
                                       Expanded(

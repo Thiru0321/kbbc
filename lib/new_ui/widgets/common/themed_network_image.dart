@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 
 /// A network image widget that falls back to the theme logo when the image fails to load.
 /// Use this anywhere you need to display dynamic images that might not be available.
@@ -28,10 +28,12 @@ class ThemedNetworkImage extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final fallbackLogo = AppColors.logoPath ?? AppColors.splashLogoPath ?? AppColors.defaultLogoPath;
-    
+    final fallbackLogo = AppColors.logoPath ??
+        AppColors.splashLogoPath ??
+        AppColors.defaultLogoPath;
+
     Widget imageWidget;
-    
+
     if (imageUrl == null || imageUrl!.isEmpty) {
       // No URL provided, show fallback
       imageWidget = _buildFallbackImage(fallbackLogo);
@@ -42,18 +44,18 @@ class ThemedNetworkImage extends StatelessWidget {
         height: height,
         fit: fit,
         placeholder: (context, url) => placeholder ?? _buildPlaceholder(),
-        errorWidget: (context, url, error) => 
+        errorWidget: (context, url, error) =>
             customErrorWidget ?? _buildFallbackImage(fallbackLogo),
       );
     }
-    
+
     if (borderRadius != null) {
       return ClipRRect(
         borderRadius: borderRadius!,
         child: imageWidget,
       );
     }
-    
+
     return imageWidget;
   }
 

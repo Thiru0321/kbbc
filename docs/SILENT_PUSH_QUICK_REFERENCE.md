@@ -82,7 +82,7 @@ Look for these logs in order:
 
 ```dart
 // 1. Import
-import 'package:wtlc/app/services/refresh_service.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
 import 'dart:async';
 
 // 2. Add variable

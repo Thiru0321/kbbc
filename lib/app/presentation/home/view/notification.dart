@@ -2,9 +2,9 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/asset_images.dart';
-import 'package:wtlc/app/constant/colors.dart';
-import 'package:wtlc/popup/popup.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
+import 'package:kbbc/app/constant/colors.dart';
+import 'package:kbbc/popup/popup.dart';
 import 'package:rxp2_common/rxcommon.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -20,7 +20,7 @@ import '../../common/common_function.dart';
 import '../../common/pages/inboxwebview.dart';
 import '../../common/widgets/textfield.dart';
 import 'inbox.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 
 /// CREATED BY: SIVAKUMAR CHIDAMBARAM
 /// DATE: 30-MAY-2023 02.45 AM IST

@@ -1,8 +1,8 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:drift/drift.dart' as d;
-import 'package:wtlc/common/widget/custom_text.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/common/widget/custom_text.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/profilescreen/model.dart';
 import '../app/constant/asset_images.dart';
 import '../common/widget/svg_image.dart';
 import '../custom-widget-tabs.widget.dart';

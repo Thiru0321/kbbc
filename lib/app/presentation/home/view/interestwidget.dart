@@ -6,7 +6,7 @@ import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:rxp2_common/rxcommon.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 import '../../../../common/rxp2appspecific.dart';
 import '../../../constant/colors.dart';
@@ -36,7 +36,7 @@ class _InterestListState extends State<InterestList> {
   Set<String> caps = {};
 
   _InterestListState(this.itemType, this.title);
-  
+
   // Helper method to safely access dynamic properties from ItemCompData
   String? _getProperty(dynamic item, String propertyName) {
     try {
@@ -226,8 +226,7 @@ class _InterestListState extends State<InterestList> {
 
                     return Column(children: <Widget>[
                       Padding(
-                        padding: EdgeInsets.only(
-                            left: 16, bottom: 8),
+                        padding: EdgeInsets.only(left: 16, bottom: 8),
                         child: Align(
                           alignment: Alignment.centerLeft,
                           child: filteredInterest.isEmpty
@@ -270,22 +269,41 @@ class _InterestListState extends State<InterestList> {
                                         final item = list[index];
                                         // Try to access properties that might exist on ItemCompData
                                         // Use dynamic access with null-aware operators
-                                        final description = _getProperty(item, 'description') ?? 
-                                                           _getProperty(item, 'itemDescription') ?? '';
-                                        final smartCode = _getProperty(item, 'smartCode') ?? '';
-                                        final isPrintable = _getProperty(item, 'isPrintable') ?? '';
-                                        final ticketCount = _getProperty(item, 'ticketCount') ?? 
-                                                           _getProperty(item, 'availableTicketsCount') ?? '';
-                                        final transactionDetailID = _getProperty(item, 'transactionDetailID') ?? 
-                                                                   _getProperty(item, 'transDetailID') ?? '';
-                                        final status = _getProperty(item, 'status') ?? '';
-                                        final actionType = _getProperty(item, 'actionType') ?? '';
-                                        final extCss = _getProperty(item, 'extCss') ?? '';
-                                        
+                                        final description =
+                                            _getProperty(item, 'description') ??
+                                                _getProperty(
+                                                    item, 'itemDescription') ??
+                                                '';
+                                        final smartCode =
+                                            _getProperty(item, 'smartCode') ??
+                                                '';
+                                        final isPrintable =
+                                            _getProperty(item, 'isPrintable') ??
+                                                '';
+                                        final ticketCount =
+                                            _getProperty(item, 'ticketCount') ??
+                                                _getProperty(item,
+                                                    'availableTicketsCount') ??
+                                                '';
+                                        final transactionDetailID =
+                                            _getProperty(item,
+                                                    'transactionDetailID') ??
+                                                _getProperty(
+                                                    item, 'transDetailID') ??
+                                                '';
+                                        final status =
+                                            _getProperty(item, 'status') ?? '';
+                                        final actionType =
+                                            _getProperty(item, 'actionType') ??
+                                                '';
+                                        final extCss =
+                                            _getProperty(item, 'extCss') ?? '';
+
                                         return ItemInterest(
                                             title: item.title,
                                             previewImagePath: item.imageURL!,
-                                            actionDescription: item.itemActionDescription!,
+                                            actionDescription:
+                                                item.itemActionDescription!,
                                             itemType: item.itemType!,
                                             sysId: item.venueSystemID!,
                                             transId: item.transactionID!,
@@ -294,7 +312,8 @@ class _InterestListState extends State<InterestList> {
                                             actionType: actionType,
                                             ticketCount: ticketCount,
                                             smartCode: smartCode,
-                                            transactionDetailID: transactionDetailID,
+                                            transactionDetailID:
+                                                transactionDetailID,
                                             isPrintable: isPrintable,
                                             status: status,
                                             extCss: extCss);

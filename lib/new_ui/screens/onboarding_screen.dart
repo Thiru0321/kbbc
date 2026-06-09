@@ -1,10 +1,10 @@
 import 'dart:math' as math;
 
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:wtlc/app/constant/asset_images.dart';
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/custom-widget-tabs.widget.dart';
-import 'package:wtlc/command_call.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/custom-widget-tabs.widget.dart';
+import 'package:kbbc/command_call.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_native_splash/flutter_native_splash.dart';
 import '../theme/theme.dart';
@@ -575,8 +575,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
 
   Widget _buildClubLogo() {
     // Use masthead logo path from theme (white logo for dark backgrounds)
-    final logoPath =
-        AppColors.mastheadLogoPath ?? BrandingAssets.wtlcWhiteLogo;
+    final logoPath = AppColors.mastheadLogoPath ?? BrandingAssets.wtlcWhiteLogo;
 
     return Center(
       child: AnimatedBuilder(

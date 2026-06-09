@@ -6,14 +6,14 @@ import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/foundation.dart' show kIsWeb;
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/colors.dart';
-import 'package:wtlc/app/constant/constant.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/popup/popup.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/app/constant/colors.dart';
+import 'package:kbbc/app/constant/constant.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/popup/popup.dart';
+import 'package:kbbc/profilescreen/model.dart';
 import 'package:secure_content/secure_content.dart';
-import 'package:wtlc/common/common_function/global_controller.dart';
-import 'package:wtlc/common/zxing_qr_code.dart';
+import 'package:kbbc/common/common_function/global_controller.dart';
+import 'package:kbbc/common/zxing_qr_code.dart';
 import 'package:rxp2_common/rxcommon.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 
@@ -257,8 +257,8 @@ class _MemberCardState extends State<MemberCard>
                                   valueListenable:
                                       GlobalController.activeTabIndex,
                                   builder: (context, activeIndex, child) {
-                                    final bool isProfileActive = activeIndex ==
-                                        _kWtlcProfileTabIndex;
+                                    final bool isProfileActive =
+                                        activeIndex == _kWtlcProfileTabIndex;
                                     final double box = 175.h;
                                     final String qrString =
                                         profile.qrData.toString();
@@ -284,9 +284,8 @@ class _MemberCardState extends State<MemberCard>
                                     if (useAndroidSecure) {
                                       return AndroidSecureWidget(
                                         isSecure: true,
-                                        builder:
-                                            (context, onInit, onDispose) =>
-                                                whiteBox,
+                                        builder: (context, onInit, onDispose) =>
+                                            whiteBox,
                                         overlayWidgetBuilder: (context) =>
                                             BackdropFilter(
                                           filter: ui.ImageFilter.blur(

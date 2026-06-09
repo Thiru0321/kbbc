@@ -1,10 +1,10 @@
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 import 'package:rxp2_common/data/datasources/deviceappfeature_datasource.dart';
-import 'package:wtlc/app/constant/asset_images.dart';
-import 'package:wtlc/app/constant/colors.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
+import 'package:kbbc/app/constant/colors.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/profilescreen/model.dart';
 import '../app/constant/deviceappfeatures.dart';
 import '../app/presentation/common/pages/item_click.dart';
 import '../app/presentation/common/pages/webview.dart';

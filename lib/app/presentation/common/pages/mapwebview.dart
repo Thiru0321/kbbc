@@ -1,8 +1,8 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
-import 'package:wtlc/app/constant/custom_text_style.dart';
-import 'package:wtlc/common/webview_error_helper.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/app/constant/custom_text_style.dart';
+import 'package:kbbc/common/webview_error_helper.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 import '../../../../app_imports.dart';
 
 class MyWebView extends StatefulWidget {

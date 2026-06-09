@@ -6,11 +6,11 @@ import 'package:flutter/services.dart';
 
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_zxing/flutter_zxing.dart';
-import 'package:wtlc/common/zxing_qr_code.dart';
+import 'package:kbbc/common/zxing_qr_code.dart';
 import 'package:rxp2_common/rxcommon.dart';
 import 'package:screen_protector/screen_protector.dart';
 import 'package:wallet_flow/wallet_flow.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
 
 import '../../../app/constant/asset_images.dart';
 import '../../../app/constant/constant.dart';

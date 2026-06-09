@@ -2,7 +2,7 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
 
 import '../../app/constant/asset_images.dart';
 import '../../app/constant/colors.dart';
@@ -274,7 +274,8 @@ Future<void> showUpgradeDialog(
         showTheDialog(
           key: dialogKey ?? const Key('upgrader_alert_dialog'),
           context: context,
-          title: '${await RXP2AppSpecific.getSystemName()}\nrequires an update to continue',
+          title:
+              '${await RXP2AppSpecific.getSystemName()}\nrequires an update to continue',
           message: updateMessage.toString(),
           barrierDismissible: barrierDismissible,
         );

@@ -1,4 +1,4 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:flutter/services.dart';
 import '../../../../common/widget/custom_text.dart';
 import '../../../../common/widget/svg_image.dart';
@@ -11,7 +11,7 @@ import '../../../constant/strings.dart';
 import '../appbar/appbarnone.dart';
 import '../appbar/item_appbar_largeheader.dart';
 import '../appbar/item_appbar_smallheader.dart';
-import 'package:wtlc/app/utils/wallet_utils.dart';
+import 'package:kbbc/app/utils/wallet_utils.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 
 bool _isShowPopup = false;

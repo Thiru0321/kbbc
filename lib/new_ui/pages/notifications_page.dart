@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:wtlc/app/utils/tap_debouncer.dart';
-import 'package:wtlc/app/services/refresh_service.dart';
+import 'package:kbbc/app/utils/tap_debouncer.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
 import 'package:timeago/timeago.dart' as timeago;
 import '../../app/constant/asset_images.dart';
 import '../../app/constant/deviceappfeatures.dart';
@@ -267,16 +267,17 @@ class _NotificationsPageState extends State<NotificationsPage> {
           Expanded(
             child: isLoading
                 ? Center(
-                  child: Platform.isAndroid
-                      ?  CircularProgressIndicator(
-                          backgroundColor: Color.fromARGB(42, 255, 255, 255),
-                          valueColor: AlwaysStoppedAnimation<Color>(AppColors.primary),
-                        )
-                      : CupertinoActivityIndicator(
-                          radius: 14,
-                          color: ThemeColors.primaryColor,
-                        ),
-                )
+                    child: Platform.isAndroid
+                        ? CircularProgressIndicator(
+                            backgroundColor: Color.fromARGB(42, 255, 255, 255),
+                            valueColor: AlwaysStoppedAnimation<Color>(
+                                AppColors.primary),
+                          )
+                        : CupertinoActivityIndicator(
+                            radius: 14,
+                            color: ThemeColors.primaryColor,
+                          ),
+                  )
                 : notifications.isEmpty
                     ? _buildEmptyState()
                     : _buildNotificationsList(),

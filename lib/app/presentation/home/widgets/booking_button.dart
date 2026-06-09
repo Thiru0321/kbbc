@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:wtlc/app/presentation/common/pages/webview.dart';
-import 'package:wtlc/app/presentation/registration/common_registration.dart';
-import 'package:wtlc/common/rxp2appspecific.dart';
+import 'package:kbbc/app/presentation/common/pages/webview.dart';
+import 'package:kbbc/app/presentation/registration/common_registration.dart';
+import 'package:kbbc/common/rxp2appspecific.dart';
 import 'package:rxp2_common/rxcommon.dart';
 import '../../../../persistentBottomNavigationBar/persistent_tab_view.dart';
 import '../../common/pages/item_click.dart' show showEmailOrderPopup;
@@ -54,7 +54,13 @@ class BookingButton extends StatelessWidget {
     }
 
     final updateInfoString = await RXP2AppSpecific.frameUpdateInfoJSCode(
-      '', '', '', '', '', '', '',
+      '',
+      '',
+      '',
+      '',
+      '',
+      '',
+      '',
     );
 
     if (requiresEmailCheck) {
@@ -68,9 +74,7 @@ class BookingButton extends StatelessWidget {
           config.url,
           config.title,
           updateInfoString,
-          onUpdate: onEmailUpdate != null 
-              ? (e) => onEmailUpdate!(e) 
-              : (_) {},
+          onUpdate: onEmailUpdate != null ? (e) => onEmailUpdate!(e) : (_) {},
           onClose: onClose ?? () {},
         );
         return;
@@ -126,10 +130,10 @@ class BookingConfigParser {
     Map<String, dynamic> subsystem,
   ) {
     final configs = <BookingConfig>[];
-    
+
     final bookingTypes = [
       'FnBOrdering',
-      'EventBooking', 
+      'EventBooking',
       'ResortBooking',
       'TableBooking',
       'TransportBooking',

@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:wtlc/new_ui/theme/theme.dart';
+import 'package:kbbc/new_ui/theme/theme.dart';
 
 class ItemQuickView extends StatefulWidget {
   final String title;

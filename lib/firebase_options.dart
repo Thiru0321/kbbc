@@ -63,8 +63,10 @@ class DefaultFirebaseOptions {
     messagingSenderId: '609031357634',
     projectId: 'wtlc-6f8af',
     storageBucket: 'wtlc-6f8af.firebasestorage.app',
-    androidClientId: '609031357634-00i685g26icj6efa73lkso17j04cjm2h.apps.googleusercontent.com',
-    iosClientId: '609031357634-snqdt5sur51eikd1k5c928vtj42lqsu4.apps.googleusercontent.com',
-    iosBundleId: 'net.redeemx.patron.wtlc',
+    androidClientId:
+        '609031357634-00i685g26icj6efa73lkso17j04cjm2h.apps.googleusercontent.com',
+    iosClientId:
+        '609031357634-snqdt5sur51eikd1k5c928vtj42lqsu4.apps.googleusercontent.com',
+    iosBundleId: 'net.redeemx.patron.kbbc',
   );
 }

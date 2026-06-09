@@ -6,7 +6,7 @@ Flutter patron app project.
 ## IOS V1.0.0 B1
 1. WTLC club app with new theme layout
 2. Desktop name as WESTS
-3. RBase link as cua.rxcx.au
+3. RBase link as cya.rxcx.au
 4. NunitoSans font family used - Google font
 
 ## IOS V1.0.0 B2

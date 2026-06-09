@@ -1,8 +1,8 @@
 import 'dart:async';
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/common/widget/custom_text.dart';
-import 'package:wtlc/custom-widget-tabs.widget.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/common/widget/custom_text.dart';
+import 'package:kbbc/custom-widget-tabs.widget.dart';
 import 'package:carousel_slider/carousel_slider.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import '../app/constant/asset_images.dart';

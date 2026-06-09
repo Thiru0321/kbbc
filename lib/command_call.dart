@@ -1,4 +1,4 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:geolocator/geolocator.dart';
 // import 'package:rxp2_beacon/flutter_beacon.dart';
 import 'package:rxp2_common/data/datasources/balancecheck.dart';
@@ -15,8 +15,8 @@ import 'package:rxp2_common/data/datasources/pointtransfer.dart';
 import 'package:rxp2_common/data/datasources/profileupdate.dart';
 import 'package:rxp2_common/data/datasources/sharelink.dart';
 import 'package:rxp2_common/data/datasources/tierDistance.dart';
-import 'package:wtlc/app/constant/strings.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/app/constant/strings.dart';
+import 'package:kbbc/profilescreen/model.dart';
 import 'app/constant/deviceappfeatures.dart';
 import 'bubble/selet_bubble.dart';
 import 'main.dart';
@@ -292,7 +292,8 @@ class CommandCall {
     return isSuccess;
   }
 
-  get871requestdata(Map<String, dynamic> registerReqData) async {
+  Future<Map<String, dynamic>> get871requestdata(
+      Map<String, dynamic> registerReqData) async {
     final RegisterSourceImpl reg = RegisterSourceImpl();
     final result = await reg.getregisterauth(registerReqData);
     return result;
@@ -306,7 +307,8 @@ class CommandCall {
     return result;
   }
 
-  get401requestdata(Map<String, dynamic> registerReqData) async {
+  Future<Map<String, dynamic>> get401requestdata(
+      Map<String, dynamic> registerReqData) async {
     final ShareLinkDataSourceImpl shareLink = ShareLinkDataSourceImpl();
     Map<String, dynamic> requestData = {
       'appSpecificVersion': await RXP2AppSpecific.getAppSpecificVersion(),
@@ -331,7 +333,7 @@ class CommandCall {
     return result;
   }
 
-  static get720requestdata() async {
+  static Future<Map<String, dynamic>> get720requestdata() async {
     Map<String, dynamic> requestData = {
       'appSpecificVersion': await RXP2AppSpecific.getAppSpecificVersion(),
       'appSpecificBuild': await RXP2AppSpecific.getAppSpecificBuild(),
@@ -347,7 +349,7 @@ class CommandCall {
     return result;
   }
 
-  static getWallet() async {
+  static Future<void> getWallet() async {
     var res = await Common.deviceConfigTable.getDeviceConfigData();
     String? subSys = res.map((e) => e.patronWalletTypesData).join();
 
@@ -369,7 +371,7 @@ class CommandCall {
     }
   }
 
-  static get725requestdata() async {
+  static Future<Map<String, dynamic>> get725requestdata() async {
     Map<String, dynamic> requestData = {
       'appSpecificVersion': await RXP2AppSpecific.getAppSpecificVersion(),
       'appSpecificBuild': await RXP2AppSpecific.getAppSpecificBuild(),
@@ -385,7 +387,8 @@ class CommandCall {
     return result;
   }
 
-  static get205requestdata(Map<String, dynamic> inputData) async {
+  static Future<Map<String, dynamic>> get205requestdata(
+      Map<String, dynamic> inputData) async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     var memberId = (prefs.getString('memberID') ?? '');
     String memberID = memberId;
@@ -408,7 +411,8 @@ class CommandCall {
     return result;
   }
 
-  static get206requestdata(Map<String, dynamic> inputData) async {
+  static Future<Map<String, dynamic>> get206requestdata(
+      Map<String, dynamic> inputData) async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     var memberID = (prefs.getString('memberID') ?? '');
     String memberId = memberID;
@@ -428,7 +432,8 @@ class CommandCall {
     return result;
   }
 
-  static get407requestdata(Map<String, dynamic> inputData) async {
+  static Future<Map<String, dynamic>> get407requestdata(
+      Map<String, dynamic> inputData) async {
     SharedPreferences prefs = await SharedPreferences.getInstance();
     var memberID = (prefs.getString('memberID') ?? '');
     var accountID = (prefs.getString('memberID') ?? '');
@@ -462,7 +467,8 @@ class CommandCall {
     return result;
   }
 
-  static get727requestdata(Map<String, dynamic> inputData) async {
+  static Future<Map<String, dynamic>> get727requestdata(
+      Map<String, dynamic> inputData) async {
     // String pin = inputData['pin'];
 
     Map<String, dynamic> requestData = {

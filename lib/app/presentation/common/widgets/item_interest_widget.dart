@@ -1,9 +1,9 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
-import 'package:wtlc/popup_browser.dart';
-import 'package:wtlc/popup_reward.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
-import 'package:wtlc/app/presentation/common/pages/quickViewClick.dart';
+import 'package:kbbc/popup_browser.dart';
+import 'package:kbbc/popup_reward.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/app/presentation/common/pages/quickViewClick.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import '../../../../common/widget/svg_image.dart';
 import '../../../../persistentBottomNavigationBar/persistent_tab_view.dart';

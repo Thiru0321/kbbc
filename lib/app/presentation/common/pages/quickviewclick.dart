@@ -1,6 +1,6 @@
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 import '../../../../app_imports.dart';
 import '../../../../bubble/loginbyData.dart';
 import '../../../../bubble/selet_bubble.dart';

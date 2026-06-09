@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:flutter_zxing/flutter_zxing.dart';
-import 'package:wtlc/common/zxing_qr_code.dart';
+import 'package:kbbc/common/zxing_qr_code.dart';
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
 import '../../theme/theme.dart';
 
 /// Helper function to check if URL is valid for image loading

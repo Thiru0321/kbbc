@@ -1,19 +1,19 @@
 import 'dart:ui';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/services.dart';
-import 'package:wtlc/app/presentation/common/pages/pdfviewer.dart';
-import 'package:wtlc/app/presentation/facilities/myrewards.dart';
-import 'package:wtlc/app/presentation/registration/common_registration.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
-import 'package:wtlc/app_imports.dart';
-import 'package:wtlc/common/common_function/global_controller.dart';
-import 'package:wtlc/common/rxp2appspecific.dart';
-import 'package:wtlc/popup/popup.dart';
+import 'package:kbbc/app/presentation/common/pages/pdfviewer.dart';
+import 'package:kbbc/app/presentation/facilities/myrewards.dart';
+import 'package:kbbc/app/presentation/registration/common_registration.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
+import 'package:kbbc/app_imports.dart';
+import 'package:kbbc/common/common_function/global_controller.dart';
+import 'package:kbbc/common/rxp2appspecific.dart';
+import 'package:kbbc/popup/popup.dart';
 import 'package:flutter/material.dart';
-import 'package:wtlc/app/presentation/common/pages/webview.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/app/presentation/common/pages/webview.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../../../bubble/loginbyData.dart';
@@ -492,15 +492,12 @@ Future<void> handleClickItem(
             await RXP2AppSpecific.getSystemName(), "No Data Available");
       }
     } else {
-     final String errCode =
-          result['errorCode']?.toString().trim() ?? '';
+      final String errCode = result['errorCode']?.toString().trim() ?? '';
 
-     if (errCode.isEmpty) {
+      if (errCode.isEmpty) {
         if (!context.mounted) return;
-        PopUpWidgets.iosStylePopup(
-            context,
-            await RXP2AppSpecific.getSystemName(),
-            "No Data Available");
+        PopUpWidgets.iosStylePopup(context,
+            await RXP2AppSpecific.getSystemName(), "No Data Available");
       } else if (errCode == '100') {
         if (!context.mounted) return;
         PersistentNavBarNavigator.pushNewScreen(
@@ -518,13 +515,10 @@ Future<void> handleClickItem(
         );
       } else {
         String errorMessage =
-            await Common.messageTable
-                .getMessagesByCode(errCode);
+            await Common.messageTable.getMessagesByCode(errCode);
         if (!context.mounted) return;
         PopUpWidgets.iosStylePopup(
-            context,
-            await RXP2AppSpecific.getSystemName(),
-            errorMessage);
+            context, await RXP2AppSpecific.getSystemName(), errorMessage);
       }
     }
   }

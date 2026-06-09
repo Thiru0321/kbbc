@@ -1,4 +1,4 @@
-// package net.redeemx.patron.wtlc
+// package net.redeemx.patron.kbbc
 
 // import android.provider.Settings
 // import io.flutter.embedding.android.FlutterActivity
@@ -31,7 +31,7 @@
 // }
 
 
-package net.redeemx.patron.wtlc
+package net.redeemx.patron.kbbc
 
 import android.content.Context
 import android.content.Intent

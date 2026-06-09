@@ -1,9 +1,9 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/asset_images.dart';
-import 'package:wtlc/app/constant/colors.dart';
-import 'package:wtlc/popup/popup.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
+import 'package:kbbc/app/constant/colors.dart';
+import 'package:kbbc/popup/popup.dart';
 import 'package:rxp2_common/rxcommon.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 import 'package:url_launcher/url_launcher.dart';

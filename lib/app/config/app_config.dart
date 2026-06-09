@@ -118,6 +118,6 @@ class FirebaseConfig {
 
   static const String iosBundleId = String.fromEnvironment(
     'FIREBASE_IOS_BUNDLE_ID',
-    defaultValue: 'net.redeemx.patron.wtlc',
+    defaultValue: 'net.redeemx.patron.kbbc',
   );
 }

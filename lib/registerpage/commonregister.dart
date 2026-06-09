@@ -2,7 +2,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
 import 'package:rxp2_common/data/datasources/deviceappfeature_datasource.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 import '../app/constant/custom_text_style.dart';
 import '../app_imports.dart';
 import '../common/webview_error_helper.dart';
@@ -356,12 +356,12 @@ class _CommonregisterState extends State<Commonregister>
         .sendSignInLinkToEmail(
             email: _userEmail,
             actionCodeSettings: ActionCodeSettings(
-              url: "https://cua.rxcx.au",
+              url: "https://cya.rxcx.au",
               handleCodeInApp: true,
-              androidPackageName: "net.redeemx.patron.wtlc",
+              androidPackageName: "net.redeemx.patron.kbbc",
               androidMinimumVersion: "1",
-              linkDomain: "cua.rxcx.au",
-              iOSBundleId: "net.redeemx.patron.wtlc",
+              linkDomain: "cya.rxcx.au",
+              iOSBundleId: "net.redeemx.patron.kbbc",
               androidInstallApp: false,
             ))
         .then((value) {
@@ -818,6 +818,7 @@ class _CommonregisterState extends State<Commonregister>
                           return NavigationActionPolicy.CANCEL;
                         }
                       }
+                      return null;
                     },
                   ),
                 ),

@@ -1,11 +1,11 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
-import 'package:wtlc/common/webview_error_helper.dart';
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
-import 'package:wtlc/app/presentation/common/pages/mapwebview.dart';
-import 'package:wtlc/app/presentation/common/pages/quickviewclick.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/common/webview_error_helper.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/app/presentation/common/pages/mapwebview.dart';
+import 'package:kbbc/app/presentation/common/pages/quickviewclick.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 
 import '../../../../app_imports.dart';
 import '../../../../custom-widget-tabs.widget.dart';

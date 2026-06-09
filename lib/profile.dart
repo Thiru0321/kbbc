@@ -1,19 +1,19 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:async';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/presentation/common/widgets/textfield.dart';
-import 'package:wtlc/new_ui/theme/theme_service.dart';
-import 'package:wtlc/new_ui/widgets/header/app_header.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/profilescreen/card.dart';
-import 'package:wtlc/profilescreen/membership.dart';
-import 'package:wtlc/profilescreen/model.dart';
-import 'package:wtlc/profilescreen/nextier.dart';
-import 'package:wtlc/profilescreen/pointcard.dart';
-import 'package:wtlc/profilescreen/pointvalidity.dart';
-import 'package:wtlc/profilescreen/prefrencesstatic.dart';
-import 'package:wtlc/profilescreen/profileheader.dart';
-import 'package:wtlc/profilescreen/profilequick.dart';
+import 'package:kbbc/app/presentation/common/widgets/textfield.dart';
+import 'package:kbbc/new_ui/theme/theme_service.dart';
+import 'package:kbbc/new_ui/widgets/header/app_header.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/profilescreen/card.dart';
+import 'package:kbbc/profilescreen/membership.dart';
+import 'package:kbbc/profilescreen/model.dart';
+import 'package:kbbc/profilescreen/nextier.dart';
+import 'package:kbbc/profilescreen/pointcard.dart';
+import 'package:kbbc/profilescreen/pointvalidity.dart';
+import 'package:kbbc/profilescreen/prefrencesstatic.dart';
+import 'package:kbbc/profilescreen/profileheader.dart';
+import 'package:kbbc/profilescreen/profilequick.dart';
 import 'app/constant/asset_images.dart';
 import 'app/constant/deviceappfeatures.dart';
 
@@ -84,7 +84,7 @@ class _ProfilePageState extends State<ProfilePage> {
     super.initState();
   }
 
-  checkReRegister() async {
+  Future<void> checkReRegister() async {
     bool userTable = await Common.userInfoTable.isRegistered();
     if (!userTable) {
       redirectToRegisterPage(context);

@@ -1,10 +1,10 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:wtlc/custom-widget-tabs.widget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
-import 'package:wtlc/new_ui/theme/theme.dart';
-import 'package:wtlc/new_ui/widgets/popups/qr_code_popup.dart';
-import 'package:wtlc/app/utils/wallet_utils.dart';
+import 'package:kbbc/custom-widget-tabs.widget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/new_ui/theme/theme.dart';
+import 'package:kbbc/new_ui/widgets/popups/qr_code_popup.dart';
+import 'package:kbbc/app/utils/wallet_utils.dart';
 
 import '../app/constant/strings.dart';
 import '../app/presentation/registration/common_registration.dart';
@@ -142,7 +142,7 @@ class _CustomNavBarWidgetState extends State<CustomNavBarWidget> {
         children: [
           // === QR BUTTON (hovering over the notch) ===
           // Positioned relative to navbar shape so they move together
-         
+
           // === QR BUTTON (hovering over the notch) ===
           Positioned(
             bottom: navBarHeight - (qrSize / 3),

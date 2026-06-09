@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:rxp2_common/lib.dart';
 import 'package:shimmer/shimmer.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 
 import '../../../constant/colors.dart';
 import '../../common/widgets/item_interest_widget.dart';

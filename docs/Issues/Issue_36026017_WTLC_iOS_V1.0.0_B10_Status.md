@@ -121,7 +121,7 @@ In the non-registered + Home case (`browserViewItemtype` is empty), `performBrow
 
 ## 5. [36026322] My Profile deeplink – Loading long time
 
-**Reported:** Open app via “My Profile” deeplink (e.g. [https://cua.rxcx.au/pkEh](https://cua.rxcx.au/pkEh)) → Home shows with loading 15+ minutes. Expected: open to My Profile (member) or Member Registration (non-register).
+**Reported:** Open app via “My Profile” deeplink (e.g. [https://cya.rxcx.au/pkEh](https://cya.rxcx.au/pkEh)) → Home shows with loading 15+ minutes. Expected: open to My Profile (member) or Member Registration (non-register).
 
 **Issue exists?** **Yes** – partially fixed.
 **Resolved?** **Partial.**

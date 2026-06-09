@@ -1,8 +1,8 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter_cache_manager/flutter_cache_manager.dart';
-import 'package:wtlc/registerpage/browserviewwidget.dart';
-import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
+import 'package:kbbc/registerpage/browserviewwidget.dart';
+import 'package:kbbc/persistentBottomNavigationBar/persistent_tab_view.dart';
 import '../pages/item_click.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 

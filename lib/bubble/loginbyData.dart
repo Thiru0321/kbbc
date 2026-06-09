@@ -1,12 +1,12 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:math';
 import 'dart:ui';
-import 'package:wtlc/app/constant/strings.dart';
+import 'package:kbbc/app/constant/strings.dart';
 import 'package:drift/drift.dart' as d;
 import 'package:flutter/services.dart';
 import 'package:local_auth/local_auth.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
-import 'package:wtlc/new_ui/theme/app_typography.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_typography.dart';
 import 'package:keyboard_actions/keyboard_actions.dart';
 import '../app/presentation/common/widgets/textfield.dart';
 import '../custom-widget-tabs.widget.dart';

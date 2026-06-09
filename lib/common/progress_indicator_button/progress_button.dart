@@ -1,6 +1,6 @@
 library;
 
-import 'package:wtlc/common/progress_indicator_button/button_stagger_animation.dart';
+import 'package:kbbc/common/progress_indicator_button/button_stagger_animation.dart';
 import 'package:flutter/material.dart';
 
 class ProgressButton extends StatefulWidget {

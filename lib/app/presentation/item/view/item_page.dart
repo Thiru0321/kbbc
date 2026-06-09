@@ -1,13 +1,13 @@
 import 'dart:async';
 import 'dart:ui';
 import 'package:flutter/cupertino.dart';
-import 'package:wtlc/app/utils/safe_pop.dart';
-import 'package:wtlc/popup/popup.dart';
+import 'package:kbbc/app/utils/safe_pop.dart';
+import 'package:kbbc/popup/popup.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/app/constant/colors.dart';
-import 'package:wtlc/app/services/refresh_service.dart';
+import 'package:kbbc/app/constant/colors.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
 import 'package:rxp2_common/rxcommon.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import '../../../../command_call.dart';
@@ -215,8 +215,7 @@ class _ItemListState extends State<ItemList> {
       }
       if (!online) {
         if (itemType == ITEM_PROMOTION && mounted) {
-          errorMessage =
-              await Common.messageTable.getMessagesByCode('100');
+          errorMessage = await Common.messageTable.getMessagesByCode('100');
           if (mounted) setState(() {});
         }
         debugPrint(
@@ -1323,9 +1322,8 @@ class _ItemListState extends State<ItemList> {
                               final bytes = base64.decode(tagsB64);
                               final compTagsJsonData =
                                   jsonDecode(utf8.decode(bytes));
-                              List<String> interestList =
-                                  List<String>.from(
-                                      compTagsJsonData["Interest"]);
+                              List<String> interestList = List<String>.from(
+                                  compTagsJsonData["Interest"]);
                               interestList.sort();
                               selectedInterest.sort();
                               for (var tagData in interestList) {
@@ -1407,12 +1405,10 @@ class _ItemListState extends State<ItemList> {
                                     (item) => favouritesList.contains(item));
                                 favouritesList =
                                     Set.of(favouritesList).toList();
-                                promotionList =
-                                    Set.of(promotionList).toList();
+                                promotionList = Set.of(promotionList).toList();
                               } else {
                                 promotionList.addAll(filteredDataSource);
-                                promotionList =
-                                    Set.of(promotionList).toList();
+                                promotionList = Set.of(promotionList).toList();
                               }
                             }
 

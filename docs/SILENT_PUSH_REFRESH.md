@@ -156,7 +156,7 @@ Follow these steps to add silent push support to any page:
 #### Step 1: Import RefreshService
 
 ```dart
-import 'package:wtlc/app/services/refresh_service.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
 import 'dart:async';
 ```
 
@@ -466,7 +466,7 @@ Look for these console logs:
 ```dart
 // test/silent_push_test.dart
 import 'package:flutter_test/flutter_test.dart';
-import 'package:wtlc/app/services/refresh_service.dart';
+import 'package:kbbc/app/services/refresh_service.dart';
 
 void main() {
   group('RefreshService', () {

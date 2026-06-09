@@ -1,19 +1,19 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:async';
 import 'dart:ui';
 
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:wtlc/app/constant/strings.dart';
-import 'package:wtlc/new_ui/new_ui.dart';
-import 'package:wtlc/popup/points_transfer.dart';
-import 'package:wtlc/popup/sendapplinkSuccess.dart';
-import 'package:wtlc/popup/sendapplinkpop.dart';
-import 'package:wtlc/popup/sharelink.dart';
-import 'package:wtlc/popup/sharelinksuccess.dart';
+import 'package:kbbc/app/constant/strings.dart';
+import 'package:kbbc/new_ui/new_ui.dart';
+import 'package:kbbc/popup/points_transfer.dart';
+import 'package:kbbc/popup/sendapplinkSuccess.dart';
+import 'package:kbbc/popup/sendapplinkpop.dart';
+import 'package:kbbc/popup/sharelink.dart';
+import 'package:kbbc/popup/sharelinksuccess.dart';
 import 'package:flutter_zxing/flutter_zxing.dart';
-import 'package:wtlc/common/zxing_qr_code.dart';
+import 'package:kbbc/common/zxing_qr_code.dart';
 import 'package:screen_protector/screen_protector.dart';
 
 import '../app/constant/asset_images.dart';
@@ -150,61 +150,61 @@ class PopUpWidgets {
         builder: (BuildContext context) {
           showHtmlPagePopUp = context;
           return Dialog(
-          backgroundColor: Colors.transparent,
+            backgroundColor: Colors.transparent,
 
-          insetPadding: const EdgeInsets.only(
-              top: 56.0, left: 20, right: 20, bottom: 100),
-          // shape: RoundedRectangleBorder(
-          //   borderRadius: BorderRadius.circular(16.0),
-          // ),
+            insetPadding: const EdgeInsets.only(
+                top: 56.0, left: 20, right: 20, bottom: 100),
+            // shape: RoundedRectangleBorder(
+            //   borderRadius: BorderRadius.circular(16.0),
+            // ),
 
-          child: Container(
-            decoration: BoxDecoration(
-              color: Colors.white,
-              borderRadius: const BorderRadius.all(
-                Radius.circular(10),
-              ),
-              border: Border.all(
-                color: ThemeColors.borderColor, // Set the border color
-                width: 7.0, // Set the border width
-              ),
-            ),
-            child: Stack(
-              children: [
-                // PDFViewer content
-                // PDFViewerCachedFromUrl(url: url, title: title),
-                PopUpBrowserViewWidget(
-                  title: title,
-                  htmlData: patronAuthData,
-                  hideStatus: false,
-                  previewImagePath: previewImagePath,
-                  transId: transId,
-                  itemType: itemType,
-                  updateInfoString: "",
+            child: Container(
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: const BorderRadius.all(
+                  Radius.circular(10),
                 ),
-
-                // Close button in the top-right corner
-                Positioned(
-                  top: 8.0,
-                  right: 8.0,
-                  child: IconButton(
-                    highlightColor: Colors.transparent,
-                    splashColor: Colors.transparent,
-                    icon: svgPicture(
-                      assetPath: DefaulImage.gameClose,
-                      color: ThemeColors.secondaryColor,
-                      height: 30.w,
-                      fit: BoxFit.contain,
-                    ),
-                    onPressed: () async {
-                      Navigator.of(context, rootNavigator: true).pop();
-                    },
+                border: Border.all(
+                  color: ThemeColors.borderColor, // Set the border color
+                  width: 7.0, // Set the border width
+                ),
+              ),
+              child: Stack(
+                children: [
+                  // PDFViewer content
+                  // PDFViewerCachedFromUrl(url: url, title: title),
+                  PopUpBrowserViewWidget(
+                    title: title,
+                    htmlData: patronAuthData,
+                    hideStatus: false,
+                    previewImagePath: previewImagePath,
+                    transId: transId,
+                    itemType: itemType,
+                    updateInfoString: "",
                   ),
-                ),
-              ],
+
+                  // Close button in the top-right corner
+                  Positioned(
+                    top: 8.0,
+                    right: 8.0,
+                    child: IconButton(
+                      highlightColor: Colors.transparent,
+                      splashColor: Colors.transparent,
+                      icon: svgPicture(
+                        assetPath: DefaulImage.gameClose,
+                        color: ThemeColors.secondaryColor,
+                        height: 30.w,
+                        fit: BoxFit.contain,
+                      ),
+                      onPressed: () async {
+                        Navigator.of(context, rootNavigator: true).pop();
+                      },
+                    ),
+                  ),
+                ],
+              ),
             ),
-          ),
-        );
+          );
         },
       );
     });
@@ -485,167 +485,170 @@ class PopUpWidgets {
         builder: (BuildContext context) {
           beaconPopUpContext = context;
           return StatefulBuilder(
-          builder: (BuildContext context, StateSetter setState) {
-            return Center(
-              child: Padding(
-                padding: EdgeInsets.only(left: 15.w, right: 15.w),
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  crossAxisAlignment: CrossAxisAlignment.end,
-                  children: [
-                    GestureDetector(
-                      onTap: cancel,
-                      child: Stack(
-                        alignment: Alignment.center,
-                        children: [
-                          Icon(Icons.close, size: 28.w, color: Colors.white),
-                          Container(
-                            color: const Color.fromARGB(0, 0, 0, 0),
-                            height: 50.w,
-                            width: 40.w,
-                          ),
-                        ],
-                      ),
-                    ),
-                    SizedBox(
-                      // height: MediaQuery.of(context).size.height * 0.5,
-                      child: ClipRRect(
-                        borderRadius: const BorderRadius.only(
-                          topLeft: Radius.circular(25),
-                          bottomLeft: Radius.circular(25),
-                          bottomRight: Radius.circular(25),
+            builder: (BuildContext context, StateSetter setState) {
+              return Center(
+                child: Padding(
+                  padding: EdgeInsets.only(left: 15.w, right: 15.w),
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      GestureDetector(
+                        onTap: cancel,
+                        child: Stack(
+                          alignment: Alignment.center,
+                          children: [
+                            Icon(Icons.close, size: 28.w, color: Colors.white),
+                            Container(
+                              color: const Color.fromARGB(0, 0, 0, 0),
+                              height: 50.w,
+                              width: 40.w,
+                            ),
+                          ],
                         ),
-                        child: ClipRect(
-                          child: BackdropFilter(
-                            filter:
-                                ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
-                            child: Container(
-                              width: double.infinity,
-                              decoration: BoxDecoration(
-                                color: ThemeColors.primaryColor
-                                    .withValues(alpha: 0.5),
-                                border: Border.all(
-                                  color: ThemeColors.borderColor,
-                                  width: 3.0,
-                                ),
-                                borderRadius: const BorderRadius.only(
-                                  topLeft: Radius.circular(25),
-                                  bottomLeft: Radius.circular(25),
-                                  bottomRight: Radius.circular(25),
-                                ),
-                              ),
-                              child: Column(
-                                mainAxisAlignment:
-                                    MainAxisAlignment.spaceBetween,
-                                children: [
-                                  Padding(
-                                    padding: EdgeInsets.only(
-                                      top: 20.h,
-                                      bottom: 10.h,
-                                      left: 13.h,
-                                      right: 12.h,
-                                    ),
-                                    child: Text(
-                                      titleFormattedContent
-                                          .toString()
-                                          .replaceAll('[', '')
-                                          .replaceAll(']', '')
-                                          .replaceAll(', ', ''),
-                                      textScaler: const TextScaler.linear(1.0),
-                                      textAlign: TextAlign.center,
-                                      style: TextStyle(
-                                        decoration: TextDecoration.none,
-                                        fontFamily: Constant.fontFamily,
-                                        fontSize: 20.sp,
-                                        fontVariations: const [
-                                          FontVariation('wght', 700)
-                                        ],
-                                        color: const Color.fromARGB(
-                                            255, 255, 255, 255),
-                                      ),
-                                      maxLines: 2,
-                                    ),
+                      ),
+                      SizedBox(
+                        // height: MediaQuery.of(context).size.height * 0.5,
+                        child: ClipRRect(
+                          borderRadius: const BorderRadius.only(
+                            topLeft: Radius.circular(25),
+                            bottomLeft: Radius.circular(25),
+                            bottomRight: Radius.circular(25),
+                          ),
+                          child: ClipRect(
+                            child: BackdropFilter(
+                              filter:
+                                  ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
+                              child: Container(
+                                width: double.infinity,
+                                decoration: BoxDecoration(
+                                  color: ThemeColors.primaryColor
+                                      .withValues(alpha: 0.5),
+                                  border: Border.all(
+                                    color: ThemeColors.borderColor,
+                                    width: 3.0,
                                   ),
-                                  Padding(
+                                  borderRadius: const BorderRadius.only(
+                                    topLeft: Radius.circular(25),
+                                    bottomLeft: Radius.circular(25),
+                                    bottomRight: Radius.circular(25),
+                                  ),
+                                ),
+                                child: Column(
+                                  mainAxisAlignment:
+                                      MainAxisAlignment.spaceBetween,
+                                  children: [
+                                    Padding(
                                       padding: EdgeInsets.only(
-                                        top: 10.w,
-                                        left: 20.w,
-                                        right: 20.w,
-                                        bottom: 10.w,
+                                        top: 20.h,
+                                        bottom: 10.h,
+                                        left: 13.h,
+                                        right: 12.h,
                                       ),
-                                      child: TruncatedText(
-                                        text: formattedContent,
+                                      child: Text(
+                                        titleFormattedContent
+                                            .toString()
+                                            .replaceAll('[', '')
+                                            .replaceAll(']', '')
+                                            .replaceAll(', ', ''),
+                                        textScaler:
+                                            const TextScaler.linear(1.0),
+                                        textAlign: TextAlign.center,
                                         style: TextStyle(
                                           decoration: TextDecoration.none,
                                           fontFamily: Constant.fontFamily,
-                                          fontSize: 15.sp,
+                                          fontSize: 20.sp,
                                           fontVariations: const [
-                                            FontVariation('wght', 400)
+                                            FontVariation('wght', 700)
                                           ],
-                                          color: Colors.white,
+                                          color: const Color.fromARGB(
+                                              255, 255, 255, 255),
                                         ),
-                                      )),
-                                  registered == true && isLogIn == '1'
-                                      ? Padding(
-                                          padding: const EdgeInsets.all(20),
-                                          child: ElevatedButton(
-                                            onPressed: ok ??
-                                                () {
-                                                  if (context.mounted) {
-                                                    Navigator.pop(context);
-                                                  }
-                                                },
-                                            style: ButtonStyle(
-                                              backgroundColor:
-                                                  WidgetStateProperty
-                                                      .all<Color>(ThemeColors
-                                                          .secondaryColor),
-                                              shape: WidgetStateProperty.all(
-                                                RoundedRectangleBorder(
-                                                  borderRadius:
-                                                      BorderRadius.circular(
-                                                          18.0),
+                                        maxLines: 2,
+                                      ),
+                                    ),
+                                    Padding(
+                                        padding: EdgeInsets.only(
+                                          top: 10.w,
+                                          left: 20.w,
+                                          right: 20.w,
+                                          bottom: 10.w,
+                                        ),
+                                        child: TruncatedText(
+                                          text: formattedContent,
+                                          style: TextStyle(
+                                            decoration: TextDecoration.none,
+                                            fontFamily: Constant.fontFamily,
+                                            fontSize: 15.sp,
+                                            fontVariations: const [
+                                              FontVariation('wght', 400)
+                                            ],
+                                            color: Colors.white,
+                                          ),
+                                        )),
+                                    registered == true && isLogIn == '1'
+                                        ? Padding(
+                                            padding: const EdgeInsets.all(20),
+                                            child: ElevatedButton(
+                                              onPressed: ok ??
+                                                  () {
+                                                    if (context.mounted) {
+                                                      Navigator.pop(context);
+                                                    }
+                                                  },
+                                              style: ButtonStyle(
+                                                backgroundColor:
+                                                    WidgetStateProperty
+                                                        .all<Color>(ThemeColors
+                                                            .secondaryColor),
+                                                shape: WidgetStateProperty.all(
+                                                  RoundedRectangleBorder(
+                                                    borderRadius:
+                                                        BorderRadius.circular(
+                                                            18.0),
+                                                  ),
                                                 ),
                                               ),
+                                              child:
+                                                  // ListView(shrinkWrap: true, children: [
+                                                  Text(
+                                                confirmTexts,
+                                                textScaler:
+                                                    const TextScaler.linear(
+                                                        1.0),
+                                                style: const TextStyle(
+                                                    fontFamily:
+                                                        Constant.fontFamily,
+                                                    fontVariations: const [
+                                                      FontVariation('wght', 800)
+                                                    ],
+                                                    fontSize: 14,
+                                                    color:
+                                                        ThemeColors.textColor),
+                                                // ),
+                                                // ]
+                                              ),
                                             ),
-                                            child:
-                                                // ListView(shrinkWrap: true, children: [
-                                                Text(
-                                              confirmTexts,
-                                              textScaler:
-                                                  const TextScaler.linear(1.0),
-                                              style: const TextStyle(
-                                                  fontFamily:
-                                                      Constant.fontFamily,
-                                                  fontVariations: const [
-                                                    FontVariation('wght', 800)
-                                                  ],
-                                                  fontSize: 14,
-                                                  color: ThemeColors.textColor),
-                                              // ),
-                                              // ]
-                                            ),
-                                          ),
-                                        )
-                                      : const SizedBox(),
-                                ],
+                                          )
+                                        : const SizedBox(),
+                                  ],
+                                ),
                               ),
                             ),
                           ),
                         ),
                       ),
-                    ),
-                    SizedBox(
-                      height: 23.w,
-                    ),
-                  ],
+                      SizedBox(
+                        height: 23.w,
+                      ),
+                    ],
+                  ),
                 ),
-              ),
-            );
-          },
-        );
-      },
-    );
+              );
+            },
+          );
+        },
+      );
     });
   }
 
@@ -671,79 +674,79 @@ class PopUpWidgets {
         barrierDismissible: false,
         builder: (BuildContext context) {
           return Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            Padding(
-              padding: EdgeInsets.only(left: 15.w, right: 15.w),
-              // ignore: avoid_unnecessary_containers
-              child: Container(
-                child: Column(
-                  mainAxisAlignment: MainAxisAlignment.start,
-                  crossAxisAlignment: CrossAxisAlignment.end,
-                  children: [
-                    GestureDetector(
-                      onTap: () {
-                        Navigator.of(context).pop();
-                      },
-                      child: Stack(
-                        alignment: Alignment.center,
-                        children: [
-                          Icon(Icons.close, size: 27.w, color: Colors.white),
-                          Container(
-                            color: const Color.fromARGB(0, 0, 0, 0),
-                            height: 40.w,
-                            width: 40.w,
-                          ),
-                        ],
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              Padding(
+                padding: EdgeInsets.only(left: 15.w, right: 15.w),
+                // ignore: avoid_unnecessary_containers
+                child: Container(
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.start,
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      GestureDetector(
+                        onTap: () {
+                          Navigator.of(context).pop();
+                        },
+                        child: Stack(
+                          alignment: Alignment.center,
+                          children: [
+                            Icon(Icons.close, size: 27.w, color: Colors.white),
+                            Container(
+                              color: const Color.fromARGB(0, 0, 0, 0),
+                              height: 40.w,
+                              width: 40.w,
+                            ),
+                          ],
+                        ),
                       ),
-                    ),
-                    ClipRRect(
-                      borderRadius: const BorderRadius.only(
-                        topLeft: Radius.circular(25),
-                        bottomLeft: Radius.circular(25),
-                        bottomRight: Radius.circular(25),
-                      ),
-                      child: ClipRect(
-                        child: BackdropFilter(
-                            filter:
-                                ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
-                            child: Container(
-                                width: double.infinity,
-                                decoration: BoxDecoration(
-                                  color: ThemeColors.primaryColor
-                                      .withValues(alpha: 0.05),
-                                  border: Border.all(
-                                    color: ThemeColors.borderColor,
-                                    width: 3.0,
+                      ClipRRect(
+                        borderRadius: const BorderRadius.only(
+                          topLeft: Radius.circular(25),
+                          bottomLeft: Radius.circular(25),
+                          bottomRight: Radius.circular(25),
+                        ),
+                        child: ClipRect(
+                          child: BackdropFilter(
+                              filter:
+                                  ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
+                              child: Container(
+                                  width: double.infinity,
+                                  decoration: BoxDecoration(
+                                    color: ThemeColors.primaryColor
+                                        .withValues(alpha: 0.05),
+                                    border: Border.all(
+                                      color: ThemeColors.borderColor,
+                                      width: 3.0,
+                                    ),
+                                    borderRadius: const BorderRadius.only(
+                                      topLeft: Radius.circular(25),
+                                      bottomLeft: Radius.circular(25),
+                                      bottomRight: Radius.circular(25),
+                                    ),
                                   ),
-                                  borderRadius: const BorderRadius.only(
-                                    topLeft: Radius.circular(25),
-                                    bottomLeft: Radius.circular(25),
-                                    bottomRight: Radius.circular(25),
-                                  ),
-                                ),
-                                child: PointTransfer(
-                                  min: minValue,
-                                  max: maxValue,
-                                  pointBalanceText: pointBalanceText,
-                                  cardBalanceText: cardBalanceText,
-                                  poinBalance: pointBalance,
-                                  name: name,
-                                  memberID: memberID,
-                                  imgUrl: imgUrl,
-                                  title: title,
-                                ))),
+                                  child: PointTransfer(
+                                    min: minValue,
+                                    max: maxValue,
+                                    pointBalanceText: pointBalanceText,
+                                    cardBalanceText: cardBalanceText,
+                                    poinBalance: pointBalance,
+                                    name: name,
+                                    memberID: memberID,
+                                    imgUrl: imgUrl,
+                                    title: title,
+                                  ))),
+                        ),
                       ),
-                    ),
-                    SizedBox(
-                      height: 20.w,
-                    )
-                  ],
+                      SizedBox(
+                        height: 20.w,
+                      )
+                    ],
+                  ),
                 ),
               ),
-            ),
-          ],
-        );
+            ],
+          );
         },
       );
     });
@@ -774,61 +777,57 @@ class PopUpWidgets {
           context: context,
           builder: (BuildContext dialogCtx) {
             iosStylePopupContext = dialogCtx;
-          return PopScope(
-            canPop: false,
-            child: CupertinoAlertDialog(
-              title: Column(
-                children: <Widget>[
-                  Text(
-                    title,
-                    textScaler: const TextScaler.linear(1.0),
+            return PopScope(
+              canPop: false,
+              child: CupertinoAlertDialog(
+                title: Column(
+                  children: <Widget>[
+                    Text(
+                      title,
+                      textScaler: const TextScaler.linear(1.0),
+                    ),
+                  ],
+                ),
+                content: Column(
+                  children: <Widget>[
+                    Text(
+                      content,
+                      textScaler: const TextScaler.linear(1.0),
+                    ),
+                  ],
+                ),
+                actions: <Widget>[
+                  CupertinoDialogAction(
+                    onPressed: () {
+                      Navigator.of(dialogCtx).pop();
+                      cancel?.call();
+                    },
+                    child: Text(
+                      cancelButtonName,
+                      textScaler: const TextScaler.linear(1.0),
+                      style: const TextStyle(
+                        color: ThemeColors.textColor,
+                        fontVariations: const [FontVariation('wght', 700)],
+                      ),
+                    ),
+                  ),
+                  CupertinoDialogAction(
+                    onPressed: () {
+                      Navigator.of(dialogCtx).pop();
+                      ok?.call();
+                    },
+                    child: Text(
+                      okButtonName,
+                      textScaler: const TextScaler.linear(1.0),
+                      style: const TextStyle(
+                        color: ThemeColors.textColor,
+                        fontVariations: const [FontVariation('wght', 700)],
+                      ),
+                    ),
                   ),
                 ],
               ),
-              content: Column(
-                children: <Widget>[
-                  Text(
-                    content,
-                    textScaler: const TextScaler.linear(1.0),
-                  ),
-                ],
-              ),
-              actions: <Widget>[
-                CupertinoDialogAction(
-                  onPressed: () {
-                    Navigator.of(dialogCtx).pop();
-                    cancel?.call();
-                  },
-                  child: Text(
-                    cancelButtonName,
-                    textScaler: const TextScaler.linear(1.0),
-                    style: const TextStyle(
-                      color: ThemeColors.textColor,
-                      fontVariations: const [
-                        FontVariation('wght', 700)
-                      ],
-                    ),
-                  ),
-                ),
-                CupertinoDialogAction(
-                  onPressed: () {
-                    Navigator.of(dialogCtx).pop();
-                    ok?.call();
-                  },
-                  child: Text(
-                    okButtonName,
-                    textScaler: const TextScaler.linear(1.0),
-                    style: const TextStyle(
-                      color: ThemeColors.textColor,
-                      fontVariations: const [
-                        FontVariation('wght', 700)
-                      ],
-                    ),
-                  ),
-                ),
-              ],
-            ),
-          );
+            );
           },
         );
       });
@@ -849,182 +848,184 @@ class PopUpWidgets {
         barrierDismissible: false,
         builder: (BuildContext context) {
           return Padding(
-          padding: EdgeInsets.only(left: 15.w, right: 15.w),
-          // ignore: avoid_unnecessary_containers
-          child: Container(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.start,
-              crossAxisAlignment: CrossAxisAlignment.end,
-              children: [
-                SizedBox(
-                  height: 50.w,
-                ),
-                GestureDetector(
-                  onTap: () {
-                    Navigator.of(context).pop();
-                  },
-                  child: Stack(
-                    alignment: Alignment.center,
-                    children: [
-                      Icon(Icons.close, size: 27.w, color: Colors.white),
-                      Container(
-                        color: const Color.fromARGB(0, 0, 0, 0),
-                        height: 40.w,
-                        width: 40.w,
-                      ),
-                    ],
+            padding: EdgeInsets.only(left: 15.w, right: 15.w),
+            // ignore: avoid_unnecessary_containers
+            child: Container(
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.start,
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: [
+                  SizedBox(
+                    height: 50.w,
                   ),
-                ),
-                ClipRRect(
-                  borderRadius: const BorderRadius.only(
-                    topLeft: Radius.circular(25),
-                    bottomLeft: Radius.circular(25),
-                    bottomRight: Radius.circular(25),
+                  GestureDetector(
+                    onTap: () {
+                      Navigator.of(context).pop();
+                    },
+                    child: Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        Icon(Icons.close, size: 27.w, color: Colors.white),
+                        Container(
+                          color: const Color.fromARGB(0, 0, 0, 0),
+                          height: 40.w,
+                          width: 40.w,
+                        ),
+                      ],
+                    ),
                   ),
-                  child: ClipRect(
-                    child: BackdropFilter(
-                        filter: ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
-                        child: Container(
-                            width: double.infinity,
-                            decoration: BoxDecoration(
-                              color: ThemeColors.primaryColor
-                                  .withValues(alpha: 0.05),
-                              border: Border.all(
-                                color: ThemeColors.borderColor,
-                                width: 3.0,
-                              ),
-                              borderRadius: const BorderRadius.only(
-                                topLeft: Radius.circular(25),
-                                bottomLeft: Radius.circular(25),
-                                bottomRight: Radius.circular(25),
-                              ),
-                            ),
-                            child: Column(children: <Widget>[
-                              Padding(
-                                padding: EdgeInsets.only(
-                                  top: 20.w,
-                                  left: 10.w,
-                                  right: 10.w,
-                                  bottom: 8.w,
+                  ClipRRect(
+                    borderRadius: const BorderRadius.only(
+                      topLeft: Radius.circular(25),
+                      bottomLeft: Radius.circular(25),
+                      bottomRight: Radius.circular(25),
+                    ),
+                    child: ClipRect(
+                      child: BackdropFilter(
+                          filter: ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
+                          child: Container(
+                              width: double.infinity,
+                              decoration: BoxDecoration(
+                                color: ThemeColors.primaryColor
+                                    .withValues(alpha: 0.05),
+                                border: Border.all(
+                                  color: ThemeColors.borderColor,
+                                  width: 3.0,
                                 ),
-                                child: Text(
-                                  name,
-                                  textScaler: const TextScaler.linear(1.0),
-                                  textAlign: TextAlign.center,
-                                  style: TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    fontSize: 16.sp,
-                                    fontVariations: const [
-                                      FontVariation('wght', 500)
-                                    ],
-                                    color: const Color.fromARGB(
-                                        255, 255, 255, 255),
+                                borderRadius: const BorderRadius.only(
+                                  topLeft: Radius.circular(25),
+                                  bottomLeft: Radius.circular(25),
+                                  bottomRight: Radius.circular(25),
+                                ),
+                              ),
+                              child: Column(children: <Widget>[
+                                Padding(
+                                  padding: EdgeInsets.only(
+                                    top: 20.w,
+                                    left: 10.w,
+                                    right: 10.w,
+                                    bottom: 8.w,
                                   ),
-                                  maxLines: 2,
-                                ),
-                              ),
-                              Padding(
-                                padding: EdgeInsets.only(
-                                  left: 10.w,
-                                  right: 10.w,
-                                  bottom: 0,
-                                ),
-                                child: Text(
-                                  'Membership #$memberID',
-                                  textScaler: const TextScaler.linear(1.0),
-                                  textAlign: TextAlign.center,
-                                  style: TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    fontSize: 16.sp,
-                                    fontVariations: const [
-                                      FontVariation('wght', 500)
-                                    ],
-                                    color: const Color.fromARGB(
-                                        255, 255, 255, 255),
-                                  ),
-                                  maxLines: 2,
-                                ),
-                              ),
-                              Padding(
-                                padding: EdgeInsets.only(
-                                  top: 40.w,
-                                  left: 10.w,
-                                  right: 10.w,
-                                  bottom: 40.w,
-                                ),
-                                child: Text(
-                                  '\$$points',
-                                  textScaler: const TextScaler.linear(1.0),
-                                  textAlign: TextAlign.center,
-                                  style: TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    fontSize: 40.sp,
-                                    fontVariations: const [
-                                      FontVariation('wght', 600)
-                                    ],
-                                    color: ThemeColors.white,
-                                  ),
-                                  maxLines: 2,
-                                ),
-                              ),
-                              Padding(
-                                padding: EdgeInsets.only(
-                                  left: 15.w,
-                                  right: 15.w,
-                                  bottom: 20.w,
-                                ),
-                                child: Text(
-                                  successMsg,
-                                  textScaler: const TextScaler.linear(1.0),
-                                  textAlign: TextAlign.center,
-                                  style: TextStyle(
+                                  child: Text(
+                                    name,
+                                    textScaler: const TextScaler.linear(1.0),
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(
                                       fontFamily: Constant.fontFamily,
-                                      fontSize: 15.sp,
-                                      decoration: TextDecoration.none,
+                                      fontSize: 16.sp,
                                       fontVariations: const [
-                                        FontVariation('wght', 300)
+                                        FontVariation('wght', 500)
                                       ],
                                       color: const Color.fromARGB(
-                                          255, 255, 255, 255)),
-                                  maxLines: 2,
+                                          255, 255, 255, 255),
+                                    ),
+                                    maxLines: 2,
+                                  ),
                                 ),
-                              ),
-                              Padding(
-                                padding:
-                                    EdgeInsets.only(bottom: 30.w, top: 5.w),
-                                child: ElevatedButton(
-                                    onPressed: () {
-                                      Navigator.of(context, rootNavigator: true)
-                                          .pop();
-                                    },
-                                    style: ButtonStyle(
-                                        backgroundColor:
-                                            WidgetStateProperty.all<Color>(
-                                                ThemeColors.secondaryColor),
-                                        shape: WidgetStateProperty.all(
-                                            RoundedRectangleBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(30.0),
-                                        ))),
-                                    child: Text(
-                                      '   OK   ',
-                                      textScaler: const TextScaler.linear(1.0),
-                                      style: TextStyle(
-                                          fontFamily: Constant.fontFamily,
-                                          fontVariations: const [
-                                            FontVariation('wght', 800)
-                                          ],
-                                          fontSize: 14.sp,
-                                          color: ThemeColors.textColor),
-                                    )),
-                              ),
-                            ]))),
+                                Padding(
+                                  padding: EdgeInsets.only(
+                                    left: 10.w,
+                                    right: 10.w,
+                                    bottom: 0,
+                                  ),
+                                  child: Text(
+                                    'Membership #$memberID',
+                                    textScaler: const TextScaler.linear(1.0),
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(
+                                      fontFamily: Constant.fontFamily,
+                                      fontSize: 16.sp,
+                                      fontVariations: const [
+                                        FontVariation('wght', 500)
+                                      ],
+                                      color: const Color.fromARGB(
+                                          255, 255, 255, 255),
+                                    ),
+                                    maxLines: 2,
+                                  ),
+                                ),
+                                Padding(
+                                  padding: EdgeInsets.only(
+                                    top: 40.w,
+                                    left: 10.w,
+                                    right: 10.w,
+                                    bottom: 40.w,
+                                  ),
+                                  child: Text(
+                                    '\$$points',
+                                    textScaler: const TextScaler.linear(1.0),
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(
+                                      fontFamily: Constant.fontFamily,
+                                      fontSize: 40.sp,
+                                      fontVariations: const [
+                                        FontVariation('wght', 600)
+                                      ],
+                                      color: ThemeColors.white,
+                                    ),
+                                    maxLines: 2,
+                                  ),
+                                ),
+                                Padding(
+                                  padding: EdgeInsets.only(
+                                    left: 15.w,
+                                    right: 15.w,
+                                    bottom: 20.w,
+                                  ),
+                                  child: Text(
+                                    successMsg,
+                                    textScaler: const TextScaler.linear(1.0),
+                                    textAlign: TextAlign.center,
+                                    style: TextStyle(
+                                        fontFamily: Constant.fontFamily,
+                                        fontSize: 15.sp,
+                                        decoration: TextDecoration.none,
+                                        fontVariations: const [
+                                          FontVariation('wght', 300)
+                                        ],
+                                        color: const Color.fromARGB(
+                                            255, 255, 255, 255)),
+                                    maxLines: 2,
+                                  ),
+                                ),
+                                Padding(
+                                  padding:
+                                      EdgeInsets.only(bottom: 30.w, top: 5.w),
+                                  child: ElevatedButton(
+                                      onPressed: () {
+                                        Navigator.of(context,
+                                                rootNavigator: true)
+                                            .pop();
+                                      },
+                                      style: ButtonStyle(
+                                          backgroundColor:
+                                              WidgetStateProperty.all<Color>(
+                                                  ThemeColors.secondaryColor),
+                                          shape: WidgetStateProperty.all(
+                                              RoundedRectangleBorder(
+                                            borderRadius:
+                                                BorderRadius.circular(30.0),
+                                          ))),
+                                      child: Text(
+                                        '   OK   ',
+                                        textScaler:
+                                            const TextScaler.linear(1.0),
+                                        style: TextStyle(
+                                            fontFamily: Constant.fontFamily,
+                                            fontVariations: const [
+                                              FontVariation('wght', 800)
+                                            ],
+                                            fontSize: 14.sp,
+                                            color: ThemeColors.textColor),
+                                      )),
+                                ),
+                              ]))),
+                    ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
-          ),
-        );
+          );
         },
       );
     });
@@ -1111,7 +1112,8 @@ class PopUpWidgets {
   /// PURPOSE: TO USE ATTENDANCE RELATED POPUP'S
   /// REMARKS: CREATING ALL IN ONE (attendancePopup) POPUP WIDGET
   /// VERSION: 1.0.0+8
-  static Future<void> sendAppLink(BuildContext context, {VoidCallback? onFullyDone}) async {
+  static Future<void> sendAppLink(BuildContext context,
+      {VoidCallback? onFullyDone}) async {
     // Use the new full-screen modal method from SendAppLink
     return SendAppLink.show(context, onFullyDone: onFullyDone);
   }
@@ -1129,90 +1131,90 @@ class PopUpWidgets {
         context: context,
         builder: (BuildContext context) {
           return PopScope(
-          canPop: false,
-          child: Padding(
-            padding: const EdgeInsets.only(left: 15, right: 15),
-            // ignore: avoid_unnecessary_containers
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Container(
-                    // height: 300.h,
-                    width: double.infinity,
-                    decoration: const BoxDecoration(
-                      color: Colors.white,
-                      borderRadius: BorderRadius.only(
-                          topRight: Radius.circular(25),
-                          topLeft: Radius.circular(25),
-                          bottomLeft: Radius.circular(25),
-                          bottomRight: Radius.circular(25)), //here
-                    ),
-                    child: Column(
-                      mainAxisAlignment: MainAxisAlignment.center,
-                      children: [
-                        Padding(
-                          padding: const EdgeInsets.only(top: 50, bottom: 30),
-                          child: svgPicture(
-                            assetPath: '${popupAssetImage}invalid-icon.svg',
-                            height: 46.h,
-                            color: ThemeColors.white,
+            canPop: false,
+            child: Padding(
+              padding: const EdgeInsets.only(left: 15, right: 15),
+              // ignore: avoid_unnecessary_containers
+              child: Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                children: [
+                  Container(
+                      // height: 300.h,
+                      width: double.infinity,
+                      decoration: const BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.only(
+                            topRight: Radius.circular(25),
+                            topLeft: Radius.circular(25),
+                            bottomLeft: Radius.circular(25),
+                            bottomRight: Radius.circular(25)), //here
+                      ),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Padding(
+                            padding: const EdgeInsets.only(top: 50, bottom: 30),
+                            child: svgPicture(
+                              assetPath: '${popupAssetImage}invalid-icon.svg',
+                              height: 46.h,
+                              color: ThemeColors.white,
 
-                            // width: 56,
+                              // width: 56,
+                            ),
                           ),
-                        ),
-                        Padding(
-                          padding: const EdgeInsets.only(
-                              top: 0, left: 40, right: 40, bottom: 40),
-                          child: Text(
-                            content,
-                            textScaler: const TextScaler.linear(1.0),
-                            textAlign: TextAlign.center,
-                            style: TextStyle(
-                                fontFamily: Constant.fontFamily,
-                                fontSize: 14.0,
-                                color: ThemeColors.secondaryColor),
-                            maxLines: 2,
+                          Padding(
+                            padding: const EdgeInsets.only(
+                                top: 0, left: 40, right: 40, bottom: 40),
+                            child: Text(
+                              content,
+                              textScaler: const TextScaler.linear(1.0),
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                  fontFamily: Constant.fontFamily,
+                                  fontSize: 14.0,
+                                  color: ThemeColors.secondaryColor),
+                              maxLines: 2,
+                            ),
                           ),
-                        ),
-                        SizedBox(
-                          height: 28.h,
-                          width: 75.h,
-                          child: ElevatedButton(
-                              onPressed: fun ??
-                                  () {
-                                    Navigator.pop(context);
-                                  },
-                              style: ButtonStyle(
-                                  shadowColor:
-                                      const WidgetStatePropertyAll<Color>(
-                                          Color.fromARGB(0, 255, 255, 255)),
-                                  backgroundColor:
-                                      WidgetStatePropertyAll<Color>(
-                                          ThemeColors.secondaryColor),
-                                  shape: WidgetStatePropertyAll(
-                                      RoundedRectangleBorder(
-                                    borderRadius: BorderRadius.circular(40.0),
-                                  ))),
-                              child: Text(
-                                buttonName,
-                                textScaler: const TextScaler.linear(1.0),
-                                style: const TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    fontVariations: const [
-                                      FontVariation('wght', 700)
-                                    ],
-                                    color: ThemeColors.textColor),
-                              )),
-                        ),
-                        SizedBox(
-                          height: 30.h,
-                        )
-                      ],
-                    )),
-              ],
+                          SizedBox(
+                            height: 28.h,
+                            width: 75.h,
+                            child: ElevatedButton(
+                                onPressed: fun ??
+                                    () {
+                                      Navigator.pop(context);
+                                    },
+                                style: ButtonStyle(
+                                    shadowColor:
+                                        const WidgetStatePropertyAll<Color>(
+                                            Color.fromARGB(0, 255, 255, 255)),
+                                    backgroundColor:
+                                        WidgetStatePropertyAll<Color>(
+                                            ThemeColors.secondaryColor),
+                                    shape: WidgetStatePropertyAll(
+                                        RoundedRectangleBorder(
+                                      borderRadius: BorderRadius.circular(40.0),
+                                    ))),
+                                child: Text(
+                                  buttonName,
+                                  textScaler: const TextScaler.linear(1.0),
+                                  style: const TextStyle(
+                                      fontFamily: Constant.fontFamily,
+                                      fontVariations: const [
+                                        FontVariation('wght', 700)
+                                      ],
+                                      color: ThemeColors.textColor),
+                                )),
+                          ),
+                          SizedBox(
+                            height: 30.h,
+                          )
+                        ],
+                      )),
+                ],
+              ),
             ),
-          ),
-        );
+          );
         },
       );
     });
@@ -1233,14 +1235,14 @@ class PopUpWidgets {
       GlobalController.showPopup = true;
       await GlobalController.withQrProfileHiddenDuring(() async {
         await showDialog(
-            barrierDismissible: true,
-            useRootNavigator:
-                true, // Changed to true for proper navigation hierarchy
-            // barrierColor: ThemeColors.popupBackgroundColor,
-            context: context,
-            builder: (dialogContext) {
-              iosStylePopupContext = dialogContext;
-              return PopScope(
+          barrierDismissible: true,
+          useRootNavigator:
+              true, // Changed to true for proper navigation hierarchy
+          // barrierColor: ThemeColors.popupBackgroundColor,
+          context: context,
+          builder: (dialogContext) {
+            iosStylePopupContext = dialogContext;
+            return PopScope(
               canPop: true, // Changed to true to allow dialog dismissal
               child: CupertinoAlertDialog(
                 title: Column(
@@ -1279,7 +1281,7 @@ class PopUpWidgets {
                 ],
               ),
             );
-            },
+          },
         );
       });
 
@@ -1301,17 +1303,17 @@ class PopUpWidgets {
         builder: (BuildContext context) {
           notificationPermissionPopupContext = context;
           return _NotificationPermissionPopup(
-          value: '1',
-          title: title,
-          valueLabel1: 'Notifications may include alerts,',
-          valueLabel2: 'sounds and icon badges.',
-          valueLabel3: 'These can be configured in Settings.',
-          iconType: 'game',
-          svgPath: AppAssets.iconNotificationPermission,
-          onClose: notNow ?? () => Navigator.of(context).pop(),
-          onAction: allow,
-          actionText: 'Allow',
-        );
+            value: '1',
+            title: title,
+            valueLabel1: 'Notifications may include alerts,',
+            valueLabel2: 'sounds and icon badges.',
+            valueLabel3: 'These can be configured in Settings.',
+            iconType: 'game',
+            svgPath: AppAssets.iconNotificationPermission,
+            onClose: notNow ?? () => Navigator.of(context).pop(),
+            onAction: allow,
+            actionText: 'Allow',
+          );
         },
       );
     });
@@ -1325,159 +1327,160 @@ class PopUpWidgets {
         context: context,
         builder: (BuildContext context) {
           return PopScope(
-          canPop: false,
-          child: Padding(
-              padding: EdgeInsets.only(left: 15.w, right: 15.w),
-              child: Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  ClipRRect(
-                    borderRadius: const BorderRadius.only(
-                      topLeft: Radius.circular(25),
-                      bottomLeft: Radius.circular(25),
-                      bottomRight: Radius.circular(25),
-                    ),
-                    child: ClipRect(
-                      child: BackdropFilter(
-                        filter: ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
-                        child: Container(
-                          width: double.infinity,
-                          decoration: BoxDecoration(
-                            color: ThemeColors.primaryColor
-                                .withValues(alpha: 0.05),
-                            border: Border.all(
-                              color: ThemeColors.borderColor,
-                              width: 3.0,
-                            ),
-                            borderRadius: const BorderRadius.only(
-                              topLeft: Radius.circular(25),
-                              bottomLeft: Radius.circular(25),
-                              bottomRight: Radius.circular(25),
-                            ),
-                          ),
-                          child: Column(
-                            mainAxisAlignment: MainAxisAlignment.start,
-                            children: [
-                              Padding(
-                                padding: EdgeInsets.symmetric(vertical: 35.w),
-                                child: svgPicture(
-                                  assetPath: PopupAsset.location,
-                                  color: Colors.white,
-                                  height: 90.w,
-                                  width: 90.w,
-                                ),
+            canPop: false,
+            child: Padding(
+                padding: EdgeInsets.only(left: 15.w, right: 15.w),
+                child: Column(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  crossAxisAlignment: CrossAxisAlignment.end,
+                  children: [
+                    ClipRRect(
+                      borderRadius: const BorderRadius.only(
+                        topLeft: Radius.circular(25),
+                        bottomLeft: Radius.circular(25),
+                        bottomRight: Radius.circular(25),
+                      ),
+                      child: ClipRect(
+                        child: BackdropFilter(
+                          filter: ImageFilter.blur(sigmaX: 35.0, sigmaY: 35.0),
+                          child: Container(
+                            width: double.infinity,
+                            decoration: BoxDecoration(
+                              color: ThemeColors.primaryColor
+                                  .withValues(alpha: 0.05),
+                              border: Border.all(
+                                color: ThemeColors.borderColor,
+                                width: 3.0,
                               ),
-                              Padding(
-                                padding: EdgeInsets.only(
-                                    // top: 30.w,
-                                    bottom: 20.w,
-                                    left: 20.w,
-                                    right: 20.w),
-                                child: Text(
-                                  'Your current location will be used for offering you exclusive offers, discounts and member promotions via our App through all our locations',
-                                  textAlign: TextAlign.center,
-                                  textScaler: const TextScaler.linear(1.0),
-                                  style: TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    decoration: TextDecoration.none,
-                                    fontSize: 15.sp,
-                                    fontVariations: const [
-                                      FontVariation('wght', 300)
-                                    ],
-                                    color: const Color.fromARGB(
-                                        255, 255, 255, 255),
+                              borderRadius: const BorderRadius.only(
+                                topLeft: Radius.circular(25),
+                                bottomLeft: Radius.circular(25),
+                                bottomRight: Radius.circular(25),
+                              ),
+                            ),
+                            child: Column(
+                              mainAxisAlignment: MainAxisAlignment.start,
+                              children: [
+                                Padding(
+                                  padding: EdgeInsets.symmetric(vertical: 35.w),
+                                  child: svgPicture(
+                                    assetPath: PopupAsset.location,
+                                    color: Colors.white,
+                                    height: 90.w,
+                                    width: 90.w,
                                   ),
-                                  maxLines: 4,
                                 ),
-                              ),
-                              Padding(
-                                padding: EdgeInsets.only(top: 30.w),
-                                child: SizedBox(
-                                  width: 90.w,
-                                  child: ElevatedButton(
-                                    onPressed: allow,
-                                    style: ButtonStyle(
-                                      backgroundColor:
-                                          WidgetStateProperty.all<Color>(
-                                              ThemeColors.secondaryColor),
-                                      shape: WidgetStateProperty.all(
-                                        RoundedRectangleBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(18.0),
+                                Padding(
+                                  padding: EdgeInsets.only(
+                                      // top: 30.w,
+                                      bottom: 20.w,
+                                      left: 20.w,
+                                      right: 20.w),
+                                  child: Text(
+                                    'Your current location will be used for offering you exclusive offers, discounts and member promotions via our App through all our locations',
+                                    textAlign: TextAlign.center,
+                                    textScaler: const TextScaler.linear(1.0),
+                                    style: TextStyle(
+                                      fontFamily: Constant.fontFamily,
+                                      decoration: TextDecoration.none,
+                                      fontSize: 15.sp,
+                                      fontVariations: const [
+                                        FontVariation('wght', 300)
+                                      ],
+                                      color: const Color.fromARGB(
+                                          255, 255, 255, 255),
+                                    ),
+                                    maxLines: 4,
+                                  ),
+                                ),
+                                Padding(
+                                  padding: EdgeInsets.only(top: 30.w),
+                                  child: SizedBox(
+                                    width: 90.w,
+                                    child: ElevatedButton(
+                                      onPressed: allow,
+                                      style: ButtonStyle(
+                                        backgroundColor:
+                                            WidgetStateProperty.all<Color>(
+                                                ThemeColors.secondaryColor),
+                                        shape: WidgetStateProperty.all(
+                                          RoundedRectangleBorder(
+                                            borderRadius:
+                                                BorderRadius.circular(18.0),
+                                          ),
+                                        ),
+                                      ),
+                                      child: const Text(
+                                        'ALLOW',
+                                        textScaler: TextScaler.linear(1.0),
+                                        style: TextStyle(
+                                          fontFamily: Constant.fontFamily,
+                                          fontVariations: const [
+                                            FontVariation('wght', 700)
+                                          ],
+                                          fontSize: 14,
+                                          color: ThemeColors.textColor,
                                         ),
                                       ),
                                     ),
-                                    child: const Text(
-                                      'ALLOW',
-                                      textScaler: TextScaler.linear(1.0),
-                                      style: TextStyle(
-                                        fontFamily: Constant.fontFamily,
-                                        fontVariations: const [
-                                          FontVariation('wght', 700)
-                                        ],
-                                        fontSize: 14,
-                                        color: ThemeColors.textColor,
-                                      ),
-                                    ),
                                   ),
                                 ),
-                              ),
-                              Padding(
-                                padding: EdgeInsets.only(bottom: 30.w),
-                                child: SizedBox(
-                                  width: 90.w,
-                                  child: TextButton(
-                                    style: ButtonStyle(
-                                      shape: WidgetStateProperty.all(
-                                        RoundedRectangleBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(18.0),
+                                Padding(
+                                  padding: EdgeInsets.only(bottom: 30.w),
+                                  child: SizedBox(
+                                    width: 90.w,
+                                    child: TextButton(
+                                      style: ButtonStyle(
+                                        shape: WidgetStateProperty.all(
+                                          RoundedRectangleBorder(
+                                            borderRadius:
+                                                BorderRadius.circular(18.0),
+                                          ),
+                                        ),
+                                        overlayColor: WidgetStateProperty.all(
+                                          const Color.fromARGB(
+                                              30, 242, 206, 46),
                                         ),
                                       ),
-                                      overlayColor: WidgetStateProperty.all(
-                                        const Color.fromARGB(30, 242, 206, 46),
-                                      ),
-                                    ),
-                                    onPressed: notNow,
-                                    // () {
-                                    //   RXP2AppSpecific
-                                    //       .setSharedPreferencesBoolForKey(
-                                    //           'locationPermission', true);
-                                    //   RXP2AppSpecific
-                                    //       .setSharedPreferencesBoolForKey(
-                                    //           'location', true);
+                                      onPressed: notNow,
+                                      // () {
+                                      //   RXP2AppSpecific
+                                      //       .setSharedPreferencesBoolForKey(
+                                      //           'locationPermission', true);
+                                      //   RXP2AppSpecific
+                                      //       .setSharedPreferencesBoolForKey(
+                                      //           'location', true);
 
-                                    //   Navigator.pop(context);
-                                    // },
-                                    child: const Text(
-                                      'NOT NOW',
-                                      textScaler: TextScaler.linear(1.0),
-                                      style: TextStyle(
-                                        fontFamily: Constant.fontFamily,
-                                        decoration: TextDecoration.underline,
-                                        fontVariations: const [
-                                          FontVariation('wght', 300)
-                                        ],
-                                        fontSize: 14,
-                                        color: ThemeColors.white,
+                                      //   Navigator.pop(context);
+                                      // },
+                                      child: const Text(
+                                        'NOT NOW',
+                                        textScaler: TextScaler.linear(1.0),
+                                        style: TextStyle(
+                                          fontFamily: Constant.fontFamily,
+                                          decoration: TextDecoration.underline,
+                                          fontVariations: const [
+                                            FontVariation('wght', 300)
+                                          ],
+                                          fontSize: 14,
+                                          color: ThemeColors.white,
+                                        ),
                                       ),
                                     ),
                                   ),
                                 ),
-                              ),
-                            ],
+                              ],
+                            ),
                           ),
                         ),
                       ),
                     ),
-                  ),
-                  SizedBox(
-                    height: 23.w,
-                  ),
-                ],
-              )),
-        );
+                    SizedBox(
+                      height: 23.w,
+                    ),
+                  ],
+                )),
+          );
         },
       );
     });
@@ -1801,120 +1804,121 @@ class PopUpWidgets {
                           decoration: BoxDecoration(
                             color: ThemeColors.primaryColor
                                 .withValues(alpha: 0.05),
-                          border: Border.all(
-                            color: ThemeColors.borderColor,
-                            width: 3.0,
-                          ),
-                          borderRadius: const BorderRadius.only(
-                            topLeft: Radius.circular(25),
-                            bottomLeft: Radius.circular(25),
-                            bottomRight: Radius.circular(25),
-                          ),
-                        ),
-                        child: Column(
-                          mainAxisAlignment: MainAxisAlignment.start,
-                          children: [
-                            Padding(
-                              padding: EdgeInsets.symmetric(vertical: 35.w),
-                              child: svgPicture(
-                                assetPath: PopupAsset.bluetooth,
-                                color: ThemeColors.white,
-                                height: 90.w,
-                                width: 90.w,
-                              ),
+                            border: Border.all(
+                              color: ThemeColors.borderColor,
+                              width: 3.0,
                             ),
-                            Padding(
-                              padding: EdgeInsets.only(
-                                  // top: 30.w,
-                                  bottom: 20.w,
-                                  left: 20.w,
-                                  right: 20.w),
-                              child: Text(
-                                'Bluetooth is used to provide you with location based offers and information so you can have the best experience with us.',
-                                textAlign: TextAlign.center,
-                                style: TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    decoration: TextDecoration.none,
-                                    fontSize: 15.sp,
-                                    fontVariations: const [
-                                      FontVariation('wght', 300)
-                                    ],
-                                    color: const Color.fromARGB(
-                                        255, 255, 255, 255)),
-                                maxLines: 4,
-                              ),
+                            borderRadius: const BorderRadius.only(
+                              topLeft: Radius.circular(25),
+                              bottomLeft: Radius.circular(25),
+                              bottomRight: Radius.circular(25),
                             ),
-                            Padding(
-                              padding: EdgeInsets.only(top: 30.w),
-                              child: SizedBox(
-                                width: 90.w,
-                                child: ElevatedButton(
-                                    onPressed: allow,
-                                    style: ButtonStyle(
-                                      backgroundColor:
-                                          WidgetStateProperty.all<Color>(
-                                              ThemeColors.secondaryColor),
-                                      shape: WidgetStateProperty.all(
-                                        RoundedRectangleBorder(
-                                          borderRadius:
-                                              BorderRadius.circular(18.0),
+                          ),
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Padding(
+                                padding: EdgeInsets.symmetric(vertical: 35.w),
+                                child: svgPicture(
+                                  assetPath: PopupAsset.bluetooth,
+                                  color: ThemeColors.white,
+                                  height: 90.w,
+                                  width: 90.w,
+                                ),
+                              ),
+                              Padding(
+                                padding: EdgeInsets.only(
+                                    // top: 30.w,
+                                    bottom: 20.w,
+                                    left: 20.w,
+                                    right: 20.w),
+                                child: Text(
+                                  'Bluetooth is used to provide you with location based offers and information so you can have the best experience with us.',
+                                  textAlign: TextAlign.center,
+                                  style: TextStyle(
+                                      fontFamily: Constant.fontFamily,
+                                      decoration: TextDecoration.none,
+                                      fontSize: 15.sp,
+                                      fontVariations: const [
+                                        FontVariation('wght', 300)
+                                      ],
+                                      color: const Color.fromARGB(
+                                          255, 255, 255, 255)),
+                                  maxLines: 4,
+                                ),
+                              ),
+                              Padding(
+                                padding: EdgeInsets.only(top: 30.w),
+                                child: SizedBox(
+                                  width: 90.w,
+                                  child: ElevatedButton(
+                                      onPressed: allow,
+                                      style: ButtonStyle(
+                                        backgroundColor:
+                                            WidgetStateProperty.all<Color>(
+                                                ThemeColors.secondaryColor),
+                                        shape: WidgetStateProperty.all(
+                                          RoundedRectangleBorder(
+                                            borderRadius:
+                                                BorderRadius.circular(18.0),
+                                          ),
                                         ),
                                       ),
-                                    ),
-                                    child: const Text(
-                                      'ALLOW',
-                                      style: TextStyle(
-                                          fontFamily: Constant.fontFamily,
-                                          fontVariations: const [
-                                            FontVariation('wght', 700)
-                                          ],
-                                          fontSize: 14,
-                                          color: ThemeColors.textColor),
-                                    )),
-                              ),
-                            ),
-                            Padding(
-                              padding: EdgeInsets.only(bottom: 30.w),
-                              child: SizedBox(
-                                width: 90.w,
-                                child: TextButton(
-                                    style: ButtonStyle(
-                                      shape: WidgetStateProperty.all(
-                                          RoundedRectangleBorder(
-                                        borderRadius:
-                                            BorderRadius.circular(18.0),
+                                      child: const Text(
+                                        'ALLOW',
+                                        style: TextStyle(
+                                            fontFamily: Constant.fontFamily,
+                                            fontVariations: const [
+                                              FontVariation('wght', 700)
+                                            ],
+                                            fontSize: 14,
+                                            color: ThemeColors.textColor),
                                       )),
-                                      overlayColor: WidgetStateProperty.all(
-                                          const Color.fromARGB(
-                                              30, 242, 206, 46)),
-                                    ),
-                                    onPressed: notNow,
-                                    child: const Text(
-                                      'NOT NOW',
-                                      style: TextStyle(
-                                          fontFamily: Constant.fontFamily,
-                                          decoration: TextDecoration.underline,
-                                          fontVariations: const [
-                                            FontVariation('wght', 300)
-                                          ],
-                                          fontSize: 14,
-                                          color: ThemeColors.white),
-                                    )),
+                                ),
                               ),
-                            ),
-                          ],
+                              Padding(
+                                padding: EdgeInsets.only(bottom: 30.w),
+                                child: SizedBox(
+                                  width: 90.w,
+                                  child: TextButton(
+                                      style: ButtonStyle(
+                                        shape: WidgetStateProperty.all(
+                                            RoundedRectangleBorder(
+                                          borderRadius:
+                                              BorderRadius.circular(18.0),
+                                        )),
+                                        overlayColor: WidgetStateProperty.all(
+                                            const Color.fromARGB(
+                                                30, 242, 206, 46)),
+                                      ),
+                                      onPressed: notNow,
+                                      child: const Text(
+                                        'NOT NOW',
+                                        style: TextStyle(
+                                            fontFamily: Constant.fontFamily,
+                                            decoration:
+                                                TextDecoration.underline,
+                                            fontVariations: const [
+                                              FontVariation('wght', 300)
+                                            ],
+                                            fontSize: 14,
+                                            color: ThemeColors.white),
+                                      )),
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ),
                   ),
-                ),
-                SizedBox(
-                  height: 23.w,
-                )
-              ],
+                  SizedBox(
+                    height: 23.w,
+                  )
+                ],
+              ),
             ),
-          ),
-        );
+          );
         },
       );
     });
@@ -3518,206 +3522,208 @@ class _ThemedPinVerificationPopupState extends State<ThemedPinVerificationPopup>
 
   @override
   Widget build(BuildContext context) {
-  return Dialog(
-    backgroundColor: Colors.transparent,
-    insetPadding: const EdgeInsets.symmetric(horizontal: 24),
-    child: ConstrainedBox(
-      constraints: BoxConstraints(
-        maxHeight: MediaQuery.of(context).size.height * 0.85, // 85% of screen
-      ),
-      child: SingleChildScrollView(
-        child: Container(
-          decoration: BoxDecoration(
-            color: AppColors.background,
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(
-              color: AppColors.primary,
-              width: 1.5,
+    return Dialog(
+      backgroundColor: Colors.transparent,
+      insetPadding: const EdgeInsets.symmetric(horizontal: 24),
+      child: ConstrainedBox(
+        constraints: BoxConstraints(
+          maxHeight: MediaQuery.of(context).size.height * 0.85, // 85% of screen
+        ),
+        child: SingleChildScrollView(
+          child: Container(
+            decoration: BoxDecoration(
+              color: AppColors.background,
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(
+                color: AppColors.primary,
+                width: 1.5,
+              ),
             ),
-          ),
-          child: Padding(
-            padding: const EdgeInsets.all(20),
-            child: Column(
-              mainAxisSize: MainAxisSize.min, // keep it minimal
-              children: [
-                // Header with close button
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                  children: [
-                    const SizedBox(width: 32),
-                    Container(
-                      width: 48,
-                      height: 48,
-                      decoration: BoxDecoration(
-                        color: AppColors.primary.withValues(alpha: 0.15),
-                        shape: BoxShape.circle,
-                      ),
-                      child: Icon(
-                        Icons.lock_outline,
-                        size: 26,
-                        color: AppColors.primary,
-                      ),
-                    ),
-                    GestureDetector(
-                      onTap: () {
-                        widget.onCancel?.call();
-                        Navigator.of(context).pop(false);
-                      },
-                      child: Container(
-                        width: 32,
-                        height: 32,
+            child: Padding(
+              padding: const EdgeInsets.all(20),
+              child: Column(
+                mainAxisSize: MainAxisSize.min, // keep it minimal
+                children: [
+                  // Header with close button
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      const SizedBox(width: 32),
+                      Container(
+                        width: 48,
+                        height: 48,
                         decoration: BoxDecoration(
-                          color: AppColors.surface,
+                          color: AppColors.primary.withValues(alpha: 0.15),
                           shape: BoxShape.circle,
-                          border: Border.all(
-                            color: AppColors.primary.withValues(alpha: 0.3),
-                          ),
                         ),
                         child: Icon(
-                          Icons.close,
-                          size: 18,
-                          color: AppColors.textPrimary,
+                          Icons.lock_outline,
+                          size: 26,
+                          color: AppColors.primary,
                         ),
                       ),
-                    ),
-                  ],
-                ),
-
-                const SizedBox(height: 12),
-
-                // Title
-                Text(
-                  widget.title,
-                  style: TextStyle(
-                    fontFamily: Constant.fontFamily,
-                    fontSize: 18,
-                    fontVariations: const [FontVariation('wght', 700)],
-                    color: AppColors.textPrimary,
-                    decoration: TextDecoration.none,
+                      GestureDetector(
+                        onTap: () {
+                          widget.onCancel?.call();
+                          Navigator.of(context).pop(false);
+                        },
+                        child: Container(
+                          width: 32,
+                          height: 32,
+                          decoration: BoxDecoration(
+                            color: AppColors.surface,
+                            shape: BoxShape.circle,
+                            border: Border.all(
+                              color: AppColors.primary.withValues(alpha: 0.3),
+                            ),
+                          ),
+                          child: Icon(
+                            Icons.close,
+                            size: 18,
+                            color: AppColors.textPrimary,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                ),
 
-                const SizedBox(height: 6),
+                  const SizedBox(height: 12),
 
-                // Subtitle
-                Text(
-                  widget.subtitle,
-                  textAlign: TextAlign.center,
-                  style: TextStyle(
-                    fontFamily: Constant.fontFamily,
-                    fontSize: 13,
-                    fontVariations: const [FontVariation('wght', 400)],
-                    color: AppColors.textSecondary,
-                    decoration: TextDecoration.none,
-                  ),
-                ),
-
-                const SizedBox(height: 20),
-
-                // PIN input
-                if (_isLoading)
-                  Padding(
-                    padding: const EdgeInsets.symmetric(vertical: 20),
-                    child: CircularProgressIndicator(
-                      valueColor:
-                          AlwaysStoppedAnimation<Color>(AppColors.primary),
+                  // Title
+                  Text(
+                    widget.title,
+                    style: TextStyle(
+                      fontFamily: Constant.fontFamily,
+                      fontSize: 18,
+                      fontVariations: const [FontVariation('wght', 700)],
+                      color: AppColors.textPrimary,
+                      decoration: TextDecoration.none,
                     ),
-                  )
-                else
-                  AnimatedBuilder(
-                    animation: _shakeAnimation,
-                    builder: (context, child) {
-                      return Transform.translate(
-                        offset: Offset(_shakeAnimation.value, 0),
-                        child: Row(
-                          mainAxisAlignment: MainAxisAlignment.center,
-                          children: List.generate(widget.pinLength, (index) {
-                            return Container(
-                              width: 50,
-                              height: 55,
-                              margin:
-                                  const EdgeInsets.symmetric(horizontal: 5),
-                              child: KeyboardListener(
-                                focusNode: FocusNode(),
-                                onKeyEvent: (event) =>
-                                    _onKeyEvent(index, event),
-                                child: TextField(
-                                  controller: _controllers[index],
-                                  focusNode: _focusNodes[index],
-                                  keyboardType: TextInputType.number,
-                                  textAlign: TextAlign.center,
-                                  maxLength: 1,
-                                  obscureText: true,
-                                  style: TextStyle(
-                                    fontFamily: Constant.fontFamily,
-                                    fontSize: 22,
-                                    fontVariations: const [
-                                      FontVariation('wght', 700)
-                                    ],
-                                    color: AppColors.textPrimary,
-                                  ),
-                                  decoration: InputDecoration(
-                                    counterText: '',
-                                    filled: true,
-                                    fillColor: _hasError
-                                        ? Colors.red.withValues(alpha: 0.05)
-                                        : AppColors.primary
-                                            .withValues(alpha: 0.08),
-                                    contentPadding:
-                                        const EdgeInsets.symmetric(vertical: 14),
-                                    enabledBorder: OutlineInputBorder(
-                                      borderRadius: BorderRadius.circular(10),
-                                      borderSide: BorderSide(
-                                        color: _hasError
-                                            ? Colors.redAccent
-                                            : AppColors.primary
-                                                .withValues(alpha: 0.5),
-                                        width: 1.5,
+                  ),
+
+                  const SizedBox(height: 6),
+
+                  // Subtitle
+                  Text(
+                    widget.subtitle,
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontFamily: Constant.fontFamily,
+                      fontSize: 13,
+                      fontVariations: const [FontVariation('wght', 400)],
+                      color: AppColors.textSecondary,
+                      decoration: TextDecoration.none,
+                    ),
+                  ),
+
+                  const SizedBox(height: 20),
+
+                  // PIN input
+                  if (_isLoading)
+                    Padding(
+                      padding: const EdgeInsets.symmetric(vertical: 20),
+                      child: CircularProgressIndicator(
+                        valueColor:
+                            AlwaysStoppedAnimation<Color>(AppColors.primary),
+                      ),
+                    )
+                  else
+                    AnimatedBuilder(
+                      animation: _shakeAnimation,
+                      builder: (context, child) {
+                        return Transform.translate(
+                          offset: Offset(_shakeAnimation.value, 0),
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: List.generate(widget.pinLength, (index) {
+                              return Container(
+                                width: 50,
+                                height: 55,
+                                margin:
+                                    const EdgeInsets.symmetric(horizontal: 5),
+                                child: KeyboardListener(
+                                  focusNode: FocusNode(),
+                                  onKeyEvent: (event) =>
+                                      _onKeyEvent(index, event),
+                                  child: TextField(
+                                    controller: _controllers[index],
+                                    focusNode: _focusNodes[index],
+                                    keyboardType: TextInputType.number,
+                                    textAlign: TextAlign.center,
+                                    maxLength: 1,
+                                    obscureText: true,
+                                    style: TextStyle(
+                                      fontFamily: Constant.fontFamily,
+                                      fontSize: 22,
+                                      fontVariations: const [
+                                        FontVariation('wght', 700)
+                                      ],
+                                      color: AppColors.textPrimary,
+                                    ),
+                                    decoration: InputDecoration(
+                                      counterText: '',
+                                      filled: true,
+                                      fillColor: _hasError
+                                          ? Colors.red.withValues(alpha: 0.05)
+                                          : AppColors.primary
+                                              .withValues(alpha: 0.08),
+                                      contentPadding:
+                                          const EdgeInsets.symmetric(
+                                              vertical: 14),
+                                      enabledBorder: OutlineInputBorder(
+                                        borderRadius: BorderRadius.circular(10),
+                                        borderSide: BorderSide(
+                                          color: _hasError
+                                              ? Colors.redAccent
+                                              : AppColors.primary
+                                                  .withValues(alpha: 0.5),
+                                          width: 1.5,
+                                        ),
+                                      ),
+                                      focusedBorder: OutlineInputBorder(
+                                        borderRadius: BorderRadius.circular(10),
+                                        borderSide: BorderSide(
+                                          color: AppColors.primary,
+                                          width: 2,
+                                        ),
                                       ),
                                     ),
-                                    focusedBorder: OutlineInputBorder(
-                                      borderRadius: BorderRadius.circular(10),
-                                      borderSide: BorderSide(
-                                        color: AppColors.primary,
-                                        width: 2,
-                                      ),
-                                    ),
+                                    onChanged: (value) =>
+                                        _onPinChanged(index, value),
                                   ),
-                                  onChanged: (value) => _onPinChanged(index, value),
                                 ),
-                              ),
-                            );
-                          }),
-                        ),
-                      );
-                    },
-                  ),
+                              );
+                            }),
+                          ),
+                        );
+                      },
+                    ),
 
-                // Error message
-                if (_hasError)
-                  Padding(
-                    padding: const EdgeInsets.only(top: 12),
-                    child: Text(
-                      _errorMessage,
-                      style: TextStyle(
-                        fontFamily: Constant.fontFamily,
-                        fontSize: 13,
-                        fontVariations: const [FontVariation('wght', 500)],
-                        color: Colors.redAccent,
-                        decoration: TextDecoration.none,
+                  // Error message
+                  if (_hasError)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 12),
+                      child: Text(
+                        _errorMessage,
+                        style: TextStyle(
+                          fontFamily: Constant.fontFamily,
+                          fontSize: 13,
+                          fontVariations: const [FontVariation('wght', 500)],
+                          color: Colors.redAccent,
+                          decoration: TextDecoration.none,
+                        ),
                       ),
                     ),
-                  ),
 
-                const SizedBox(height: 8),
-              ],
+                  const SizedBox(height: 8),
+                ],
+              ),
             ),
           ),
         ),
       ),
-    ),
-  );
-}
+    );
+  }
   // Widget build(BuildContext context) {
   //   return Dialog(
   //     backgroundColor: Colors.transparent,
@@ -3912,7 +3918,6 @@ class _ThemedPinVerificationPopupState extends State<ThemedPinVerificationPopup>
   //     ),
   //   );
   // }
-
 }
 
 /// Show the themed PIN verification popup

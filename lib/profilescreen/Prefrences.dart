@@ -1,7 +1,7 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'package:flutter_switch/flutter_switch.dart';
-import 'package:wtlc/common/widget/custom_text.dart';
-import 'package:wtlc/profilescreen/model.dart';
+import 'package:kbbc/common/widget/custom_text.dart';
+import 'package:kbbc/profilescreen/model.dart';
 import '../app/constant/asset_images.dart';
 import '../app/constant/colors.dart';
 import '../common/widget/svg_image.dart';

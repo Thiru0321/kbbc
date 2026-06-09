@@ -1,7 +1,7 @@
-import 'package:wtlc/app_imports.dart';
+import 'package:kbbc/app_imports.dart';
 import 'dart:io';
 import 'package:url_launcher/url_launcher.dart';
-import 'package:wtlc/app/constant/deviceappfeatures.dart';
+import 'package:kbbc/app/constant/deviceappfeatures.dart';
 
 /// Utility class for handling wallet operations (Apple Wallet & Google Wallet)
 class WalletUtils {

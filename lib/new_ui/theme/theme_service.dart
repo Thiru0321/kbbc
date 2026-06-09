@@ -3,8 +3,8 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:wtlc/app/config/app_config.dart';
-import 'package:wtlc/app/constant/asset_images.dart';
+import 'package:kbbc/app/config/app_config.dart';
+import 'package:kbbc/app/constant/asset_images.dart';
 import 'theme_config.dart';
 
 /// Service to manage dynamic theming.
@@ -195,7 +195,8 @@ class ThemeService {
       badgeNew: const Color(0xFFE53935),
       badgeExpiring: const Color(0xFFFF9800),
       badgeAvailable: const Color(0xFF4CAF50),
-      bannerTextBox: const Color(0xFFFFFFFF), // White background for banner text box
+      bannerTextBox:
+          const Color(0xFFFFFFFF), // White background for banner text box
       serviceCardGradientStart: const Color(0xFFE8D9A0),
       serviceCardGradientEnd: const Color(0xFFD4C078),
       primaryGradientStart: const Color(0xFFF4BB58), // Golden yellow
@@ -256,7 +257,8 @@ class ThemeService {
       badgeNew: const Color(0xFFE53935),
       badgeExpiring: const Color(0xFFFF9800),
       badgeAvailable: const Color(0xFF4CAF50),
-      bannerTextBox: const Color(0xFFFFFFFF), // White background for banner text box
+      bannerTextBox:
+          const Color(0xFFFFFFFF), // White background for banner text box
       serviceCardGradientStart: const Color(0xFFE8D9A0),
       serviceCardGradientEnd: const Color(0xFFD4C078),
       primaryGradientStart: const Color(0xFFF4BB58), // Golden yellow

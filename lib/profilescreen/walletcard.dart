@@ -1,7 +1,7 @@
 import "package:flutter/material.dart";
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-import 'package:wtlc/profilescreen/model.dart';
-import 'package:wtlc/profilescreen/patronwallet.dart';
+import 'package:kbbc/profilescreen/model.dart';
+import 'package:kbbc/profilescreen/patronwallet.dart';
 
 import '../app/constant/asset_images.dart';
 import '../app/constant/colors.dart';

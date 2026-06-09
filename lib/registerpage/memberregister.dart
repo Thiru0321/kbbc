@@ -1,12 +1,12 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_inappwebview/flutter_inappwebview.dart';
-import 'package:wtlc/app/constant/custom_text_style.dart';
-import 'package:wtlc/command_call.dart';
-import 'package:wtlc/registerpage/commonregister.dart';
+import 'package:kbbc/app/constant/custom_text_style.dart';
+import 'package:kbbc/command_call.dart';
+import 'package:kbbc/registerpage/commonregister.dart';
 import 'package:rxp2_common/data/datasources/deviceappfeature_datasource.dart';
 // import 'package:rxp2_comms/commonheader.dart';
 import '../app/constant/deviceappfeatures.dart';
-import 'package:wtlc/new_ui/theme/app_colors.dart';
+import 'package:kbbc/new_ui/theme/app_colors.dart';
 import '../app/presentation/common/pages/item_click.dart';
 import '../app_imports.dart';
 import '../bubble/selet_bubble.dart';
@@ -409,19 +409,22 @@ class _memregisterState extends State<memregister> {
     }
   }
 
-  registerAsGuest(result, String source) async {
+  Future<NavigationActionPolicy> registerAsGuest(result, String source) async {
     FocusManager.instance.primaryFocus?.unfocus();
     setState(() {
       isLoading = true;
     });
     String errorMessage = await Common.messageTable.getMessagesByCode('100');
     final isConnected = await RXCommon.isInternetConnected();
-    final systemName = await RXP2AppSpecific.getSystemName();
-    if (!mounted) return;
+    if (!mounted) return NavigationActionPolicy.CANCEL;
 
     if (!isConnected) {
       PopUpWidgets.iosStylePopup(
           context, await RXP2AppSpecific.getSystemName(), errorMessage);
+      setState(() {
+        isLoading = false;
+      });
+      return NavigationActionPolicy.CANCEL;
     } else {
       List validateresult = result.split('|');
 
@@ -485,7 +488,7 @@ class _memregisterState extends State<memregister> {
           if (await Common.userInfoTable.isRegistered()) {
             await getValues();
 
-            if (!mounted) return;
+            if (!mounted) return NavigationActionPolicy.CANCEL;
             GlobalController.isBubblePage = true;
             Navigator.push(
                 context,
@@ -497,13 +500,13 @@ class _memregisterState extends State<memregister> {
         } else {
           String errorMessage =
               await Common.messageTable.getMessagesByCode(result['errorCode']);
-          if (!mounted) return;
+          if (!mounted) return NavigationActionPolicy.CANCEL;
           PopUpWidgets.iosStylePopup(
               context, await RXP2AppSpecific.getSystemName(), errorMessage);
           return NavigationActionPolicy.CANCEL;
         }
       } else {
-        if (!mounted) return;
+        if (!mounted) return NavigationActionPolicy.CANCEL;
         PopUpWidgets.iosStylePopup(
             context, await RXP2AppSpecific.getSystemName(), errDescOrData);
         return NavigationActionPolicy.CANCEL;
@@ -512,6 +515,7 @@ class _memregisterState extends State<memregister> {
     setState(() {
       isLoading = false;
     });
+    return NavigationActionPolicy.CANCEL;
   }
 
 // void applyOpacityToContent() async {
