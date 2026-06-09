@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wtlc/app/config/app_config.dart';
+import 'package:wtlc/app/constant/asset_images.dart';
 import 'theme_config.dart';
 
 /// Service to manage dynamic theming.
@@ -202,16 +203,14 @@ class ThemeService {
       secondaryGradientStart: const Color(0xFF01244C), // Dark blue
       secondaryGradientEnd: const Color(0xFF0B3459), // Darker blue
       // Default logo assets
-      logoPath: 'assets/common/wtlc_logo.svg',
+      logoPath: BrandingAssets.wtlcLogo,
       logoTextPath: null,
-      headerBgPath: 'assets/images/header/topheader.png',
-      mastheadLogoPath: 'assets/common/wtlc_white_logo.svg',
-      memberCardLogoPath: 'assets/common/wtlc_white_logo.svg', // Use white logo for membership card
-      // Splash/Loading screen assets
-      splashLogoPath: 'assets/common/wtlc_white_logo.svg',
-      splashBgPath: 'assets/common/splash_fullscreen.png',
-      loadingBgPath:
-          'assets/common/splashBgloading.png', // Loading screen background
+      headerBgPath: BrandingAssets.headerBackground,
+      mastheadLogoPath: BrandingAssets.wtlcWhiteLogo,
+      memberCardLogoPath: BrandingAssets.wtlcWhiteLogo,
+      splashLogoPath: BrandingAssets.wtlcWhiteLogo,
+      splashBgPath: BrandingAssets.splashFullscreen,
+      loadingBgPath: BrandingAssets.splashLoading,
       webViewBgPath: null, // Use theme background color instead of image
     );
   }
@@ -265,12 +264,11 @@ class ThemeService {
       secondaryGradientStart: const Color(0xFF01244C), // Dark blue
       secondaryGradientEnd: const Color(0xFF0B3459), // Darker blue
       // Default logo assets
-      logoPath: 'assets/common/ksharks.png',
-      logoTextPath: 'assets/images/logo/primary.svg',
-      headerBgPath: 'assets/images/header/topheader.png',
-      // Splash/Loading screen assets
-      splashLogoPath: 'assets/defaultimages/commondefault_ksharks.png',
-      splashBgPath: 'assets/common/splash.png',
+      logoPath: BrandingAssets.ksharksLogo,
+      logoTextPath: BrandingAssets.logoPrimary,
+      headerBgPath: BrandingAssets.headerBackground,
+      splashLogoPath: BrandingAssets.defaultKsharksPlaceholder,
+      splashBgPath: BrandingAssets.splashBackground,
       loadingBgPath: null, // Will use theme background color as fallback
     );
   }

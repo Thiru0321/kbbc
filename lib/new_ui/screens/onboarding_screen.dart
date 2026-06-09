@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:wtlc/app/constant/asset_images.dart';
 import 'package:wtlc/app_imports.dart';
 import 'package:wtlc/custom-widget-tabs.widget.dart';
 import 'package:wtlc/command_call.dart';
@@ -71,52 +72,52 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           showLogo: true,
           orbitingIcons: [
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/common/Favourite.svg',
+                imagePath: AppAssets.iconFavourite,
                 orbitRadius: 0.85,
                 startAngle: 0,
                 size: 45,
                 speed: 0.8),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/game-status/Game-reward.svg',
+                imagePath: AppAssets.iconGameReward,
                 orbitRadius: 0.85,
                 startAngle: math.pi * 0.4,
                 size: 50,
                 speed: 0.8),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/payment/MyWallet.svg',
+                imagePath: AppAssets.iconMyWallet,
                 orbitRadius: 0.85,
                 startAngle: math.pi * 0.8,
                 size: 48,
                 speed: 0.8),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/game-status/Tickets.svg',
+                imagePath: AppAssets.iconTickets,
                 orbitRadius: 0.85,
                 startAngle: math.pi * 1.2,
                 size: 45,
                 speed: 0.8),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/notification/Notification.svg',
+                imagePath: AppAssets.iconNotification,
                 orbitRadius: 0.85,
                 startAngle: math.pi * 1.6,
                 size: 40,
                 speed: 0.8),
             // Inner orbit
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/common/Calendar.svg',
+                imagePath: AppAssets.iconCalendar,
                 orbitRadius: 0.55,
                 startAngle: math.pi * 0.2,
                 size: 38,
                 clockwise: false,
                 speed: 1.2),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/common/Mail.svg',
+                imagePath: AppAssets.iconMail,
                 orbitRadius: 0.55,
                 startAngle: math.pi * 0.9,
                 size: 40,
                 clockwise: false,
                 speed: 1.2),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/common/Share.svg',
+                imagePath: AppAssets.iconShare,
                 orbitRadius: 0.55,
                 startAngle: math.pi * 1.5,
                 size: 35,
@@ -127,22 +128,22 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         OnboardingPageData(
           title: 'Fresh Brews',
           subtitle: 'Enjoy a great range of drinks,\nready whenever you are',
-          centerImagePath: 'assets/new_ui/icons/onboarding/food&drink.svg',
+          centerImagePath: OnboardingAssets.foodAndDrink,
           orbitingIcons: [
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/food-menu.svg',
+                imagePath: OnboardingAssets.foodMenu,
                 orbitRadius: 0.75,
                 startAngle: 0,
                 size: 45,
                 speed: 0.6),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/food-noodles.svg',
+                imagePath: OnboardingAssets.foodNoodles,
                 orbitRadius: 0.75,
                 startAngle: math.pi * 0.66,
                 size: 50,
                 speed: 0.6),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/food-cake.svg',
+                imagePath: OnboardingAssets.foodCake,
                 orbitRadius: 0.75,
                 startAngle: math.pi * 1.33,
                 size: 45,
@@ -153,22 +154,22 @@ class _OnboardingScreenState extends State<OnboardingScreen>
           title: 'Birthday Celebration',
           subtitle:
               'From meals to birthday treats, find\nsomething tasty for every moment.',
-          centerImagePath: 'assets/new_ui/icons/onboarding/birthday-cake.svg',
+          centerImagePath: OnboardingAssets.birthdayCake,
           orbitingIcons: [
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/birthday-card.svg',
+                imagePath: OnboardingAssets.birthdayCard,
                 orbitRadius: 0.7,
                 startAngle: math.pi * 0.25,
                 size: 45,
                 speed: 0.5),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/birthday-drinks.svg',
+                imagePath: OnboardingAssets.birthdayDrinks,
                 orbitRadius: 0.7,
                 startAngle: math.pi * 1.0,
                 size: 48,
                 speed: 0.5),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/birthday-reward.svg',
+                imagePath: OnboardingAssets.birthdayReward,
                 orbitRadius: 0.7,
                 startAngle: math.pi * 1.6,
                 size: 42,
@@ -178,22 +179,22 @@ class _OnboardingScreenState extends State<OnboardingScreen>
         OnboardingPageData(
           title: 'Your Rewards',
           subtitle: 'Earn, track, and redeem your\nrewards with ease.',
-          centerImagePath: 'assets/new_ui/icons/onboarding/rewards-game.svg',
+          centerImagePath: OnboardingAssets.rewardsGame,
           orbitingIcons: [
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/rewards-game2.svg',
+                imagePath: OnboardingAssets.rewardsGame2,
                 orbitRadius: 0.65,
                 startAngle: 0,
                 size: 50,
                 speed: 0.7),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/rewards-ticket1.svg',
+                imagePath: OnboardingAssets.rewardsTicket1,
                 orbitRadius: 0.65,
                 startAngle: math.pi * 0.66,
                 size: 48,
                 speed: 0.7),
             OrbitingIconData(
-                imagePath: 'assets/new_ui/icons/onboarding/rewards-ticket2.svg',
+                imagePath: OnboardingAssets.rewardsTicket2,
                 orbitRadius: 0.65,
                 startAngle: math.pi * 1.33,
                 size: 45,
@@ -575,7 +576,7 @@ class _OnboardingScreenState extends State<OnboardingScreen>
   Widget _buildClubLogo() {
     // Use masthead logo path from theme (white logo for dark backgrounds)
     final logoPath =
-        AppColors.mastheadLogoPath ?? 'assets/common/wtlc_white_logo.svg';
+        AppColors.mastheadLogoPath ?? BrandingAssets.wtlcWhiteLogo;
 
     return Center(
       child: AnimatedBuilder(

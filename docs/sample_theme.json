@@ -50,8 +50,8 @@
   "_comment_assets": "Asset paths (relative to assets folder)",
   "logoPath": "logo.png",
   "splashLogoPath": "splash_logo.png",
-  "navBarBgPath": "assets/new_ui/shapes/nav_bar_bg.png",
-  "qrButtonPath": "assets/new_ui/shapes/qr_button.png",
+  "navBarBgPath": "assets/images/backgrounds/shapes/nav_bar_bg.png",
+  "qrButtonPath": "assets/images/backgrounds/shapes/qr_button.png",
   
   "_comment_navbar_layout": "Navbar layout configuration - adjust these per club to position elements",
   "qrButtonSize": 71.5,

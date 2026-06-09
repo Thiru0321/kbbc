@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:wtlc/app/constant/asset_images.dart';
 import '../../theme/theme.dart';
 import '../../theme/theme_service.dart';
 import '../common/simple_header_background.dart';
@@ -107,7 +108,7 @@ class AppHeader extends StatelessWidget {
     final headerBgPath =
         ThemeService.isInitialized && ThemeService.current.headerBgPath != null
             ? ThemeService.current.headerBgPath
-            : 'assets/images/header/topheader.png'; // Default PNG
+            : BrandingAssets.headerBackground;
 
     // Calculate total header height (safe area + content)
     final contentHeight =
@@ -332,7 +333,7 @@ class AppHeader extends StatelessWidget {
                 width: 30,
                 height: 30,
                 child: SvgPicture.asset(
-                  'assets/icons/menu.svg',
+                  BrandingAssets.headerMenu,
                   width: 30,
                   height: 30,
                   fit: BoxFit.contain,
@@ -358,7 +359,7 @@ class AppHeader extends StatelessWidget {
                 width: 30,
                 height: 30,
                 child: SvgPicture.asset(
-                  'assets/icons/Location.svg',
+                  BrandingAssets.headerLocation,
                   width: 30,
                   height: 30,
                   fit: BoxFit.contain,
@@ -386,7 +387,7 @@ class AppHeader extends StatelessWidget {
                     width: 28,
                     height: 28,
                     child: SvgPicture.asset(
-                      'assets/icons/Notification.svg',
+                      BrandingAssets.headerNotification,
                       width: 28,
                       height: 28,
                       fit: BoxFit.contain,

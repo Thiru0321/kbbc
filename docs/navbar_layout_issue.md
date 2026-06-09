@@ -11,7 +11,7 @@ The bottom navigation bar PNG with the notch curve is not displaying correctly. 
 5. **Safe area handled**: The area below the nav bar (home indicator area on iPhone) should be black to match the nav bar
 
 ## PNG Details
-- File: `assets/new_ui/shapes/nav_bar_bg.png`
+- File: `assets/images/backgrounds/shapes/nav_bar_bg.png`
 - Original dimensions: 860 x 369 pixels
 - Aspect ratio: ~2.33:1
 - Features: Rounded top corners, center notch/curve for QR button
@@ -117,7 +117,7 @@ Positioned(
   right: -20, // Extend beyond right edge
   height: pngHeight,
   child: Image.asset(
-    'assets/new_ui/shapes/nav_bar_bg.png',
+    'assets/images/backgrounds/shapes/nav_bar_bg.png',
     fit: BoxFit.fill,
   ),
 ),

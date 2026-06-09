@@ -130,8 +130,8 @@ The native splash (shown during Flutter engine initialization) is configured in:
 - `pubspec.yaml` - Lines 149-166
 - `native_splash.yaml` - Full configuration
 - Assets:
-  - `assets/common/splash_fullscreen.jpg` - Full-screen background
-  - `assets/common/venue_metro_logo.png` - Centered logo
+  - `assets/images/logos/splash_fullscreen.jpg` - Full-screen background
+  - `assets/images/logos/venue_metro_logo.png` - Centered logo
 
 ## Related Files
 

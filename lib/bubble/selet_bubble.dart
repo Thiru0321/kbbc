@@ -4,6 +4,7 @@ import 'package:wtlc/app_imports.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:wtlc/command_call.dart';
 import 'package:shimmer/shimmer.dart';
+import '../app/constant/asset_images.dart';
 import '../app/constant/deviceappfeatures.dart';
 import '../custom-widget-tabs.widget.dart';
 import '../new_ui/theme/app_typography.dart';
@@ -73,21 +74,16 @@ class _BubblePageState extends State<BubblePage> {
 
     // Map category names to icon assets
     final iconMap = {
-      'sports': 'assets/new_ui/icons/categories/Sports.svg',
-      'dining': 'assets/new_ui/icons/categories/Dining.svg',
-      'bar': 'assets/new_ui/icons/categories/Bar.svg',
-      'event': 'assets/new_ui/icons/categories/Events.svg',
-      'events': 'assets/new_ui/icons/categories/Events.svg',
-      'poker': 'assets/new_ui/icons/categories/Poker.svg',
-      // Add more mappings as needed
-      'food':
-          'assets/new_ui/icons/categories/Dining.svg', // Food maps to Dining icon
-      'drink':
-          'assets/new_ui/icons/categories/Bar.svg', // Drink maps to Bar icon
-      'game':
-          'assets/new_ui/icons/categories/Poker.svg', // Game maps to Poker icon
-      'play':
-          'assets/new_ui/icons/categories/Sports.svg', // Play maps to Sports icon
+      'sports': AppAssets.iconSports,
+      'dining': AppAssets.iconDining,
+      'bar': AppAssets.iconBar,
+      'event': AppAssets.iconEvents,
+      'events': AppAssets.iconEvents,
+      'poker': AppAssets.iconPoker,
+      'food': AppAssets.iconDining,
+      'drink': AppAssets.iconBar,
+      'game': AppAssets.iconPoker,
+      'play': AppAssets.iconSports,
     };
 
     return iconMap[normalized];

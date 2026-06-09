@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:wtlc/app/constant/asset_images.dart';
 import 'theme_service.dart';
 
 /// Color palette for the new UI.
@@ -159,9 +160,8 @@ class AppColors {
       _hasTheme ? ThemeService.current.webViewBgPath : null;
 
   /// Fallback path when theme asset is not available
-  static const String defaultLoadingBgPath =
-      'assets/common/splash_fullscreen.png';
-  static const String defaultWebViewBgPath = 'assets/common/contentbg.png';
+  static const String defaultLoadingBgPath = BrandingAssets.splashFullscreen;
+  static const String defaultWebViewBgPath = BrandingAssets.contentBackground;
 
   // Logo paths for fallback images
   static String? get logoPath =>
@@ -174,10 +174,9 @@ class AppColors {
       _hasTheme ? ThemeService.current.memberCardLogoPath : null;
 
   /// Default fallback logo when no theme logo is available
-  static const String defaultLogoPath = 'assets/common/wtlc_logo.svg';
-  static const String defaultMastheadLogoPath =
-      'assets/common/wtlc_white_logo.svg';
-  static const String defaultMemberCardLogoPath = 'assets/common/wtlc_logo.svg';
+  static const String defaultLogoPath = BrandingAssets.wtlcLogo;
+  static const String defaultMastheadLogoPath = BrandingAssets.wtlcWhiteLogo;
+  static const String defaultMemberCardLogoPath = BrandingAssets.wtlcLogo;
 
   // ============== Brightness Detection ==============
 

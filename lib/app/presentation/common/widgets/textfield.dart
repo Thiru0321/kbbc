@@ -34,8 +34,13 @@ TextField textField(BuildContext context, String hint, TextInputType inputType,
       hintStyle: const TextStyle(
           fontFamily: Constant.fontFamily,
           color: Color.fromARGB(255, 138, 136, 136)),
-      prefixIcon: Image.asset('assets/images/name_icon.png'),
-      prefixIconColor: Theme.of(context).primaryColor,
+      prefixIcon: Padding(
+        padding: const EdgeInsets.all(12),
+        child: svgPicture(
+          assetPath: AppAssets.wtlcFormUser,
+          color: Theme.of(context).primaryColor,
+        ),
+      ),
       contentPadding: const EdgeInsets.symmetric(vertical: 10, horizontal: 10),
       border: textBorder(),
       enabledBorder: textBorder(),
@@ -436,7 +441,7 @@ Padding appleWallet(BuildContext context) {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             svgPicture(
-              assetPath: 'assets/wallet/appleWallet.svg',
+              assetPath: BrandingAssets.appleWallet,
               height: 24.w,
             ),
 
@@ -481,7 +486,7 @@ Padding googleWallet(BuildContext context) {
                         color: Color.fromARGB(255, 255, 255, 255))))),
         onPressed: () => WalletUtils.addPassToWallet(context),
         child: Image.asset(
-          'assets/wallet/add_to_google_wallet.png',
+          BrandingAssets.googleWalletButton,
           // height: 30.w,
           // width: 48.w,
           fit: BoxFit.cover,

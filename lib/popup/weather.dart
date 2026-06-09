@@ -146,14 +146,14 @@
 //                 width: 15.w,
 //                 progressIndicatorBuilder: (context, url, progress) {
 //                   return SvgPicture.asset(
-//                     'assets/home/weather_sun.svg',
+//                     'assets/images/icons/home/weather_sun.svg',
 //                     height: 10.w,
 //                     width: 10.w,
 //                   );
 //                 },
 //                 imageUrl: 'http://openweathermap.org/img/w/$iconData.png',
 //                 errorWidget: (context, url, error) => SvgPicture.asset(
-//                   'assets/home/weather_sun.svg',
+//                   'assets/images/icons/home/weather_sun.svg',
 //                   height: 10.w,
 //                   width: 10.w,
 //                 ),
@@ -171,7 +171,7 @@
 //                 ),
 //               ),
 //               SvgPicture.asset(
-//                 'assets/home/weather_location_Icon.svg',
+//                 'assets/images/icons/home/weather_location_Icon.svg',
 //                 height: 10.w,
 //                 width: 10.w,
 //               ),

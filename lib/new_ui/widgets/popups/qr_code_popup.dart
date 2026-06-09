@@ -12,6 +12,7 @@ import 'package:screen_protector/screen_protector.dart';
 import 'package:wallet_flow/wallet_flow.dart';
 import 'package:wtlc/app/utils/safe_pop.dart';
 
+import '../../../app/constant/asset_images.dart';
 import '../../../app/constant/constant.dart';
 import '../../../app/constant/deviceappfeatures.dart';
 import '../../../common/rxp2appspecific.dart';
@@ -367,7 +368,7 @@ class _QrCodePopupState extends State<QrCodePopup> {
     final screenWidth = MediaQuery.of(context).size.width;
 
     // Use regular logo (not white logo) for QR popup
-    final logoPath = AppColors.logoPath ?? 'assets/common/wtlc_logo.svg';
+    final logoPath = AppColors.logoPath ?? BrandingAssets.wtlcLogo;
 
     return Container(
       width: screenWidth,
@@ -516,7 +517,7 @@ class _QrCodePopupState extends State<QrCodePopup> {
                 mainAxisSize: MainAxisSize.min,
                 children: [
                   SvgPicture.asset(
-                    'assets/new_ui/icons/wtlc/form/id.svg',
+                    AppAssets.wtlcFormId,
                     width: 32,
                     height: 32,
                     colorFilter: const ColorFilter.mode(

@@ -38,11 +38,11 @@ class _NavBarLayout {
   static String get bgPath =>
       ThemeService.isInitialized && ThemeService.current.navBarBgPath != null
           ? ThemeService.current.navBarBgPath!
-          : 'assets/new_ui/shapes/nav_bar_bg.png';
+          : AppAssets.navBarBg;
   static String get qrPath =>
       ThemeService.isInitialized && ThemeService.current.qrButtonPath != null
           ? ThemeService.current.qrButtonPath!
-          : 'assets/new_ui/shapes/qr_button.png';
+          : AppAssets.qrButton;
 }
 
 class CustomNavBarWidget extends StatefulWidget {

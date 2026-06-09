@@ -221,12 +221,12 @@ To enable debug colors for visual debugging:
 ### Migration from PNG to Programmatic Shapes
 
 1. **QR Button** (previously PNG, now Circle + Icon):
-   - Old: `Image.asset('assets/new_ui/shapes/qr_button.png')`
+   - Old: `Image.asset('assets/images/backgrounds/shapes/qr_button.png')`
    - New: `Container` with `BoxShape.circle` + `SvgPicture.asset()`
    - Benefits: Dynamic theming, better scaling, smaller bundle size
 
 2. **Navbar Background** (previously PNG, now CustomPaint):
-   - Old: `Image.asset('assets/new_ui/shapes/nav_bar_bg.png')`
+   - Old: `Image.asset('assets/images/backgrounds/shapes/nav_bar_bg.png')`
    - New: `CustomPaint` with `_NavBarShapePainter`
    - Benefits: Perfect pixel alignment, dynamic theming, no asset loading, smaller bundle size
    - Shape: Rounded rectangle (24px corners) with semicircular notch at top center

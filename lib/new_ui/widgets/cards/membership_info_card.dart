@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:rxp2_common/rxcommon.dart';
 
+import '../../../app/constant/asset_images.dart';
 import '../../../app/constant/constant.dart';
 import '../../../common/rxp2appspecific.dart';
 import '../../theme/theme.dart';
@@ -114,7 +115,7 @@ class MembershipInfoCard extends StatefulWidget {
     this.refreshNotifier,
     this.overrideEmail,
     this.overridePhone,
-    this.defaultProfileAsset = 'assets/profile/default_profile.png',
+    this.defaultProfileAsset = BrandingAssets.defaultProfile,
     this.refreshInterval = const Duration(seconds: 10),
   });
 
@@ -305,7 +306,7 @@ class _MembershipInfoCardState extends State<MembershipInfoCard> {
         (ThemeService.isInitialized
             ? ThemeService.current.memberCardLogoPath
             : null) ??
-        'assets/common/wtlc_white_logo.svg'; // Fallback to white logo
+        BrandingAssets.wtlcWhiteLogo;
 
     // Always show the logo (removed conditional, no logo text)
     return Center(
@@ -511,7 +512,7 @@ class MembershipInfoCardStatic extends StatelessWidget {
     required this.memberInfo,
     this.onEditTap,
     this.logoAsset,
-    this.defaultProfileAsset = 'assets/profile/default_profile.png',
+    this.defaultProfileAsset = BrandingAssets.defaultProfile,
   });
 
   final MemberProfileInfo memberInfo;
@@ -626,7 +627,7 @@ class MembershipInfoCardStatic extends StatelessWidget {
         (ThemeService.isInitialized
             ? ThemeService.current.memberCardLogoPath
             : null) ??
-        'assets/common/wtlc_logo.svg'; // Fallback to regular logo
+        BrandingAssets.wtlcLogo;
     final systemName = ThemeService.isInitialized
         ? ThemeService.current.systemName
         : 'Club App';

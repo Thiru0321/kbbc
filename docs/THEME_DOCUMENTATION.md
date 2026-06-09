@@ -469,8 +469,8 @@ lib/new_ui/theme/
 │ FALLBACK DEFAULTS                                               │
 ├─────────────────────────────────────────────────────────────────┤
 │                                                                  │
-│  defaultLogoPath       assets/common/venue_metro_logo.png       │
-│  defaultLoadingBgPath  assets/common/splash_fullscreen.jpg      │
+│  defaultLogoPath       assets/images/logos/venue_metro_logo.png       │
+│  defaultLoadingBgPath  assets/images/logos/splash_fullscreen.jpg      │
 │                                                                  │
 └─────────────────────────────────────────────────────────────────┘
 ```
@@ -618,12 +618,12 @@ This JSON can be loaded from a remote server to customize the entire app:
   "serviceCardGradientStart": "#E8D9A0",
   "serviceCardGradientEnd": "#D4C078",
   
-  "logoPath": "assets/common/venue_metro_logo.png",
-  "logoTextPath": "assets/images/logo/venuemetro_logotext.png",
-  "headerBgPath": "assets/images/header/topheader.png",
-  "splashLogoPath": "assets/common/venue_metro_logo.png",
-  "splashBgPath": "assets/common/splash_fullscreen.jpg",
-  "loadingBgPath": "assets/common/splash_fullscreen.jpg",
+  "logoPath": "assets/images/logos/venue_metro_logo.png",
+  "logoTextPath": "assets/images/logos/venuemetro_logotext.png",
+  "headerBgPath": "assets/images/backgrounds/topheader.png",
+  "splashLogoPath": "assets/images/logos/venue_metro_logo.png",
+  "splashBgPath": "assets/images/logos/splash_fullscreen.jpg",
+  "loadingBgPath": "assets/images/logos/splash_fullscreen.jpg",
   
   "qrButtonSize": 71.5,
   "qrButtonTopOffset": 45.0,

@@ -3,6 +3,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:wtlc/app/utils/tap_debouncer.dart';
 import 'package:wtlc/app/services/refresh_service.dart';
 import 'package:timeago/timeago.dart' as timeago;
+import '../../app/constant/asset_images.dart';
 import '../../app/constant/deviceappfeatures.dart';
 import '../../app_imports.dart';
 import '../../command_call.dart';
@@ -223,12 +224,12 @@ class _NotificationsPageState extends State<NotificationsPage> {
   String _getIconPathForType(String type) {
     switch (type.toUpperCase()) {
       case 'EMAIL':
-        return 'assets/new_ui/icons/wtlc/notifications/mail.svg';
+        return AppAssets.wtlcNotificationMail;
       case 'SMS':
-        return 'assets/new_ui/icons/wtlc/notifications/sms.svg';
+        return AppAssets.wtlcSms;
       case 'PUSH':
       default:
-        return 'assets/new_ui/icons/wtlc/notifications/push.svg';
+        return AppAssets.wtlcPush;
     }
   }
 

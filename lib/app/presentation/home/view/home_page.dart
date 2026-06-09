@@ -271,17 +271,17 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
     final normalized = categoryName.toLowerCase().trim();
 
     final iconMap = {
-      'sports': 'assets/new_ui/icons/categories/Sports.svg',
-      'dining': 'assets/new_ui/icons/categories/Dining.svg',
-      'bar': 'assets/new_ui/icons/categories/Bar.svg',
-      'bars': 'assets/new_ui/icons/categories/Bar.svg',
-      'event': 'assets/new_ui/icons/categories/Events.svg',
-      'events': 'assets/new_ui/icons/categories/Events.svg',
-      'poker': 'assets/new_ui/icons/categories/Poker.svg',
-      'food': 'assets/new_ui/icons/categories/Dining.svg',
-      'drink': 'assets/new_ui/icons/categories/Bar.svg',
-      'game': 'assets/new_ui/icons/categories/Poker.svg',
-      'play': 'assets/new_ui/icons/categories/Sports.svg',
+      'sports': AppAssets.iconSports,
+      'dining': AppAssets.iconDining,
+      'bar': AppAssets.iconBar,
+      'bars': AppAssets.iconBar,
+      'event': AppAssets.iconEvents,
+      'events': AppAssets.iconEvents,
+      'poker': AppAssets.iconPoker,
+      'food': AppAssets.iconDining,
+      'drink': AppAssets.iconBar,
+      'game': AppAssets.iconPoker,
+      'play': AppAssets.iconSports,
     };
 
     return iconMap[normalized];

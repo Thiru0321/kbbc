@@ -1,3 +1,4 @@
+import 'package:wtlc/app/constant/asset_images.dart';
 import 'package:wtlc/app_imports.dart';
 import 'package:wtlc/persistentBottomNavigationBar/persistent_tab_view.dart';
 import 'package:wtlc/profilescreen/model.dart';
@@ -43,7 +44,7 @@ class _InterestState extends State<Interest> {
               Padding(
                 padding: EdgeInsets.only(left: 8.w, right: 6.w),
                 child: svgPicture(
-                  assetPath: 'assets/favourites/check.svg',
+                  assetPath: BrandingAssets.favouritesCheck,
                   color: ThemeColors.black,
                   height: 20.w,
                 ),
@@ -345,7 +346,7 @@ class _InterestWidgetState extends State<InterestWidget>
                                     padding: const EdgeInsets.symmetric(
                                         horizontal: 3),
                                     child: svgPicture(
-                                      assetPath: 'assets/favourites/check.svg',
+                                      assetPath: BrandingAssets.favouritesCheck,
                                       color: ThemeColors.textColor,
                                       height: 20.w,
                                     ),

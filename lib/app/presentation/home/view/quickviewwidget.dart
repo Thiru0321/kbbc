@@ -8,6 +8,7 @@ import 'package:flutter_svg/flutter_svg.dart';
 import 'package:wtlc/app/presentation/common/pages/quickviewclick.dart';
 import 'package:wtlc/popup/popup.dart';
 import 'package:wtlc/registerpage/browserviewwidget.dart';
+import 'package:wtlc/app/constant/asset_images.dart';
 import 'package:wtlc/new_ui/theme/theme_service.dart';
 import 'package:rxp2_common/rxcommon.dart';
 // import 'package:rxp2_comms/commonheader.dart';
@@ -510,7 +511,7 @@ class _QuickViewItemState extends State<QuickViewItem> {
     // Fallback to default logo if theme logo not available
     final effectiveLogoPath = (logoPath != null && logoPath.isNotEmpty)
         ? logoPath
-        : 'assets/common/wtlc_logo.svg';
+        : BrandingAssets.wtlcLogo;
 
     return Container(
       height: 220.w,
@@ -564,7 +565,7 @@ class _QuickViewItemState extends State<QuickViewItem> {
         errorBuilder: (context, error, stackTrace) {
           // Try hardcoded fallback
           return Image.asset(
-            'assets/common/wtlc_logo.svg',
+            BrandingAssets.wtlcLogo,
             height: size,
             fit: BoxFit.contain,
             errorBuilder: (context, error2, stackTrace2) {

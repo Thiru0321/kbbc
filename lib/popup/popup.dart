@@ -1652,7 +1652,7 @@ class PopUpWidgets {
                     decoration: BoxDecoration(
                         color: ThemeColors.primaryColor,
                         image: const DecorationImage(
-                            image: AssetImage('assets/black.png'),
+                            image: AssetImage(BrandingAssets.blackPlaceholder),
                             fit: BoxFit.fitWidth)),
                   ),
                   BaseScaffold(
@@ -2612,7 +2612,7 @@ class _ThemedGameSuccessPopupState extends State<_ThemedGameSuccessPopup>
   ///     value: '3',
   ///     valueLabel: 'Tickets',
   ///     iconType: 'ticket',
-  ///     svgPath: 'assets/icons/custom_icon.svg',
+  ///     svgPath: 'assets/images/icons/header/custom_icon.svg',
   ///     onClose: () => Navigator.pop(context),
   ///   )
   Widget _buildIconContent() {
@@ -2954,7 +2954,7 @@ class _NotificationPermissionPopupState
   ///     value: '3',
   ///     valueLabel: 'Tickets',
   ///     iconType: 'ticket',
-  ///     svgPath: 'assets/icons/custom_icon.svg',
+  ///     svgPath: 'assets/images/icons/header/custom_icon.svg',
   ///     onClose: () => Navigator.pop(context),
   ///   )
   Widget _buildIconContent() {
@@ -3214,7 +3214,7 @@ class _ThemedGameFailurePopupState extends State<_ThemedGameFailurePopup>
   ///   _ThemedGameFailurePopup(
   ///     name: 'John',
   ///     message: 'Better luck next time',
-  ///     svgPath: 'assets/icons/game_loss.svg',
+  ///     svgPath: 'assets/images/icons/header/game_loss.svg',
   ///     onClose: () => Navigator.pop(context),
   ///   )
   Widget _buildIconContent() {

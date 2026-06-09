@@ -20,6 +20,7 @@ import 'package:rxp2_common/rxcommon.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:wtlc/push/platform_specific/android.dart';
 
+import '../app/constant/asset_images.dart';
 import '../app/constant/constant.dart';
 import '../app/services/refresh_service.dart';
 import '../common/rxp2appspecific.dart';
@@ -1105,13 +1106,13 @@ class _SplashState extends State<Splash> {
         ),
         child: Center(
           child: Image.asset(
-            'assets/common/splash_screen_logo.png',
+            BrandingAssets.splashScreenLogo,
             width: 120,
             height: 120,
             fit: BoxFit.contain,
             errorBuilder: (context, error, stackTrace) {
               return SvgPicture.asset(
-                'assets/common/wtlc_white_logo.svg',
+                BrandingAssets.wtlcWhiteLogo,
                 width: 120,
                 height: 120,
                 fit: BoxFit.contain,

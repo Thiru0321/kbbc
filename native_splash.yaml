@@ -4,17 +4,17 @@ flutter_native_splash:
   color_dark: "#0B3459"
   
   # Centered white logo - use smaller size
-  image: "assets/common/wtlc_white_logo.png"
-  image_dark: "assets/common/wtlc_white_logo.png"
+  image: "assets/images/logos/splash_screen_logo.png"
+  image_dark: "assets/images/logos/splash_screen_logo.png"
   
   # Android configuration
   android_gravity: center
   android_12:
     color: "#0B3459"
-    image: "assets/common/wtlc_white_logo.png"
+    image: "assets/images/logos/splash_screen_logo.png"
     icon_background_color: "#0B3459"
     color_dark: "#0B3459"
-    image_dark: "assets/common/wtlc_white_logo.png"
+    image_dark: "assets/images/logos/splash_screen_logo.png"
     icon_background_color_dark: "#0B3459"
   
   # iOS configuration - center without scaling (shows logo at actual size)
